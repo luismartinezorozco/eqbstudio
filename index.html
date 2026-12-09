@@ -1,4 +1,34 @@
-<!-- Google Fonts: Poppins & Plus Jakarta Sans para mayor modernidad -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="EQB STUDIO - Agencia creativa y de desarrollo digital. Especialistas en diseño de marcas, páginas web, catálogos digitales y soluciones NFC.">
+    <meta name="keywords" content="Diseño web, identidad de marca, catálogos digitales, soluciones NFC, desarrollo digital, agencia creativa">
+    <meta property="og:title" content="EQB STUDIO | Soluciones Digitales y Desarrollo">
+    <meta property="og:description" content="Impulsamos tu negocio con estrategias digitales de alto impacto.">
+    <meta property="og:image" content="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
+    <meta property="og:url" content="https://eqbstudio.com.co">
+    
+    <title>EQB STUDIO | Soluciones Digitales y Desarrollo</title>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NL2LB3J5EL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NL2LB3J5EL');
+    </script>
+
+    <!-- Favicon Optimizado para Google y Móviles -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
+    <link rel="apple-touch-icon" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
+    <meta name="msapplication-TileImage" content="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
+
+    <!-- Google Fonts: Poppins & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300&display=swap" rel="stylesheet">
@@ -38,7 +68,7 @@
                         },
                         floatSmooth: {
                             '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
-                            '50%': { transform: 'translateY(-16px) rotate(1.5deg)' },
+                            '50%': { transform: 'translateY(-14px) rotate(1.2deg)' },
                         }
                     }
                 }
@@ -60,6 +90,7 @@
             background-color: #FAFAFB;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
+            -webkit-tap-highlight-color: transparent;
             overflow-x: hidden;
             width: 100%;
             max-width: 100vw;
@@ -82,7 +113,7 @@
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
-        /* Cursor Fluido con Resorte */
+        /* Cursor Fluido y Ligero (Solo escritorio) */
         .custom-cursor { 
             position: fixed; top: 0; left: 0; width: 22px; height: 22px; 
             border-radius: 50%; border: 1.5px solid rgba(255, 106, 0, 0.45); 
@@ -97,7 +128,7 @@
             border-color: rgba(255, 106, 0, 0.25); 
         }
         
-        /* Patrón de malla sutil y moderna */
+        /* Patrón de malla sutil */
         .bg-mesh-dots {
             background-color: #FAFAFB;
             background-image: radial-gradient(rgba(15, 17, 21, 0.08) 1px, transparent 1px);
@@ -108,12 +139,12 @@
         .page-view { 
             display: none; 
             opacity: 0; 
-            animation: fluidPageEnter 0.65s var(--ease-fluid) forwards; 
+            animation: fluidPageEnter 0.5s var(--ease-fluid) forwards; 
         }
         .page-view.active-page { display: block; }
         @keyframes fluidPageEnter { 
-            from { opacity: 0; transform: translateY(18px) scale(0.992); filter: blur(4px); } 
-            to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); } 
+            from { opacity: 0; transform: translateY(14px); } 
+            to { opacity: 1; transform: translateY(0); } 
         }
 
         /* Formas orgánicas y fluidas */
@@ -129,15 +160,15 @@
 
         /* Navbar Flotante */
         .nav-pill {
-            background: rgba(255, 255, 255, 0.78);
+            background: rgba(255, 255, 255, 0.85);
             backdrop-filter: blur(20px) saturate(180%);
             -webkit-backdrop-filter: blur(20px) saturate(180%);
-            border: 1px solid rgba(255, 255, 255, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.9);
             box-shadow: 0 10px 35px -10px rgba(15, 17, 21, 0.08), 0 0 1px 1px rgba(15, 17, 21, 0.04);
             transition: all 0.45s var(--ease-fluid);
         }
         .nav-pill.scrolled {
-            background: rgba(255, 255, 255, 0.92);
+            background: rgba(255, 255, 255, 0.95);
             box-shadow: 0 18px 40px -12px rgba(15, 17, 21, 0.12), 0 0 1px 1px rgba(15, 17, 21, 0.06);
             transform: translateY(-2px);
         }
@@ -153,53 +184,66 @@
 
         /* Sistema de Revelación Fluida */
         .reveal, .reveal-left, .reveal-right { will-change: transform, opacity; }
-        .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease-fluid), transform 0.9s var(--ease-fluid); }
-        .reveal-left { opacity: 0; transform: translateX(-32px); transition: opacity 0.9s var(--ease-fluid), transform 0.9s var(--ease-fluid); }
-        .reveal-right { opacity: 0; transform: translateX(32px); transition: opacity 0.9s var(--ease-fluid), transform 0.9s var(--ease-fluid); }
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
+        .reveal-left { opacity: 0; transform: translateX(-24px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
+        .reveal-right { opacity: 0; transform: translateX(24px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
         .reveal.active, .reveal-left.active, .reveal-right.active { opacity: 1; transform: translate(0, 0); }
-        .delay-100 { transition-delay: 0.12s; } 
-        .delay-200 { transition-delay: 0.24s; }
-        .delay-300 { transition-delay: 0.36s; }
+        .delay-100 { transition-delay: 0.1s; } 
+        .delay-200 { transition-delay: 0.2s; }
+        .delay-300 { transition-delay: 0.3s; }
+
+        @media (max-width: 767px) {
+            .reveal-left, .reveal-right { transform: translateY(20px); }
+            .animate-blob, .animate-blob-reverse { animation: none !important; opacity: 0.55; }
+            .parallax-wrapper { transform: none !important; }
+        }
 
         .parallax-wrapper { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
         .levitate { animation: floatSmooth 6s ease-in-out infinite; }
         .levitate-slow { animation: floatSmooth 8.5s ease-in-out infinite reverse; }
 
-        /* Glass Cards & Bento Elevation */
+        /* Glass Cards */
         .glass-card {
-            background: rgba(255, 255, 255, 0.85);
+            background: rgba(255, 255, 255, 0.88);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(234, 236, 239, 0.9);
             box-shadow: 0 12px 32px -8px rgba(15, 17, 21, 0.05);
             transition: transform 0.5s var(--ease-fluid), box-shadow 0.5s var(--ease-fluid), border-color 0.4s ease;
         }
-        .glass-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 24px 48px -12px rgba(255, 106, 0, 0.12), 0 8px 20px -6px rgba(15, 17, 21, 0.06);
-            border-color: rgba(255, 106, 0, 0.3);
+        @media (hover: hover) {
+            .glass-card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 24px 48px -12px rgba(255, 106, 0, 0.12), 0 8px 20px -6px rgba(15, 17, 21, 0.06);
+                border-color: rgba(255, 106, 0, 0.3);
+            }
         }
 
-        /* Marquesina infinita suave */
-        .marquee-wrapper { display: flex; overflow: hidden; width: 100%; mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent); }
+        /* Marquesina infinita */
+        .marquee-wrapper { display: flex; overflow: hidden; width: 100%; mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); }
         .marquee-track { display: flex; flex-shrink: 0; min-width: 100%; animation: scrollMarquee 32s linear infinite; }
         .marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
         @keyframes scrollMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
-        /* Tabs de Servicios Fluidos */
-        .tab-btn { transition: all 0.45s var(--ease-fluid); }
+        /* Tabs de Servicios */
+        .tab-btn { transition: all 0.4s var(--ease-fluid); }
         .tab-btn.active { 
             background-color: #FFFFFF; 
-            box-shadow: 0 14px 35px -8px rgba(15, 17, 21, 0.1); 
+            box-shadow: 0 12px 30px -8px rgba(15, 17, 21, 0.12); 
             font-weight: 800; 
             color: #0F1115; 
             transform: translateX(6px); 
-            border-color: rgba(255, 106, 0, 0.35);
+            border-color: rgba(255, 106, 0, 0.45);
         }
         @media (max-width: 1024px) {
-            .tab-btn.active { transform: translateY(-2px); }
+            .tab-btn.active { 
+                transform: translateY(-2px); 
+                background-color: #0F1115;
+                color: #FFFFFF;
+                border-color: #0F1115;
+            }
         }
-        .plan-card { opacity: 0; transform: translateY(16px) scale(0.97); animation: popInFluid 0.6s var(--ease-fluid) forwards; }
+        .plan-card { opacity: 0; transform: translateY(14px) scale(0.98); animation: popInFluid 0.55s var(--ease-fluid) forwards; }
         @keyframes popInFluid { to { opacity: 1; transform: translateY(0) scale(1); } }
         
         .custom-select { background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23FF6A00' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"); background-position: right 1.1rem center; background-repeat: no-repeat; background-size: 1.4em 1.4em; appearance: none; -webkit-appearance: none; }
@@ -216,8 +260,8 @@
     <div class="custom-cursor hidden lg:block" id="cursor-ring"></div>
 
     <!-- Navbar Flotante Estilo Cápsula -->
-    <header class="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 lg:px-10 pt-4 sm:pt-5 pointer-events-none">
-        <nav id="navbar" class="nav-pill max-w-[1360px] mx-auto rounded-full px-5 sm:px-8 py-3 sm:py-3.5 pointer-events-auto">
+    <header class="fixed top-0 left-0 right-0 z-50 px-3.5 sm:px-6 lg:px-10 pt-3 sm:pt-5 pointer-events-none">
+        <nav id="navbar" class="nav-pill max-w-[1360px] mx-auto rounded-full px-4 sm:px-8 py-2.5 sm:py-3.5 pointer-events-auto">
             <div class="flex justify-between items-center">
                 <div class="flex-shrink-0 cursor-pointer interactive-el flex items-center" onclick="navigate('inicio')">
                     <img class="h-8 sm:h-11 md:h-12 w-auto object-contain transition-transform duration-300 hover:scale-105" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="EQB STUDIO Logo">
@@ -228,14 +272,15 @@
                     <button onclick="navigate('nosotros')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">Nosotros</button>
                     <button onclick="navigate('servicios')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">Servicios</button>
                     <button onclick="navigate('portafolio')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">Portafolio</button>
-                    <!-- Botón QR Oculto temporalmente -->
-                    <!-- <button onclick="navigate('qr')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">QR</button> -->
                 </div>
 
-                <div class="flex items-center gap-3">
+                <div class="flex items-center gap-2 sm:gap-3">
                     <button onclick="navigate('contacto'); setTimeout(() => document.getElementById('nombre').focus(), 400);" class="interactive-el hidden md:inline-flex items-center gap-2 bg-brand-textDark text-white px-6 py-3 text-xs font-extrabold tracking-widest hover:bg-brand-accent transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_25px_-5px_rgba(255,106,0,0.45)] uppercase rounded-full">
                         <span>Cotizar Proyecto</span>
                         <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>
+                    </button>
+                    <button onclick="navigate('contacto')" class="md:hidden bg-brand-accent text-white px-3.5 py-2 text-[11px] font-extrabold tracking-wider uppercase rounded-full shadow-sm active:scale-95 transition-transform">
+                        Cotizar
                     </button>
                     <button id="mobile-menu-btn" aria-label="Menú" class="interactive-el md:hidden text-brand-textDark p-2.5 bg-brand-light hover:bg-brand-gray/60 rounded-full transition-transform active:scale-90">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
@@ -245,126 +290,125 @@
         </nav>
         
         <!-- Mobile Menu Flotante -->
-        <div id="mobile-menu" class="hidden md:hidden max-w-[1360px] mx-auto mt-3 bg-white/95 backdrop-blur-2xl border border-brand-gray/80 shadow-[0_25px_50px_-12px_rgba(0,0,0,0.18)] rounded-[28px] transition-all duration-300 overflow-hidden pointer-events-auto">
+        <div id="mobile-menu" class="hidden md:hidden max-w-[1360px] mx-auto mt-2.5 bg-white/95 backdrop-blur-2xl border border-brand-gray/80 shadow-[0_25px_50px_-12px_rgba(0,0,0,0.2)] rounded-[28px] transition-all duration-300 overflow-hidden pointer-events-auto">
             <div class="flex flex-col p-4 space-y-1.5 text-center">
-                <button onclick="navigate('inicio')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-3.5 rounded-2xl hover:bg-brand-light transition-colors">Inicio</button>
-                <button onclick="navigate('nosotros')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-3.5 rounded-2xl hover:bg-brand-light transition-colors">Nosotros</button>
-                <button onclick="navigate('servicios')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-3.5 rounded-2xl hover:bg-brand-light transition-colors">Servicios</button>
-                <button onclick="navigate('portafolio')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-3.5 rounded-2xl hover:bg-brand-light transition-colors">Portafolio</button>
-                <!-- <button onclick="navigate('qr')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-3.5 rounded-2xl hover:bg-brand-light transition-colors">QR</button> -->
-                <button onclick="navigate('contacto'); setTimeout(() => document.getElementById('nombre').focus(), 400);" class="interactive-el w-full bg-brand-accent text-white py-4 text-xs uppercase tracking-widest font-extrabold rounded-2xl mt-2 shadow-lg shadow-brand-accent/25 flex justify-center items-center hover:bg-brand-accentHover transition-colors">Cotizar Proyecto</button>
+                <button onclick="navigate('inicio')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Inicio</button>
+                <button onclick="navigate('nosotros')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Nosotros</button>
+                <button onclick="navigate('servicios')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Servicios</button>
+                <button onclick="navigate('portafolio')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Portafolio</button>
+                <button onclick="navigate('contacto'); setTimeout(() => document.getElementById('nombre').focus(), 400);" class="interactive-el w-full bg-brand-accent text-white py-4 text-xs uppercase tracking-widest font-extrabold rounded-2xl mt-2 shadow-lg shadow-brand-accent/25 flex justify-center items-center hover:bg-brand-accentHover active:scale-[0.98] transition-all">Cotizar Proyecto</button>
             </div>
         </div>
     </header>
 
     <!-- Main Content Area -->
-    <main class="pt-20 sm:pt-24 w-full overflow-x-hidden">
+    <main class="pt-16 sm:pt-24 w-full overflow-x-hidden">
 
         <!-- ================= PÁGINA: INICIO ================= -->
         <div id="page-inicio" class="page-view active-page">
-            <section class="relative lg:min-h-[calc(100vh-96px)] flex items-center bg-gradient-to-b from-white via-brand-light to-white overflow-hidden py-12 sm:py-16 lg:py-8">
+            <section class="relative lg:min-h-[calc(100vh-96px)] flex items-center bg-gradient-to-b from-white via-brand-light to-white overflow-hidden pt-8 pb-12 sm:py-16 lg:py-8">
                 
                 <!-- Esferas ambientales fluidas -->
-                <div class="absolute -top-24 -left-24 w-[420px] h-[420px] bg-brand-accent/10 blur-[110px] rounded-full animate-blob pointer-events-none"></div>
-                <div class="absolute top-1/3 right-[-10%] w-[520px] h-[520px] bg-orange-400/15 blur-[130px] rounded-full animate-blob-reverse pointer-events-none"></div>
+                <div class="absolute -top-24 -left-24 w-[280px] sm:w-[420px] h-[280px] sm:h-[420px] bg-brand-accent/10 blur-[90px] sm:blur-[110px] rounded-full animate-blob pointer-events-none"></div>
+                <div class="absolute top-1/3 right-[-10%] w-[320px] sm:w-[520px] h-[320px] sm:h-[520px] bg-orange-400/15 blur-[100px] sm:blur-[130px] rounded-full animate-blob-reverse pointer-events-none"></div>
 
-                <div class="max-w-[1360px] w-full mx-auto px-5 sm:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <div class="max-w-[1360px] w-full mx-auto px-4 sm:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
                     
                     <!-- Columna Texto -->
                     <div class="lg:col-span-7 text-center lg:text-left reveal-left relative z-20">
-                        <div class="inline-flex items-center gap-2.5 py-2 px-4 bg-white border border-brand-gray/90 rounded-full text-[11px] font-extrabold text-brand-textDark uppercase tracking-[0.18em] mb-7 shadow-sm">
+                        <div class="inline-flex items-center gap-2 py-1.5 sm:py-2 px-3.5 sm:px-4 bg-white border border-brand-gray/90 rounded-full text-[10px] sm:text-[11px] font-extrabold text-brand-textDark uppercase tracking-[0.16em] sm:tracking-[0.18em] mb-5 sm:mb-7 shadow-sm">
                             <span class="w-2 h-2 rounded-full bg-brand-accent"></span>
                             Agencia Creativa & Digital
                         </div>
                         
-                        <h1 class="font-display text-[2.65rem] leading-[1.06] sm:text-6xl lg:text-[4.1rem] xl:text-[4.9rem] font-black mb-6 text-brand-textDark tracking-tight">
+                        <h1 class="font-display text-[2.15rem] leading-[1.08] sm:text-6xl lg:text-[4.1rem] xl:text-[4.9rem] font-black mb-5 sm:mb-6 text-brand-textDark tracking-tight">
                             MARCAS CON <br>
                             <span class="bg-gradient-to-r from-brand-accent via-orange-500 to-amber-500 bg-clip-text text-transparent">COHERENCIA</span> <br>
                             VISUAL.
                         </h1>
                         
-                        <p class="text-base sm:text-lg max-w-xl mx-auto lg:mx-0 mb-9 font-medium text-brand-textSoft leading-relaxed">
+                        <p class="text-[15px] sm:text-lg max-w-xl mx-auto lg:mx-0 mb-7 sm:mb-9 font-medium text-brand-textSoft leading-relaxed px-1 sm:px-0">
                             Diseñamos con propósito e innovamos con pasión. Creamos ecosistemas digitales fluidos que posicionan y escalan tu negocio en el mercado actual.
                         </p>
                         
-                        <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
-                            <button onclick="navigate('portafolio')" class="interactive-el w-full sm:w-auto px-8 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:bg-brand-accent transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_35px_-8px_rgba(255,106,0,0.45)] rounded-full flex items-center justify-center gap-3 group">
+                        <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4 px-2 sm:px-0">
+                            <button onclick="navigate('portafolio')" class="interactive-el w-full sm:w-auto px-7 sm:px-8 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:bg-brand-accent active:scale-[0.98] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_35px_-8px_rgba(255,106,0,0.45)] rounded-full flex items-center justify-center gap-3 group">
                                 <span>Explorar Proyectos</span>
                                 <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                             </button>
-                            <button onclick="navigate('servicios')" class="interactive-el w-full sm:w-auto px-8 py-4 bg-white border border-brand-gray text-brand-textDark text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:border-brand-textDark hover:bg-brand-light transition-all duration-300 rounded-full flex items-center justify-center shadow-sm">
+                            <button onclick="navigate('servicios')" class="interactive-el w-full sm:w-auto px-7 sm:px-8 py-4 bg-white border border-brand-gray text-brand-textDark text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:border-brand-textDark hover:bg-brand-light active:scale-[0.98] transition-all duration-300 rounded-full flex items-center justify-center shadow-sm">
                                 Ver Servicios
                             </button>
                         </div>
                     </div>
 
                     <!-- Columna Visual Orgánica -->
-                    <div class="lg:col-span-5 relative flex justify-center items-center reveal-right pt-4 lg:pt-0 pointer-events-none">
+                    <div class="lg:col-span-5 relative flex justify-center items-center reveal-right pt-2 sm:pt-4 lg:pt-0 pointer-events-none">
                         <!-- Contenedor Orgánico Naranja Fluido -->
-                        <div class="absolute w-[300px] h-[300px] sm:w-[420px] sm:h-[420px] xl:w-[470px] xl:h-[470px] bg-gradient-to-tr from-brand-accent via-orange-500 to-amber-400 organic-hero-shape shadow-[0_30px_70px_-15px_rgba(255,106,0,0.45)] opacity-95"></div>
-                        <div class="absolute w-[320px] h-[320px] sm:w-[445px] sm:h-[445px] xl:w-[495px] xl:h-[495px] border-2 border-brand-accent/25 organic-hero-shape rotate-12"></div>
+                        <div class="absolute w-[240px] h-[240px] sm:w-[420px] sm:h-[420px] xl:w-[470px] xl:h-[470px] bg-gradient-to-tr from-brand-accent via-orange-500 to-amber-400 organic-hero-shape shadow-[0_24px_60px_-15px_rgba(255,106,0,0.4)] opacity-95"></div>
+                        <div class="absolute w-[260px] h-[260px] sm:w-[445px] sm:h-[445px] xl:w-[495px] xl:h-[495px] border-2 border-brand-accent/25 organic-hero-shape rotate-12"></div>
                         
-                        <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Mascota Eqbito" class="w-full max-w-[310px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_28px_45px_rgba(15,17,21,0.28)] levitate parallax-wrapper" data-speed="1.1">
+                        <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Mascota Eqbito" class="w-full max-w-[250px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_24px_40px_rgba(15,17,21,0.25)] levitate parallax-wrapper" data-speed="1.1">
                     </div>
                 </div>
             </section>
 
             <!-- Stats Banner Flotante -->
-            <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 relative z-20 my-6">
-                <div class="bg-brand-textDark rounded-[36px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.3)] relative overflow-hidden">
+            <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-20 my-4 sm:my-6">
+                <div class="bg-brand-textDark rounded-[28px] sm:rounded-[36px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.3)] relative overflow-hidden">
                     <div class="absolute inset-0 bg-gradient-to-r from-brand-accent/15 via-transparent to-brand-accent/15 pointer-events-none"></div>
-                    <div class="px-6 py-12 lg:py-14 grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-white/10 text-center counter-box relative z-10">
+                    <div class="px-5 py-9 sm:py-12 lg:py-14 grid grid-cols-1 md:grid-cols-3 gap-7 sm:gap-8 divide-y md:divide-y-0 md:divide-x divide-white/10 text-center counter-box relative z-10">
                         <div class="reveal">
-                            <h4 class="font-display text-5xl lg:text-6xl font-black text-white mb-2">+<span class="counter" data-target="200">0</span></h4>
-                            <p class="text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Diseños Gráficos</p>
+                            <h4 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="200">0</span></h4>
+                            <p class="text-[11px] sm:text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Diseños Gráficos</p>
                         </div>
-                        <div class="pt-8 md:pt-0 reveal delay-100">
-                            <h4 class="font-display text-5xl lg:text-6xl font-black text-white mb-2">+<span class="counter" data-target="50">0</span></h4>
-                            <p class="text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Páginas Realizadas</p>
+                        <div class="pt-7 md:pt-0 reveal delay-100">
+                            <h4 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="50">0</span></h4>
+                            <p class="text-[11px] sm:text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Páginas Realizadas</p>
                         </div>
-                        <div class="pt-8 md:pt-0 reveal delay-200">
-                            <h4 class="font-display text-5xl lg:text-6xl font-black text-white mb-2">+<span class="counter" data-target="3">0</span></h4>
-                            <p class="text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Años de Experiencia</p>
+                        <div class="pt-7 md:pt-0 reveal delay-200">
+                            <h4 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="3">0</span></h4>
+                            <p class="text-[11px] sm:text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Años de Experiencia</p>
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- Testimonios -->
-            <section class="py-20 lg:py-28 bg-mesh-dots relative overflow-hidden">
-                <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
-                    <div class="text-center mb-16 reveal">
-                        <span class="text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-3">Lo que dicen de nosotros</span>
+            <section class="py-16 sm:py-20 lg:py-28 bg-mesh-dots relative overflow-hidden">
+                <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
+                    <div class="text-center mb-12 sm:mb-16 reveal">
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Lo que dicen de nosotros</span>
                         <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">CLIENTES SATISFECHOS</h3>
                     </div>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
-                        <div class="glass-card p-8 rounded-[32px] reveal flex flex-col group interactive-el">
-                            <div class="w-11 h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-7">
+                        <div class="glass-card p-6 sm:p-8 rounded-[28px] sm:rounded-[32px] reveal flex flex-col group interactive-el">
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
                             </div>
-                            <p class="text-brand-textSoft font-medium mb-8 flex-grow leading-relaxed text-[15px]">"EQB Studio transformó por completo nuestra presencia online. El diseño de nuestra web superó todas las expectativas y el soporte post-lanzamiento fue impecable."</p>
-                            <div class="flex items-center gap-4 pt-5 border-t border-brand-gray/70 mt-auto">
-                                <div class="w-11 h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-sm shrink-0">CM</div>
+                            <p class="text-brand-textSoft font-medium mb-6 sm:mb-8 flex-grow leading-relaxed text-sm sm:text-[15px]">"EQB Studio transformó por completo nuestra presencia online. El diseño de nuestra web superó todas las expectativas y el soporte post-lanzamiento fue impecable."</p>
+                            <div class="flex items-center gap-3.5 pt-4 sm:pt-5 border-t border-brand-gray/70 mt-auto">
+                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0">CM</div>
                                 <div><h5 class="font-extrabold text-brand-textDark text-sm">Carlos Mendoza</h5><p class="text-[11px] text-brand-accent font-bold uppercase tracking-wider mt-0.5">CEO, TechFlow</p></div>
                             </div>
                         </div>
-                        <div class="glass-card p-8 rounded-[32px] reveal delay-100 flex flex-col group interactive-el">
-                            <div class="w-11 h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
+                        <div class="glass-card p-6 sm:p-8 rounded-[28px] sm:rounded-[32px] reveal delay-100 flex flex-col group interactive-el">
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
                             </div>
-                            <p class="text-brand-textSoft font-medium mb-8 flex-grow leading-relaxed text-[15px]">"Buscábamos un rediseño de marca que reflejara nuestros nuevos valores corporativos. El equipo logró capturar nuestra esencia a la perfección. 100% recomendados."</p>
-                            <div class="flex items-center gap-4 pt-5 border-t border-brand-gray/70 mt-auto">
-                                <div class="w-11 h-11 bg-brand-accent rounded-full flex items-center justify-center text-white font-extrabold text-sm shrink-0 shadow-md">LG</div>
+                            <p class="text-brand-textSoft font-medium mb-6 sm:mb-8 flex-grow leading-relaxed text-sm sm:text-[15px]">"Buscábamos un rediseño de marca que reflejara nuestros nuevos valores corporativos. El equipo logró capturar nuestra esencia a la perfección. 100% recomendados."</p>
+                            <div class="flex items-center gap-3.5 pt-4 sm:pt-5 border-t border-brand-gray/70 mt-auto">
+                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-accent rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0 shadow-md">LG</div>
                                 <div><h5 class="font-extrabold text-brand-textDark text-sm">Laura Gómez</h5><p class="text-[11px] text-brand-accent font-bold uppercase tracking-wider mt-0.5">Dir. Creativa, Lumina</p></div>
                             </div>
                         </div>
-                        <div class="glass-card p-8 rounded-[32px] reveal delay-200 flex flex-col group interactive-el">
-                            <div class="w-11 h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
+                        <div class="glass-card p-6 sm:p-8 rounded-[28px] sm:rounded-[32px] reveal delay-200 flex flex-col group interactive-el">
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
                             </div>
-                            <p class="text-brand-textSoft font-medium mb-8 flex-grow leading-relaxed text-[15px]">"La entrega fue rápida y el catálogo digital interactivo nos ha ayudado a cerrar ventas mucho más rápido a través de WhatsApp. Un excelente servicio integral."</p>
-                            <div class="flex items-center gap-4 pt-5 border-t border-brand-gray/70 mt-auto">
-                                <div class="w-11 h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-sm shrink-0">AF</div>
+                            <p class="text-brand-textSoft font-medium mb-6 sm:mb-8 flex-grow leading-relaxed text-sm sm:text-[15px]">"La entrega fue rápida y el catálogo digital interactivo nos ha ayudado a cerrar ventas mucho más rápido a través de WhatsApp. Un excelente servicio integral."</p>
+                            <div class="flex items-center gap-3.5 pt-4 sm:pt-5 border-t border-brand-gray/70 mt-auto">
+                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0">AF</div>
                                 <div><h5 class="font-extrabold text-brand-textDark text-sm">Andrés Forero</h5><p class="text-[11px] text-brand-accent font-bold uppercase tracking-wider mt-0.5">Fundador, EcoStore</p></div>
                             </div>
                         </div>
@@ -373,20 +417,20 @@
             </section>
 
             <!-- Instagram Feed -->
-            <section class="py-20 lg:py-24 bg-white relative overflow-hidden border-t border-brand-gray/60">
-                <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
-                    <div class="text-center mb-12 reveal">
-                        <span class="text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-3">Últimos Proyectos</span>
+            <section class="py-16 sm:py-20 lg:py-24 bg-white relative overflow-hidden border-t border-brand-gray/60">
+                <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
+                    <div class="text-center mb-10 sm:mb-12 reveal">
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Últimos Proyectos</span>
                         <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">SÍGUENOS EN INSTAGRAM</h3>
                     </div>
                     
-                    <div class="reveal delay-100 w-full rounded-[32px] overflow-hidden shadow-[0_20px_50px_-15px_rgba(15,17,21,0.08)] border border-brand-gray/80 bg-brand-light p-3 sm:p-5">
+                    <div class="reveal delay-100 w-full rounded-[26px] sm:rounded-[32px] overflow-hidden shadow-[0_20px_50px_-15px_rgba(15,17,21,0.08)] border border-brand-gray/80 bg-brand-light p-2.5 sm:p-5">
                         <script src="https://elfsightcdn.com/platform.js" async></script>
                         <div class="elfsight-app-bc6f760e-4796-43eb-a7d6-22536e6cfcff" data-elfsight-app-lazy></div>
                     </div>
                     
-                    <div class="mt-12 text-center reveal delay-200">
-                        <a href="https://www.instagram.com/eqbstudio/" target="_blank" class="interactive-el inline-flex items-center justify-center px-9 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-[0.18em] uppercase hover:bg-brand-accent transition-all duration-300 rounded-full shadow-lg hover:shadow-[0_14px_30px_-6px_rgba(255,106,0,0.45)] hover:-translate-y-1 gap-3">
+                    <div class="mt-10 sm:mt-12 text-center reveal delay-200">
+                        <a href="https://www.instagram.com/eqbstudio/" target="_blank" class="interactive-el inline-flex items-center justify-center px-8 sm:px-9 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-[0.18em] uppercase hover:bg-brand-accent active:scale-[0.98] transition-all duration-300 rounded-full shadow-lg hover:shadow-[0_14px_30px_-6px_rgba(255,106,0,0.45)] hover:-translate-y-1 gap-3">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                             @eqbstudio
                         </a>
@@ -397,88 +441,88 @@
 
         <!-- ================= PÁGINA: NOSOTROS ================= -->
         <div id="page-nosotros" class="page-view">
-            <section class="py-16 lg:py-24 bg-white relative overflow-hidden">
-                <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
-                    <div class="max-w-4xl mb-16 reveal">
-                        <span class="text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-3">Nuestra Esencia</span>
-                        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark tracking-tight mb-6">ECOSISTEMAS DIGITALES CON PROPÓSITO</h2>
-                        <p class="text-brand-textSoft font-medium text-lg sm:text-xl leading-relaxed border-l-4 border-brand-accent pl-6">
+            <section class="py-12 sm:py-16 lg:py-24 bg-white relative overflow-hidden">
+                <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
+                    <div class="max-w-4xl mb-12 sm:mb-16 reveal">
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Nuestra Esencia</span>
+                        <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-black text-brand-textDark tracking-tight mb-5 sm:mb-6">ECOSISTEMAS DIGITALES CON PROPÓSITO</h2>
+                        <p class="text-brand-textSoft font-medium text-base sm:text-xl leading-relaxed border-l-4 border-brand-accent pl-4 sm:pl-6">
                             No creamos elementos aislados; desarrollamos ecosistemas visuales y digitales listos para operar y generar valor real a su empresa.
                         </p>
                     </div>
 
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-                        <div class="lg:col-span-7 flex flex-col gap-5">
-                            <div class="glass-card p-7 sm:p-9 rounded-[30px] reveal flex flex-col sm:flex-row items-start sm:items-center gap-6 group interactive-el">
-                                <div class="w-16 h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
-                                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+                        <div class="lg:col-span-7 flex flex-col gap-4 sm:gap-5">
+                            <div class="glass-card p-6 sm:p-9 rounded-[26px] sm:rounded-[30px] reveal flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 group interactive-el">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
+                                    <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
                                 </div>
                                 <div>
-                                    <h4 class="font-display text-xl sm:text-2xl font-extrabold text-brand-textDark mb-1.5">Atención Cercana</h4>
+                                    <h4 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Atención Cercana</h4>
                                     <p class="text-brand-textSoft text-sm sm:text-base font-medium leading-relaxed">Atención personalizada y dedicada para cada cliente durante todo el proceso creativo.</p>
                                 </div>
                             </div>
-                            <div class="glass-card p-7 sm:p-9 rounded-[30px] reveal delay-100 flex flex-col sm:flex-row items-start sm:items-center gap-6 group interactive-el">
-                                <div class="w-16 h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
-                                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                            <div class="glass-card p-6 sm:p-9 rounded-[26px] sm:rounded-[30px] reveal delay-100 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 group interactive-el">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
+                                    <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
                                 </div>
                                 <div>
-                                    <h4 class="font-display text-xl sm:text-2xl font-extrabold text-brand-textDark mb-1.5">Diseños Modernos</h4>
+                                    <h4 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Diseños Modernos</h4>
                                     <p class="text-brand-textSoft text-sm sm:text-base font-medium leading-relaxed">Creaciones funcionales y estéticamente atractivas, adaptadas a las tendencias actuales.</p>
                                 </div>
                             </div>
-                            <div class="glass-card p-7 sm:p-9 rounded-[30px] reveal delay-200 flex flex-col sm:flex-row items-start sm:items-center gap-6 group interactive-el">
-                                <div class="w-16 h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
-                                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
+                            <div class="glass-card p-6 sm:p-9 rounded-[26px] sm:rounded-[30px] reveal delay-200 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 group interactive-el">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
+                                    <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
                                 </div>
                                 <div>
-                                    <h4 class="font-display text-xl sm:text-2xl font-extrabold text-brand-textDark mb-1.5">Entrega Profesional</h4>
+                                    <h4 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Entrega Profesional</h4>
                                     <p class="text-brand-textSoft text-sm sm:text-base font-medium leading-relaxed">Cumplimos rigurosamente con los plazos y los altos estándares de calidad establecidos.</p>
                                 </div>
                             </div>
                         </div>
                         
-                        <div class="lg:col-span-5 relative flex justify-center reveal-right pt-6 lg:pt-0 pointer-events-none">
-                            <div class="absolute w-[340px] h-[340px] bg-brand-accent/15 blur-[90px] rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-blob"></div>
-                            <img src="https://www.image2url.com/r2/default/images/1782663913038-eaa39201-f81e-43d7-aed0-ef120710283c.png" alt="Nosotros EQB" class="w-full max-w-[360px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.4">
+                        <div class="lg:col-span-5 relative flex justify-center reveal-right pt-4 lg:pt-0 pointer-events-none">
+                            <div class="absolute w-[260px] sm:w-[340px] h-[260px] sm:h-[340px] bg-brand-accent/15 blur-[80px] sm:blur-[90px] rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-blob"></div>
+                            <img src="https://www.image2url.com/r2/default/images/1782663913038-eaa39201-f81e-43d7-aed0-ef120710283c.png" alt="Nosotros EQB" class="w-full max-w-[280px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.2">
                         </div>
                     </div>
                 </div>
             </section>
 
             <!-- Metodología -->
-            <section class="py-20 lg:py-28 bg-brand-textDark relative overflow-hidden">
+            <section class="py-16 sm:py-20 lg:py-28 bg-brand-textDark relative overflow-hidden">
                 <div class="absolute -top-40 right-0 w-1/2 h-full bg-brand-accent/15 blur-[150px] pointer-events-none"></div>
                 <div class="absolute -bottom-40 left-0 w-1/2 h-full bg-brand-accent/10 blur-[150px] pointer-events-none"></div>
                 
-                <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
-                    <div class="text-center mb-20 reveal">
-                        <span class="text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-3">Metodología Comprobada</span>
+                <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
+                    <div class="text-center mb-14 sm:mb-20 reveal">
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Metodología Comprobada</span>
                         <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white uppercase tracking-tight">NUESTRO PROCESO</h3>
                     </div>
                     
-                    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-6 relative">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 sm:gap-8 md:gap-6 relative">
                         <div class="hidden md:block absolute top-11 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-accent via-white/15 to-white/10 rounded-full z-0"></div>
                         
                         <div class="relative z-10 text-center reveal group interactive-el">
-                            <div class="w-22 h-22 w-[88px] h-[88px] mx-auto bg-brand-textDark border-2 border-brand-accent text-brand-accent rounded-3xl flex items-center justify-center font-display text-3xl font-black mb-7 shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">1</div>
-                            <h4 class="font-display text-xl font-extrabold text-white mb-3">Descubrimiento</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-3">Analizamos tu marca, objetivos y competencia para trazar una ruta clara.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-brand-textDark border-2 border-brand-accent text-brand-accent rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">1</div>
+                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Descubrimiento</h4>
+                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Analizamos tu marca, objetivos y competencia para trazar una ruta clara.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-100 group interactive-el">
-                            <div class="w-[88px] h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-3xl font-black mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">2</div>
-                            <h4 class="font-display text-xl font-extrabold text-white mb-3">Estrategia</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-3">Presentamos conceptos visuales y arquitectura funcional del proyecto.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">2</div>
+                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Estrategia</h4>
+                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Presentamos conceptos visuales y arquitectura funcional del proyecto.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-200 group interactive-el">
-                            <div class="w-[88px] h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-3xl font-black mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">3</div>
-                            <h4 class="font-display text-xl font-extrabold text-white mb-3">Desarrollo</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-3">Damos vida al proyecto con diseño moderno, iteraciones y optimización.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">3</div>
+                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Desarrollo</h4>
+                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Damos vida al proyecto con diseño moderno, iteraciones y optimización.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-300 group interactive-el">
-                            <div class="w-[88px] h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-3xl font-black mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">4</div>
-                            <h4 class="font-display text-xl font-extrabold text-white mb-3">Lanzamiento</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-3">Realizamos pruebas finales y entregamos tu proyecto listo para impactar.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">4</div>
+                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Lanzamiento</h4>
+                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Realizamos pruebas finales y entregamos tu proyecto listo para impactar.</p>
                         </div>
                     </div>
                 </div>
@@ -487,47 +531,47 @@
 
         <!-- ================= PÁGINA: SERVICIOS ================= -->
         <div id="page-servicios" class="page-view">
-            <section class="py-16 lg:py-24 bg-mesh-dots relative border-b border-brand-gray/60">
-                <div class="absolute right-[0%] top-[8%] opacity-35 pointer-events-none parallax-wrapper hidden sm:block" data-speed="1.1">
+            <section class="py-12 sm:py-16 lg:py-24 bg-mesh-dots relative border-b border-brand-gray/60">
+                <div class="absolute right-[0%] top-[8%] opacity-35 pointer-events-none parallax-wrapper hidden md:block" data-speed="1.1">
                     <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/v1782664134/no_bg_image_3_fozthi.png" alt="Decoración 3D" class="w-[200px] md:w-[580px] levitate-slow">
                 </div>
-                <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
-                    <div class="text-center md:text-left mb-14 reveal">
-                        <span class="text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-3">Catálogo de Soluciones</span>
+                <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
+                    <div class="text-center md:text-left mb-10 sm:mb-14 reveal">
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Catálogo de Soluciones</span>
                         <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">¿QUÉ NECESITAS HOY?</h3>
                     </div>
 
-                    <div class="flex flex-col lg:flex-row gap-8 lg:gap-10">
-                        <div class="w-full lg:w-1/4 flex flex-row lg:flex-col gap-3 overflow-x-auto lg:overflow-visible pb-4 lg:pb-0 reveal no-scrollbar shrink-0">
-                            <button onclick="renderService('web')" id="btn-web" class="interactive-el tab-btn active flex items-center gap-3.5 w-full text-left px-5 py-4 rounded-2xl text-sm font-bold text-brand-textSoft whitespace-nowrap lg:whitespace-normal bg-white/50 hover:bg-white border border-brand-gray/70">
-                                <span class="w-10 h-10 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></span>
-                                Páginas Web
+                    <div class="flex flex-col lg:flex-row gap-6 sm:gap-8 lg:gap-10">
+                        <div class="w-full lg:w-1/4 grid grid-cols-2 sm:flex sm:flex-row lg:flex-col gap-2.5 sm:gap-3 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0 reveal no-scrollbar shrink-0">
+                            <button onclick="renderService('web')" id="btn-web" class="interactive-el tab-btn active flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></span>
+                                <span class="leading-tight">Páginas Web</span>
                             </button>
-                            <button onclick="renderService('marca')" id="btn-marca" class="interactive-el tab-btn flex items-center gap-3.5 w-full text-left px-5 py-4 rounded-2xl text-sm font-bold text-brand-textSoft whitespace-nowrap lg:whitespace-normal bg-white/50 hover:bg-white border border-brand-gray/70">
-                                <span class="w-10 h-10 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2-1 4-2 7-2 2.5 0 4.5 1 6.5 2a1 1 0 0 1 1 1z"></path></svg></span>
-                                Creación de Marca
+                            <button onclick="renderService('marca')" id="btn-marca" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2-1 4-2 7-2 2.5 0 4.5 1 6.5 2a1 1 0 0 1 1 1z"></path></svg></span>
+                                <span class="leading-tight">Creación de Marca</span>
                             </button>
-                            <button onclick="renderService('catalogos')" id="btn-catalogos" class="interactive-el tab-btn flex items-center gap-3.5 w-full text-left px-5 py-4 rounded-2xl text-sm font-bold text-brand-textSoft whitespace-nowrap lg:whitespace-normal bg-white/50 hover:bg-white border border-brand-gray/70">
-                                <span class="w-10 h-10 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span>
-                                Catálogos Digitales
+                            <button onclick="renderService('catalogos')" id="btn-catalogos" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span>
+                                <span class="leading-tight">Catálogos Digitales</span>
                             </button>
-                            <button onclick="renderService('vcard')" id="btn-vcard" class="interactive-el tab-btn flex items-center gap-3.5 w-full text-left px-5 py-4 rounded-2xl text-sm font-bold text-brand-textSoft whitespace-nowrap lg:whitespace-normal bg-white/50 hover:bg-white border border-brand-gray/70">
-                                <span class="w-10 h-10 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span>
-                                vCard Digitales
+                            <button onclick="renderService('vcard')" id="btn-vcard" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span>
+                                <span class="leading-tight">vCard Digitales</span>
                             </button>
-                            <button onclick="renderService('nfc')" id="btn-nfc" class="interactive-el tab-btn flex items-center gap-3.5 w-full text-left px-5 py-4 rounded-2xl text-sm font-bold text-brand-textSoft whitespace-nowrap lg:whitespace-normal bg-white/50 hover:bg-white border border-brand-gray/70">
-                                <span class="w-10 h-10 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M6 10a6 6 0 0 1 12 0"></path><path d="M12 14v4"></path></svg></span>
-                                Tarjetas NFC
+                            <button onclick="renderService('nfc')" id="btn-nfc" class="interactive-el tab-btn col-span-2 sm:col-span-1 flex items-center justify-center sm:justify-start gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M6 10a6 6 0 0 1 12 0"></path><path d="M12 14v4"></path></svg></span>
+                                <span class="leading-tight">Tarjetas NFC</span>
                             </button>
                         </div>
 
-                        <div class="w-full lg:w-3/4 min-h-[450px]">
-                            <div id="service-header" class="mb-8 reveal delay-100 glass-card p-7 sm:p-9 rounded-[32px] relative overflow-hidden">
+                        <div class="w-full lg:w-3/4 min-h-[420px]">
+                            <div id="service-header" class="mb-6 sm:mb-8 reveal delay-100 glass-card p-6 sm:p-9 rounded-[28px] sm:rounded-[32px] relative overflow-hidden">
                                 <div class="absolute right-0 top-0 w-40 h-40 bg-brand-accent/10 rounded-full blur-[50px] pointer-events-none"></div>
-                                <h3 id="service-title" class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-brand-textDark mb-3 uppercase tracking-tight">Cargando...</h3>
-                                <p id="service-desc" class="text-brand-textSoft max-w-3xl text-base sm:text-lg font-medium leading-relaxed">Por favor espere.</p>
+                                <h3 id="service-title" class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-brand-textDark mb-2.5 sm:mb-3 uppercase tracking-tight">Cargando...</h3>
+                                <p id="service-desc" class="text-brand-textSoft max-w-3xl text-sm sm:text-lg font-medium leading-relaxed">Por favor espere.</p>
                             </div>
-                            <div id="service-plans" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                            <div id="service-plans" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
                                 <!-- JS injects here -->
                             </div>
                         </div>
@@ -536,42 +580,42 @@
             </section>
 
             <!-- FAQ -->
-            <section class="py-20 lg:py-28 bg-white relative">
-                <div class="max-w-[820px] mx-auto px-5 sm:px-8 relative z-10">
-                    <div class="text-center mb-14 reveal">
+            <section class="py-16 sm:py-20 lg:py-28 bg-white relative">
+                <div class="max-w-[820px] mx-auto px-4 sm:px-8 relative z-10">
+                    <div class="text-center mb-12 sm:mb-14 reveal">
                         <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">Preguntas <span class="text-brand-accent">Frecuentes</span></h2>
-                        <p class="mt-3 text-brand-textSoft font-medium text-base sm:text-lg">Resolvemos tus dudas antes de iniciar tu proyecto.</p>
+                        <p class="mt-3 text-brand-textSoft font-medium text-sm sm:text-lg">Resolvemos tus dudas antes de iniciar tu proyecto.</p>
                     </div>
-                    <div class="space-y-4 reveal delay-100">
+                    <div class="space-y-3.5 sm:space-y-4 reveal delay-100">
                         <div class="faq-item border border-brand-gray rounded-2xl overflow-hidden bg-brand-light/70 transition-all hover:border-brand-accent/40 interactive-el">
-                            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
-                                <span class="font-extrabold text-brand-textDark text-sm sm:text-base">¿Cuánto tiempo toma diseñar una página web?</span>
-                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+                            <button class="faq-btn w-full px-5 sm:px-6 py-4.5 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                                <span class="font-extrabold text-brand-textDark text-sm sm:text-base pr-2">¿Cuánto tiempo toma diseñar una página web?</span>
+                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
                             </button>
                             <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
-                                <div class="px-6 pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
+                                <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
                                     Depende de la complejidad, pero nuestros planes profesionales suelen estar listos en un periodo de entre 2 y 4 semanas tras recibir la información de tu negocio.
                                 </div>
                             </div>
                         </div>
                         <div class="faq-item border border-brand-gray rounded-2xl overflow-hidden bg-brand-light/70 transition-all hover:border-brand-accent/40 interactive-el">
-                            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
-                                <span class="font-extrabold text-brand-textDark text-sm sm:text-base">¿Cuáles son los métodos de pago?</span>
-                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+                            <button class="faq-btn w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                                <span class="font-extrabold text-brand-textDark text-sm sm:text-base pr-2">¿Cuáles son los métodos de pago?</span>
+                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
                             </button>
                             <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
-                                <div class="px-6 pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
+                                <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
                                     Aceptamos transferencias bancarias locales, tarjetas y pagos internacionales. Nuestra modalidad estándar es 50% anticipo para iniciar y 50% contra entrega.
                                 </div>
                             </div>
                         </div>
                         <div class="faq-item border border-brand-gray rounded-2xl overflow-hidden bg-brand-light/70 transition-all hover:border-brand-accent/40 interactive-el">
-                            <button class="faq-btn w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
-                                <span class="font-extrabold text-brand-textDark text-sm sm:text-base">¿Incluyen el dominio y hosting?</span>
-                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+                            <button class="faq-btn w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                                <span class="font-extrabold text-brand-textDark text-sm sm:text-base pr-2">¿Incluyen el dominio y hosting?</span>
+                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
                             </button>
                             <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
-                                <div class="px-6 pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
+                                <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
                                     ¡Sí! Todos nuestros planes Profesional y Empresarial incluyen el registro de tu dominio personalizado y alojamiento de alta velocidad gratuito el primer año.
                                 </div>
                             </div>
@@ -583,94 +627,94 @@
 
         <!-- ================= PÁGINA: PORTAFOLIO ================= -->
         <div id="page-portafolio" class="page-view">
-            <section class="py-16 lg:py-28 bg-mesh-dots relative overflow-hidden border-b border-brand-gray/60">
-                <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 relative z-10">
-                    <div class="text-center mb-16 sm:mb-20 reveal relative">
-                        <span class="text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-3">Casos de Éxito</span>
+            <section class="py-12 sm:py-16 lg:py-28 bg-mesh-dots relative overflow-hidden border-b border-brand-gray/60">
+                <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
+                    <div class="text-center mb-12 sm:mb-20 reveal relative">
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Casos de Éxito</span>
                         <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-brand-textDark uppercase tracking-tight relative z-10">NUESTRO PORTAFOLIO</h3>
-                        <p class="mt-5 text-brand-textSoft font-medium text-base sm:text-lg max-w-2xl mx-auto">Explora una selección de marcas que hemos impulsado a través de diseño estratégico y desarrollo web de alto nivel.</p>
+                        <p class="mt-4 sm:mt-5 text-brand-textSoft font-medium text-sm sm:text-lg max-w-2xl mx-auto">Explora una selección de marcas que hemos impulsado a través de diseño estratégico y desarrollo web de alto nivel.</p>
                     </div>
 
                     <!-- Galería de Proyectos (Grid) -->
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
                         
                         <!-- Proyecto 1 -->
-                        <div class="group relative overflow-hidden rounded-[32px] h-[360px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
+                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
                             <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Proyecto Web" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/45 to-transparent opacity-85 group-hover:opacity-95 transition-opacity duration-400"></div>
-                            <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-2">Desarrollo Web</span>
-                                <h4 class="font-display text-white text-2xl font-black mb-2.5 tracking-tight">Plataforma TechFlow</h4>
-                                <p class="text-white/80 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-5 line-clamp-2">Rediseño completo de experiencia de usuario y desarrollo de sitio corporativo.</p>
-                                <button onclick="selectPlan('Páginas Web', 'Cotizar proyecto similar a TechFlow')" class="opacity-0 group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-white hover:text-brand-accent">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
+                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Desarrollo Web</span>
+                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Plataforma TechFlow</h4>
+                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Rediseño completo de experiencia de usuario y desarrollo de sitio corporativo.</p>
+                                <button onclick="selectPlan('Páginas Web', 'Cotizar proyecto similar a TechFlow')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
                                     Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 2 -->
-                        <div class="group relative overflow-hidden rounded-[32px] h-[360px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
+                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
                             <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop" alt="Proyecto Marca" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/45 to-transparent opacity-85 group-hover:opacity-95 transition-opacity duration-400"></div>
-                            <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-2">Identidad de Marca</span>
-                                <h4 class="font-display text-white text-2xl font-black mb-2.5 tracking-tight">Lumina Studio</h4>
-                                <p class="text-white/80 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-5 line-clamp-2">Creación de identidad visual, paleta de colores y manual de marca corporativo.</p>
-                                <button onclick="selectPlan('Identidad de Marca', 'Cotizar proyecto similar a Lumina')" class="opacity-0 group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-white hover:text-brand-accent">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
+                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Identidad de Marca</span>
+                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Lumina Studio</h4>
+                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Creación de identidad visual, paleta de colores y manual de marca corporativo.</p>
+                                <button onclick="selectPlan('Identidad de Marca', 'Cotizar proyecto similar a Lumina')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
                                     Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 3 -->
-                        <div class="group relative overflow-hidden rounded-[32px] h-[360px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
+                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
                             <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=80&w=800&auto=format&fit=crop" alt="Catálogo Digital" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/45 to-transparent opacity-85 group-hover:opacity-95 transition-opacity duration-400"></div>
-                            <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-2">Catálogo Digital</span>
-                                <h4 class="font-display text-white text-2xl font-black mb-2.5 tracking-tight">Colección EcoWear</h4>
-                                <p class="text-white/80 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-5 line-clamp-2">Diagramación y diseño interactivo de catálogo de ventas optimizado para WhatsApp.</p>
-                                <button onclick="selectPlan('Catálogos Digitales', 'Cotizar catálogo similar a EcoWear')" class="opacity-0 group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-white hover:text-brand-accent">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
+                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Catálogo Digital</span>
+                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Colección EcoWear</h4>
+                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Diagramación y diseño interactivo de catálogo de ventas optimizado para WhatsApp.</p>
+                                <button onclick="selectPlan('Catálogos Digitales', 'Cotizar catálogo similar a EcoWear')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
                                     Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 4 -->
-                        <div class="group relative overflow-hidden rounded-[32px] h-[360px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
+                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
                             <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop" alt="vCard Digital" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/45 to-transparent opacity-85 group-hover:opacity-95 transition-opacity duration-400"></div>
-                            <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-2">vCard & NFC</span>
-                                <h4 class="font-display text-white text-2xl font-black mb-2.5 tracking-tight">Tarjetas Smart</h4>
-                                <p class="text-white/80 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-5 line-clamp-2">Implementación de tarjetas de presentación digitales con tecnología NFC para ejecutivos.</p>
-                                <button onclick="selectPlan('vCard Digitales', 'Cotizar vCard similar a Smart')" class="opacity-0 group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-white hover:text-brand-accent">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
+                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">vCard & NFC</span>
+                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Tarjetas Smart</h4>
+                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Implementación de tarjetas de presentación digitales con tecnología NFC para ejecutivos.</p>
+                                <button onclick="selectPlan('vCard Digitales', 'Cotizar vCard similar a Smart')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
                                     Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 5 -->
-                        <div class="group relative overflow-hidden rounded-[32px] h-[360px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
+                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
                             <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Desarrollo a Medida" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/45 to-transparent opacity-85 group-hover:opacity-95 transition-opacity duration-400"></div>
-                            <div class="absolute bottom-0 left-0 w-full p-8 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-2">Web Empresarial</span>
-                                <h4 class="font-display text-white text-2xl font-black mb-2.5 tracking-tight">Grupo Inmobiliario</h4>
-                                <p class="text-white/80 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-5 line-clamp-2">Página web corporativa con buscador avanzado y optimización SEO local.</p>
-                                <button onclick="selectPlan('Páginas Web', 'Cotizar web similar a Inmobiliaria')" class="opacity-0 group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-white hover:text-brand-accent">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
+                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Web Empresarial</span>
+                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Grupo Inmobiliario</h4>
+                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Página web corporativa con buscador avanzado y optimización SEO local.</p>
+                                <button onclick="selectPlan('Páginas Web', 'Cotizar web similar a Inmobiliaria')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
                                     Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Panel Call to Action -->
-                        <div class="group relative overflow-hidden rounded-[32px] h-[360px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 bg-brand-textDark shadow-[0_15px_35px_-10px_rgba(15,17,21,0.2)] flex flex-col items-center justify-center text-center p-8 border-2 border-brand-textDark hover:border-brand-accent transition-all duration-400" onclick="navigate('contacto')">
-                            <div class="w-16 h-16 rounded-2xl bg-brand-accent/15 flex items-center justify-center text-brand-accent mb-6 group-hover:scale-110 group-hover:bg-brand-accent group-hover:text-white transition-all duration-400">
-                                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg>
+                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[300px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 bg-brand-textDark shadow-[0_15px_35px_-10px_rgba(15,17,21,0.2)] flex flex-col items-center justify-center text-center p-7 sm:p-8 border-2 border-brand-textDark hover:border-brand-accent active:scale-[0.98] transition-all duration-400" onclick="navigate('contacto')">
+                            <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-brand-accent/15 flex items-center justify-center text-brand-accent mb-5 sm:mb-6 group-hover:scale-110 group-hover:bg-brand-accent group-hover:text-white transition-all duration-400">
+                                <svg class="w-7 h-7 sm:w-8 sm:h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg>
                             </div>
-                            <h4 class="font-display text-white text-2xl font-black mb-3 tracking-tight">Tu Marca Aquí</h4>
-                            <p class="text-white/65 text-sm font-medium mb-6 max-w-xs">Estamos listos para convertir tu idea en nuestro próximo gran caso de éxito.</p>
+                            <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2.5 tracking-tight">Tu Marca Aquí</h4>
+                            <p class="text-white/65 text-xs sm:text-sm font-medium mb-5 sm:mb-6 max-w-xs">Estamos listos para convertir tu idea en nuestro próximo gran caso de éxito.</p>
                             <span class="inline-flex items-center text-xs font-extrabold uppercase tracking-[0.2em] text-brand-accent">
                                 Iniciar Proyecto <svg class="w-4 h-4 ml-2 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                             </span>
@@ -683,12 +727,12 @@
 
         <!-- ================= PÁGINA: QR (vCard) ================= -->
         <div id="page-qr" class="page-view">
-            <section class="pt-10 pb-20 lg:pt-20 lg:pb-28 bg-[radial-gradient(circle_at_top_right,#FFFFFF_0%,#EAECEF_100%)] relative overflow-hidden border-b border-brand-gray/60 min-h-[calc(100vh-96px)] flex items-center">
+            <section class="pt-8 pb-16 lg:pt-20 lg:pb-28 bg-[radial-gradient(circle_at_top_right,#FFFFFF_0%,#EAECEF_100%)] relative overflow-hidden border-b border-brand-gray/60 min-h-[calc(100vh-80px)] flex items-center">
                 
-                <div class="absolute -left-40 top-20 w-[500px] h-[500px] bg-brand-accent/10 blur-[120px] rounded-full pointer-events-none z-0 animate-blob"></div>
+                <div class="absolute -left-40 top-20 w-[320px] sm:w-[500px] h-[320px] sm:h-[500px] bg-brand-accent/10 blur-[120px] rounded-full pointer-events-none z-0 animate-blob"></div>
                 <div class="absolute right-0 bottom-0 w-1/3 h-1/3 bg-brand-accent/10 blur-[100px] rounded-tl-full pointer-events-none z-0"></div>
 
-                <div class="max-w-[1360px] w-full mx-auto px-5 sm:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start lg:items-center">
+                <div class="max-w-[1360px] w-full mx-auto px-4 sm:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start lg:items-center">
                     
                     <div class="hidden lg:flex flex-col justify-center text-left reveal-left pl-4 xl:pl-12">
                         <span class="inline-block py-2 px-5 bg-white border border-brand-gray/90 rounded-full text-[10px] font-extrabold text-brand-accent uppercase tracking-[0.2em] mb-6 shadow-sm w-max">
@@ -710,73 +754,73 @@
                     <div class="flex justify-center items-center relative reveal-right w-full">
                         <div class="absolute w-[80%] h-[80%] bg-white/60 rounded-full blur-[70px] pointer-events-none z-0"></div>
 
-                        <div class="w-full max-w-[400px] bg-white rounded-[34px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.14)] border border-white relative overflow-hidden flex flex-col z-10">
+                        <div class="w-full max-w-[400px] bg-white rounded-[30px] sm:rounded-[34px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.14)] border border-white relative overflow-hidden flex flex-col z-10">
                             <div class="absolute inset-x-0 bottom-28 flex justify-center pointer-events-none opacity-[0.06] z-0">
-                                <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Eqbito Marca de Agua" class="w-[280px] h-auto object-contain">
+                                <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Eqbito Marca de Agua" class="w-[260px] sm:w-[280px] h-auto object-contain">
                             </div>
 
-                            <div class="relative h-56 bg-brand-textDark clip-header flex justify-center items-start overflow-hidden">
+                            <div class="relative h-52 sm:h-56 bg-brand-textDark clip-header flex justify-center items-start overflow-hidden">
                                 <div class="absolute w-[220px] h-[220px] bg-brand-accent/35 blur-[50px] rounded-full -top-10 left-1/2 transform -translate-x-1/2 pointer-events-none z-0"></div>
                                 
                                 <div class="absolute inset-x-0 bottom-3 flex justify-center items-end z-10 h-full max-h-[85%] select-none">
                                     <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Eqbito Portada" class="w-auto h-full object-contain levitate drop-shadow-[0_10px_20px_rgba(255,106,0,0.2)]">
                                 </div>
 
-                                <div class="relative z-20 text-center pt-6">
+                                <div class="relative z-20 text-center pt-5 sm:pt-6">
                                     <span class="text-[9px] text-brand-accent font-extrabold uppercase tracking-[0.25em] bg-brand-textDark/85 py-1.5 px-3.5 rounded-full border border-white/10 backdrop-blur-sm">Tarjeta de Contacto</span>
                                 </div>
                             </div>
 
-                            <div class="flex justify-center -mt-16 relative z-30">
-                                <div class="w-28 h-28 bg-white rounded-full border-[5px] border-white shadow-[0_12px_28px_rgba(15,17,21,0.16)] overflow-hidden flex items-center justify-center p-4 relative transition-transform hover:scale-105 duration-300">
+                            <div class="flex justify-center -mt-14 sm:-mt-16 relative z-30">
+                                <div class="w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full border-[5px] border-white shadow-[0_12px_28px_rgba(15,17,21,0.16)] overflow-hidden flex items-center justify-center p-3.5 sm:p-4 relative transition-transform hover:scale-105 duration-300">
                                     <div class="absolute inset-0 bg-gradient-to-tr from-brand-light to-white"></div>
                                     <img src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="EQB Logo" class="w-full h-full object-contain relative z-10">
                                 </div>
                             </div>
 
-                            <div class="text-center px-6 mt-4 relative z-10">
-                                <h1 class="font-display text-3xl font-black uppercase tracking-tight text-brand-textDark">EQB STUDIO</h1>
-                                <p class="text-[11px] text-brand-accent font-extrabold uppercase tracking-[0.2em] mt-1">Desarrollo Digital & Creativo</p>
-                                <p class="text-sm font-medium text-brand-textSoft mt-4 leading-relaxed max-w-[320px] mx-auto">
+                            <div class="text-center px-5 sm:px-6 mt-3.5 sm:mt-4 relative z-10">
+                                <h1 class="font-display text-2xl sm:text-3xl font-black uppercase tracking-tight text-brand-textDark">EQB STUDIO</h1>
+                                <p class="text-[10px] sm:text-[11px] text-brand-accent font-extrabold uppercase tracking-[0.2em] mt-1">Desarrollo Digital & Creativo</p>
+                                <p class="text-xs sm:text-sm font-medium text-brand-textSoft mt-3.5 sm:mt-4 leading-relaxed max-w-[320px] mx-auto">
                                     Diseñamos con propósito e innovamos con pasión. Impulsamos tu negocio con ecosistemas digitales de alto impacto.
                                 </p>
                             </div>
 
-                            <div class="px-6 mt-8 space-y-3.5 flex-grow pb-28 relative z-10">
-                                <a href="https://wa.me/573021192800" target="_blank" class="interactive-el w-full bg-brand-accent text-white border border-brand-accent hover:bg-brand-accentHover transition-all transform hover:-translate-y-1 rounded-2xl p-4 flex items-center justify-between shadow-lg shadow-brand-accent/30 group">
-                                    <div class="flex items-center gap-4">
-                                        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                            <div class="px-5 sm:px-6 mt-6 sm:mt-8 space-y-3 sm:space-y-3.5 flex-grow pb-24 sm:pb-28 relative z-10">
+                                <a href="https://wa.me/573021192800" target="_blank" class="interactive-el w-full bg-brand-accent text-white border border-brand-accent hover:bg-brand-accentHover active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between shadow-lg shadow-brand-accent/30 group">
+                                    <div class="flex items-center gap-3.5 sm:gap-4">
+                                        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center shrink-0">
                                             <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                                         </div>
-                                        <span class="text-sm font-extrabold uppercase tracking-widest text-left leading-tight">Chatear en<br>WhatsApp</span>
+                                        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-left leading-tight">Chatear en<br>WhatsApp</span>
                                     </div>
                                     <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </a>
 
-                                <button onclick="navigate('inicio')" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white transition-all transform hover:-translate-y-1 rounded-2xl p-4 flex items-center justify-between group">
-                                    <div class="flex items-center gap-4">
-                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm">
+                                <button onclick="navigate('inicio')" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between group">
+                                    <div class="flex items-center gap-3.5 sm:gap-4">
+                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm shrink-0">
                                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
                                         </div>
-                                        <span class="text-sm font-extrabold uppercase tracking-widest">Sitio Web</span>
+                                        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-widest">Sitio Web</span>
                                     </div>
                                     <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1 opacity-50 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg>
                                 </button>
 
-                                <a href="https://www.instagram.com/eqbstudio/" target="_blank" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white transition-all transform hover:-translate-y-1 rounded-2xl p-4 flex items-center justify-between group">
-                                    <div class="flex items-center gap-4">
-                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm">
+                                <a href="https://www.instagram.com/eqbstudio/" target="_blank" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between group">
+                                    <div class="flex items-center gap-3.5 sm:gap-4">
+                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm shrink-0">
                                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                                         </div>
-                                        <span class="text-sm font-extrabold uppercase tracking-widest">Instagram</span>
+                                        <span class="text-xs sm:text-sm font-extrabold uppercase tracking-widest">Instagram</span>
                                     </div>
                                     <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1 opacity-50 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg>
                                 </a>
                             </div>
 
-                            <div class="absolute bottom-0 left-0 w-full bg-white/95 backdrop-blur-md border-t border-brand-gray p-4 z-20">
-                                <button onclick="downloadVCard()" class="interactive-el w-full bg-brand-textDark text-white py-3.5 font-extrabold tracking-widest uppercase text-xs hover:bg-brand-accent hover:scale-[1.01] active:scale-[0.99] transition-all rounded-xl flex items-center justify-center gap-2 shadow-lg">
-                                    <svg class="w-5 h-5 text-brand-accent group-hover:text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+                            <div class="absolute bottom-0 left-0 w-full bg-white/95 backdrop-blur-md border-t border-brand-gray p-3.5 sm:p-4 z-20">
+                                <button onclick="downloadVCard()" class="interactive-el w-full bg-brand-textDark text-white py-3.5 font-extrabold tracking-widest uppercase text-xs hover:bg-brand-accent hover:scale-[1.01] active:scale-[0.98] transition-all rounded-xl flex items-center justify-center gap-2 shadow-lg">
+                                    <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
                                     Guardar Contacto
                                 </button>
                             </div>
@@ -788,44 +832,44 @@
 
         <!-- ================= PÁGINA: CONTACTO ================= -->
         <div id="page-contacto" class="page-view">
-            <section class="relative py-20 sm:py-28 lg:py-36 bg-brand-textDark overflow-hidden">
+            <section class="relative py-14 sm:py-24 lg:py-36 bg-brand-textDark overflow-hidden">
                 <div class="absolute right-0 top-0 w-2/3 h-full bg-brand-accent/20 blur-[150px] pointer-events-none animate-blob"></div>
                 <div class="absolute left-0 bottom-0 w-1/3 h-1/2 bg-brand-accent/15 blur-[150px] pointer-events-none"></div>
 
-                <div class="max-w-[1240px] mx-auto px-5 sm:px-8 relative z-10">
-                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="max-w-[1240px] mx-auto px-4 sm:px-8 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
                         <div class="text-center lg:text-left reveal-left relative">
-                            <span class="inline-block py-1.5 px-4 bg-white/10 text-brand-accent rounded-full text-[11px] font-extrabold uppercase tracking-[0.2em] mb-6">Contacto Directo</span>
-                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-black text-white uppercase tracking-tight mb-6 leading-[1.06] relative z-10">
+                            <span class="inline-block py-1.5 px-4 bg-white/10 text-brand-accent rounded-full text-[10px] sm:text-[11px] font-extrabold uppercase tracking-[0.2em] mb-5 sm:mb-6">Contacto Directo</span>
+                            <h2 class="font-display text-3xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-black text-white uppercase tracking-tight mb-5 sm:mb-6 leading-[1.08] relative z-10">
                                 ES HORA <br><span class="text-brand-accent">DE ESCALAR</span> <br>TU MARCA.
                             </h2>
-                            <p class="text-brand-gray/85 text-sm sm:text-base lg:text-lg font-medium max-w-md mx-auto lg:mx-0 mb-10 relative z-10 leading-relaxed">
+                            <p class="text-brand-gray/85 text-sm sm:text-base lg:text-lg font-medium max-w-md mx-auto lg:mx-0 mb-8 sm:mb-10 relative z-10 leading-relaxed">
                                 Seleccione el servicio, escriba sus detalles y envíenos la solicitud directamente a nuestro WhatsApp oficial para atención inmediata.
                             </p>
-                            <div class="hidden lg:inline-flex items-center gap-4 bg-white/5 border border-white/10 px-6 py-4 rounded-2xl text-white font-bold text-lg relative z-10 interactive-el">
-                                <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <a href="tel:+573021192800" class="inline-flex items-center gap-3 sm:gap-4 bg-white/5 border border-white/10 px-5 sm:px-6 py-3.5 sm:py-4 rounded-2xl text-white font-bold text-base sm:text-lg relative z-10 interactive-el hover:border-brand-accent/50 transition-colors">
+                                <svg class="w-6 h-6 sm:w-7 sm:h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                                 +57 302 119 2800
-                            </div>
-                            <div class="absolute right-[5%] bottom-[-10%] opacity-35 pointer-events-none parallax-wrapper hidden sm:block z-0" data-speed="1.5">
+                            </a>
+                            <div class="absolute right-[5%] bottom-[-10%] opacity-35 pointer-events-none parallax-wrapper hidden md:block z-0" data-speed="1.3">
                                 <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/v1782664272/no_bg_image_4_zjuest.png" alt="Decoración 3D" class="w-[150px] md:w-[320px] levitate-slow">
                             </div>
                         </div>
 
-                        <div class="bg-white/95 backdrop-blur-2xl p-8 sm:p-10 rounded-[36px] shadow-[0_25px_65px_rgba(0,0,0,0.45)] reveal-right border border-white/30 relative z-20 w-full">
-                            <form id="contact-form" class="space-y-5" onsubmit="handleFormSubmit(event)">
-                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="bg-white/95 backdrop-blur-2xl p-6 sm:p-10 rounded-[28px] sm:rounded-[36px] shadow-[0_25px_65px_rgba(0,0,0,0.45)] reveal-right border border-white/30 relative z-20 w-full">
+                            <form id="contact-form" class="space-y-4 sm:space-y-5" onsubmit="handleFormSubmit(event)">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                                     <div>
-                                        <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-2">Nombre</label>
-                                        <input type="text" id="nombre" required placeholder="Tu nombre" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-5 py-3.5 text-brand-textDark text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
+                                        <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Nombre</label>
+                                        <input type="text" id="nombre" required placeholder="Tu nombre" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
                                     </div>
                                     <div>
-                                        <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-2">Correo</label>
-                                        <input type="email" id="email" required placeholder="correo@empresa.com" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-5 py-3.5 text-brand-textDark text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
+                                        <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Correo</label>
+                                        <input type="email" id="email" required placeholder="correo@empresa.com" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
                                     </div>
                                 </div>
                                 <div>
-                                    <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-2">Servicio</label>
-                                    <select id="servicio-select" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-5 py-3.5 text-brand-textDark text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all custom-select font-bold">
+                                    <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Servicio</label>
+                                    <select id="servicio-select" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all custom-select font-bold">
                                         <option value="Páginas Web">Páginas Web</option>
                                         <option value="Identidad de Marca">Identidad de Marca</option>
                                         <option value="Catálogos Digitales">Catálogos Digitales</option>
@@ -835,10 +879,10 @@
                                     </select>
                                 </div>
                                 <div>
-                                    <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-2">Detalles del proyecto</label>
-                                    <textarea id="mensaje" rows="4" required class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-5 py-3.5 text-brand-textDark text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all resize-none font-medium" placeholder="Cuéntanos más sobre lo que necesitas..."></textarea>
+                                    <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Detalles del proyecto</label>
+                                    <textarea id="mensaje" rows="4" required class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all resize-none font-medium" placeholder="Cuéntanos más sobre lo que necesitas..."></textarea>
                                 </div>
-                                <button type="submit" class="interactive-el w-full bg-brand-accent text-white py-4.5 py-4 font-extrabold tracking-[0.18em] uppercase text-xs sm:text-sm hover:bg-brand-accentHover transition-all duration-300 hover:-translate-y-1 rounded-2xl shadow-[0_14px_30px_-6px_rgba(255,106,0,0.45)] flex justify-center items-center gap-3">
+                                <button type="submit" class="interactive-el w-full bg-brand-accent text-white py-4 font-extrabold tracking-[0.18em] uppercase text-xs sm:text-sm hover:bg-brand-accentHover active:scale-[0.98] transition-all duration-300 hover:-translate-y-1 rounded-2xl shadow-[0_14px_30px_-6px_rgba(255,106,0,0.45)] flex justify-center items-center gap-3">
                                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                                     Enviar a WhatsApp
                                 </button>
@@ -852,37 +896,37 @@
     </main>
 
     <!-- Footer y Marquesina -->
-    <footer class="bg-brand-textDark pt-16 pb-8 border-t border-white/5 relative z-20 mt-auto overflow-hidden">
-        <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-8 md:gap-10 mb-12 w-full">
+    <footer class="bg-brand-textDark pt-12 sm:pt-16 pb-24 md:pb-8 border-t border-white/5 relative z-20 mt-auto overflow-hidden">
+        <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 sm:gap-8 md:gap-10 mb-10 sm:mb-12 w-full">
                 
-                <div class="interactive-el text-center md:text-left shrink-0 z-10 bg-white p-4 sm:p-5 rounded-[24px] shadow-lg transition-transform duration-400 hover:-translate-y-1.5">
-                    <img class="h-12 sm:h-16 w-auto mx-auto md:mx-0 object-contain" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="EQB STUDIO Logo">
+                <div class="interactive-el text-center md:text-left shrink-0 z-10 bg-white p-3.5 sm:p-5 rounded-[20px] sm:rounded-[24px] shadow-lg transition-transform duration-400 hover:-translate-y-1.5">
+                    <img class="h-11 sm:h-16 w-auto mx-auto md:mx-0 object-contain" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="EQB STUDIO Logo">
                 </div>
                 
-                <div class="flex-grow w-full relative marquee-wrapper py-4 flex cursor-default">
-                    <div class="marquee-track items-center font-display text-white/20 font-black uppercase tracking-[0.2em] sm:tracking-[0.28em] text-lg sm:text-2xl lg:text-3xl">
-                        <span class="mx-6 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
+                <div class="flex-grow w-full relative marquee-wrapper py-3 sm:py-4 flex cursor-default">
+                    <div class="marquee-track items-center font-display text-white/20 font-black uppercase tracking-[0.18em] sm:tracking-[0.28em] text-base sm:text-2xl lg:text-3xl">
+                        <span class="mx-5 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
                         
-                        <span class="mx-6 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
-                        <span class="mx-6 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-brand-accent opacity-70 text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
                     </div>
                 </div>
 
                 <div class="flex items-center gap-4 shrink-0 z-10">
-                    <a href="https://www.instagram.com/eqbstudio/" target="_blank" class="interactive-el w-13 h-13 w-12 h-12 rounded-2xl border border-white/15 bg-white/5 backdrop-blur-sm flex items-center justify-center text-white hover:bg-brand-accent hover:border-brand-accent transition-all duration-300 shadow-lg hover:-translate-y-1">
+                    <a href="https://www.instagram.com/eqbstudio/" target="_blank" aria-label="Instagram" class="interactive-el w-12 h-12 rounded-2xl border border-white/15 bg-white/5 backdrop-blur-sm flex items-center justify-center text-white hover:bg-brand-accent hover:border-brand-accent active:scale-95 transition-all duration-300 shadow-lg hover:-translate-y-1">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                     </a>
                 </div>
             </div>
-            <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-brand-textSoft font-medium text-center sm:text-left gap-4 sm:gap-0">
+            <div class="border-t border-white/10 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-brand-textSoft font-medium text-center sm:text-left gap-3 sm:gap-0">
                 <p>&copy; 2026 EQB STUDIO. Todos los derechos reservados.</p>
                 <p class="font-extrabold uppercase tracking-[0.2em] text-brand-gray/50">Orden • Estrategia • Diseño</p>
             </div>
@@ -890,8 +934,8 @@
     </footer>
 
     <!-- Botón Flotante WhatsApp -->
-    <a href="https://wa.me/573021192800?text=Hola%20EQB%20STUDIO" target="_blank" class="interactive-el md:hidden fixed bottom-6 right-6 z-50 flex items-center justify-center w-[58px] h-[58px] bg-brand-textDark text-white border border-white/10 rounded-full shadow-[0_15px_35px_rgba(15,17,21,0.3)] hover:bg-brand-accent hover:scale-105 transition-all duration-300">
-        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <a href="https://wa.me/573021192800?text=Hola%20EQB%20STUDIO" target="_blank" aria-label="WhatsApp" class="interactive-el md:hidden fixed bottom-5 right-5 z-50 flex items-center justify-center w-[56px] h-[56px] bg-brand-accent text-white rounded-full shadow-[0_12px_30px_rgba(255,106,0,0.45)] active:scale-90 transition-all duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
 
     <script>
@@ -906,7 +950,7 @@
             }
         }, { passive: true });
 
-        // --- Custom Cursor Fluido ---
+        // --- Custom Cursor Fluido y Ligero ---
         const cursorRing = document.getElementById('cursor-ring');
         
         if (window.matchMedia("(pointer: fine)").matches && cursorRing) {
@@ -940,7 +984,7 @@
                     entry.target.classList.add('active');
                 }
             });
-        }, { rootMargin: "0px 0px -40px 0px", threshold: 0.08 });
+        }, { rootMargin: "0px 0px -30px 0px", threshold: 0.06 });
 
         function navigate(pageId) {
             document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active-page'));
@@ -955,7 +999,7 @@
                 });
 
                 if (pageId === 'inicio') {
-                    setTimeout(triggerCounters, 200);
+                    setTimeout(triggerCounters, 150);
                 }
             }
             document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(link => {
@@ -1061,18 +1105,18 @@
             if (plansContainer) {
                 plansContainer.innerHTML = ''; 
                 data.plans.forEach((plan, index) => {
-                    const popularBadge = plan.isPopular ? `<span class="absolute -top-3.5 right-6 bg-brand-accent text-white text-[10px] font-extrabold uppercase tracking-[0.2em] py-1.5 px-4 rounded-full shadow-md z-10">Recomendado</span>` : '';
+                    const popularBadge = plan.isPopular ? `<span class="absolute -top-3.5 right-5 sm:right-6 bg-brand-accent text-white text-[10px] font-extrabold uppercase tracking-[0.2em] py-1.5 px-4 rounded-full shadow-md z-10">Recomendado</span>` : '';
                     const borderClass = plan.isPopular ? 'border-brand-accent shadow-[0_22px_45px_-12px_rgba(255,106,0,0.2)] border-2 bg-white' : 'border-brand-gray/80 shadow-[0_12px_30px_-10px_rgba(15,17,21,0.06)] border bg-white/90 backdrop-blur-md';
                     
-                    const featuresHtml = plan.features.map(f => `<li class="flex items-start text-sm text-brand-textSoft font-medium mb-3"><svg class="w-4 h-4 text-brand-accent mr-3 mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg>${f}</li>`).join('');
+                    const featuresHtml = plan.features.map(f => `<li class="flex items-start text-sm text-brand-textSoft font-medium mb-2.5 sm:mb-3"><svg class="w-4 h-4 text-brand-accent mr-3 mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg>${f}</li>`).join('');
                     
                     const cardHtml = `
-                    <div class="plan-card p-7 sm:p-8 rounded-[30px] ${borderClass} relative hover:-translate-y-1.5 transition-all duration-400 flex flex-col group" style="animation-delay: ${index * 0.08}s">
+                    <div class="plan-card p-6 sm:p-8 rounded-[26px] sm:rounded-[30px] ${borderClass} relative hover:-translate-y-1.5 transition-all duration-400 flex flex-col group" style="animation-delay: ${index * 0.08}s">
                         ${popularBadge}
                         <h4 class="font-display text-xl sm:text-2xl font-black text-brand-textDark mb-1 tracking-tight">${plan.name}</h4>
-                        <p class="text-[11px] text-brand-accent font-extrabold uppercase tracking-[0.18em] mb-6">${plan.target}</p>
-                        <ul class="mb-8 flex-grow">${featuresHtml}</ul>
-                        <button onclick="selectPlan('${data.title}', '${plan.name}')" class="interactive-el mt-auto flex justify-center w-full py-3.5 bg-brand-light border border-brand-gray hover:border-brand-accent hover:bg-brand-accent hover:text-white text-xs font-extrabold uppercase tracking-[0.18em] text-brand-textDark transition-all duration-300 rounded-2xl group-hover:shadow-[0_10px_24px_-6px_rgba(255,106,0,0.35)]">
+                        <p class="text-[11px] text-brand-accent font-extrabold uppercase tracking-[0.18em] mb-5 sm:mb-6">${plan.target}</p>
+                        <ul class="mb-7 sm:mb-8 flex-grow">${featuresHtml}</ul>
+                        <button onclick="selectPlan('${data.title}', '${plan.name}')" class="interactive-el mt-auto flex justify-center w-full py-3.5 bg-brand-light border border-brand-gray hover:border-brand-accent hover:bg-brand-accent hover:text-white active:scale-[0.98] text-xs font-extrabold uppercase tracking-[0.18em] text-brand-textDark transition-all duration-300 rounded-2xl group-hover:shadow-[0_10px_24px_-6px_rgba(255,106,0,0.35)]">
                             Elegir Plan
                         </button>
                     </div>`;
@@ -1117,46 +1161,28 @@
             }
         }
 
-        // --- Efecto Parallax Sutil y Fluido ---
-        let ticking = false;
-        document.addEventListener('mousemove', (e) => {
-            if (!ticking) {
-                window.requestAnimationFrame(() => {
-                    const wrappers = document.querySelectorAll('.parallax-wrapper');
-                    const centerX = window.innerWidth / 2;
-                    const centerY = window.innerHeight / 2;
-                    const percentX = (e.clientX - centerX) / centerX;
-                    const percentY = (e.clientY - centerY) / centerY;
+        // --- Efecto Parallax Sutil (Solo Desktop) ---
+        if (window.matchMedia("(pointer: fine)").matches) {
+            let ticking = false;
+            document.addEventListener('mousemove', (e) => {
+                if (!ticking) {
+                    window.requestAnimationFrame(() => {
+                        const wrappers = document.querySelectorAll('.parallax-wrapper');
+                        const centerX = window.innerWidth / 2;
+                        const centerY = window.innerHeight / 2;
+                        const percentX = (e.clientX - centerX) / centerX;
+                        const percentY = (e.clientY - centerY) / centerY;
 
-                    wrappers.forEach(wrap => {
-                        const speed = parseFloat(wrap.getAttribute('data-speed')) || 1;
-                        wrap.style.transform = `translate3d(${percentX * 10 * speed}px, ${percentY * 10 * speed}px, 0)`;
+                        wrappers.forEach(wrap => {
+                            const speed = parseFloat(wrap.getAttribute('data-speed')) || 1;
+                            wrap.style.transform = `translate3d(${percentX * 10 * speed}px, ${percentY * 10 * speed}px, 0)`;
+                        });
+                        ticking = false;
                     });
-                    ticking = false;
-                });
-                ticking = true;
-            }
-        }, { passive: true });
-
-        let tickingTouch = false;
-        document.addEventListener('touchmove', (e) => {
-            if (e.touches.length > 0 && !tickingTouch) {
-                window.requestAnimationFrame(() => {
-                    const touch = e.touches[0];
-                    const centerX = window.innerWidth / 2;
-                    const centerY = window.innerHeight / 2;
-                    const percentX = (touch.clientX - centerX) / centerX;
-                    const percentY = (touch.clientY - centerY) / centerY;
-
-                    document.querySelectorAll('.parallax-wrapper').forEach(wrap => {
-                        const speed = parseFloat(wrap.getAttribute('data-speed')) || 1;
-                        wrap.style.transform = `translate3d(${percentX * 8 * speed}px, ${percentY * 8 * speed}px, 0)`;
-                    });
-                    tickingTouch = false;
-                });
-                tickingTouch = true;
-            }
-        }, { passive: true }); // Esto hace que el scroll en móviles no se trabe
+                    ticking = true;
+                }
+            }, { passive: true });
+        }
 
         // --- Inicialización y Router Inteligente ---
         window.addEventListener('load', () => {
@@ -1183,7 +1209,7 @@
                 
                 document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(link => {
                     link.classList.remove('active', 'text-brand-accent', 'bg-brand-light');
-                    if (link.textContent.toLowerCase() === path) {
+                    if (link.textContent.trim().toLowerCase() === path) {
                         link.classList.add('active', 'text-brand-accent');
                         if(link.classList.contains('mobile-nav-link')) link.classList.add('bg-brand-light');
                     }
@@ -1193,10 +1219,19 @@
 
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         if (mobileMenuBtn) {
-            mobileMenuBtn.addEventListener('click', () => {
+            mobileMenuBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
                 document.getElementById('mobile-menu').classList.toggle('hidden');
             });
         }
+
+        document.addEventListener('click', (e) => {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            if (mobileMenu && !mobileMenu.classList.contains('hidden') && !mobileMenu.contains(e.target) && !btn.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
 
         // --- WhatsApp Form ---
         function handleFormSubmit(event) {
@@ -1221,7 +1256,7 @@
                 'FN:EQB STUDIO',
                 'ORG:EQB STUDIO',
                 'TITLE:Desarrollo Digital & Creativo',
-                'TEL;TYPE=CELL,VOICE;waid=573021192800:+57 302 1192800',
+                'TEL;TYPE=CELL,VOICE;waid=573021192800:+57 302 119 2800',
                 'URL;TYPE=WORK:https://eqbstudio.com.co',
                 'X-SOCIALPROFILE;type=instagram:https://instagram.com/eqbstudio',
                 'X-SOCIALPROFILE;type=facebook:https://facebook.com/eqbstudio',
