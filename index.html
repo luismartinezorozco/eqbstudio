@@ -3,35 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- SEO Meta Tags -->
+    <!-- SEO Meta Tags dinámicos por vista -->
     <meta name="description" content="EQB STUDIO - Agencia creativa y de desarrollo digital. Especialistas en diseño de marcas, páginas web, catálogos digitales y soluciones NFC.">
     <meta name="keywords" content="Diseño web, identidad de marca, catálogos digitales, soluciones NFC, desarrollo digital, agencia creativa">
+    <meta property="og:type" content="website">
     <meta property="og:title" content="EQB STUDIO | Soluciones Digitales y Desarrollo">
     <meta property="og:description" content="Impulsamos tu negocio con estrategias digitales de alto impacto.">
     <meta property="og:image" content="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
-    <meta property="og:url" content="https://eqbstudio.com.co">
+    <meta property="og:url" content="https://eqbstudio.com.co/">
+    <!-- Punto 3: Dirección canónica única en HTTPS sin www -->
+    <link rel="canonical" id="canonical-link" href="https://eqbstudio.com.co/">
     
     <title>EQB STUDIO | Soluciones Digitales y Desarrollo</title>
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NL2LB3J5EL"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-NL2LB3J5EL');
-    </script>
 
-    <!-- Favicon Optimizado para Google y Móviles -->
+    <!-- Punto 4 y 19: Analítica bloqueada hasta consentimiento explícito (Google Consent Mode v2) -->
+    <!-- No se carga gtag.js ni Elfsight hasta que el usuario pulse "Aceptar" en el banner de cookies -->
+
+    <!-- Punto 9: Favicon a partir del logo oficial -->
     <link rel="icon" type="image/png" sizes="32x32" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
     <link rel="icon" type="image/png" sizes="192x192" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
     <link rel="apple-touch-icon" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
     <meta name="msapplication-TileImage" content="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
 
-    <!-- Google Fonts: Poppins & Plus Jakarta Sans -->
+    <!-- Punto 12: Fuentes optimizadas (solo pesos utilizados para mayor velocidad en móvil) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Punto 6: Datos estructurados Schema.org (sin datos inventados; completar los campos entre corchetes con tu ficha de Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "EQB STUDIO",
+      "url": "https://eqbstudio.com.co/",
+      "logo": "https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png",
+      "image": "https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png",
+      "description": "Agencia creativa y de desarrollo digital especializada en diseño de marcas, páginas web, catálogos digitales, vCard y soluciones NFC.",
+      "telephone": "+57 302 119 2800",
+      "sameAs": [
+        "https://www.instagram.com/eqbstudio/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[COMPLETAR: Dirección exacta de tu ficha de Google]",
+        "addressLocality": "[COMPLETAR: Ciudad]",
+        "addressRegion": "[COMPLETAR: Departamento / Región]",
+        "addressCountry": "CO"
+      },
+      "openingHours": "[COMPLETAR: Horario exacto de tu ficha de Google, ej. Mo-Fr 08:00-18:00]"
+    }
+    </script>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -49,9 +71,12 @@
                             light: '#FAFAFB',
                             gray: '#EAECEF',
                             textDark: '#0F1115',
-                            textSoft: '#525866',
+                            textSoft: '#4A505C',
+                            /* Punto 13: Naranja vibrante para acentos/oscuro y tono accesible (>=4.5:1) para texto pequeño y botones con texto blanco */
                             accent: '#FF6A00',
-                            accentHover: '#E55A00'
+                            accentHover: '#E55A00',
+                            accentText: '#C74700',
+                            accentBtnHover: '#A83B00'
                         }
                     },
                     animation: {
@@ -160,7 +185,7 @@
 
         /* Navbar Flotante */
         .nav-pill {
-            background: rgba(255, 255, 255, 0.85);
+            background: rgba(255, 255, 255, 0.88);
             backdrop-filter: blur(20px) saturate(180%);
             -webkit-backdrop-filter: blur(20px) saturate(180%);
             border: 1px solid rgba(255, 255, 255, 0.9);
@@ -168,7 +193,7 @@
             transition: all 0.45s var(--ease-fluid);
         }
         .nav-pill.scrolled {
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(255, 255, 255, 0.96);
             box-shadow: 0 18px 40px -12px rgba(15, 17, 21, 0.12), 0 0 1px 1px rgba(15, 17, 21, 0.06);
             transform: translateY(-2px);
         }
@@ -176,7 +201,7 @@
         .nav-link { position: relative; transition: color 0.3s ease; }
         .nav-link::after { 
             content: ''; position: absolute; bottom: -5px; left: 50%; 
-            width: 0; height: 5px; background-color: #FF6A00; border-radius: 99px; 
+            width: 0; height: 5px; background-color: #C74700; border-radius: 99px; 
             transition: all 0.4s var(--ease-spring); transform: translateX(-50%); 
         }
         .nav-link:hover::after { width: 5px; }
@@ -204,7 +229,7 @@
 
         /* Glass Cards */
         .glass-card {
-            background: rgba(255, 255, 255, 0.88);
+            background: rgba(255, 255, 255, 0.9);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(234, 236, 239, 0.9);
@@ -233,7 +258,7 @@
             font-weight: 800; 
             color: #0F1115; 
             transform: translateX(6px); 
-            border-color: rgba(255, 106, 0, 0.45);
+            border-color: rgba(199, 71, 0, 0.5);
         }
         @media (max-width: 1024px) {
             .tab-btn.active { 
@@ -246,44 +271,56 @@
         .plan-card { opacity: 0; transform: translateY(14px) scale(0.98); animation: popInFluid 0.55s var(--ease-fluid) forwards; }
         @keyframes popInFluid { to { opacity: 1; transform: translateY(0) scale(1); } }
         
-        .custom-select { background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23FF6A00' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"); background-position: right 1.1rem center; background-repeat: no-repeat; background-size: 1.4em 1.4em; appearance: none; -webkit-appearance: none; }
+        .custom-select { background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23C74700' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"); background-position: right 1.1rem center; background-repeat: no-repeat; background-size: 1.4em 1.4em; appearance: none; -webkit-appearance: none; }
         main { flex-grow: 1; }
 
         a[href*="elfsight.com"], .eapps-link { display: none !important; opacity: 0 !important; pointer-events: none !important; }
 
         .clip-header { clip-path: polygon(0 0, 100% 0, 100% 88%, 0% 100%); }
+
+        /* Campo Honeypot anti-spam oculto visualmente para humanos */
+        .hp-field {
+            position: absolute !important;
+            left: -9999px !important;
+            width: 1px !important;
+            height: 1px !important;
+            overflow: hidden !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
     </style>
 </head>
-<body class="bg-brand-light selection:bg-brand-accent selection:text-white">
+<body class="bg-brand-light selection:bg-brand-accentText selection:text-white">
 
     <!-- Cursor Personalizado -->
-    <div class="custom-cursor hidden lg:block" id="cursor-ring"></div>
+    <div class="custom-cursor hidden lg:block" id="cursor-ring" aria-hidden="true"></div>
 
     <!-- Navbar Flotante Estilo Cápsula -->
-    <header class="fixed top-0 left-0 right-0 z-50 px-3.5 sm:px-6 lg:px-10 pt-3 sm:pt-5 pointer-events-none">
-        <nav id="navbar" class="nav-pill max-w-[1360px] mx-auto rounded-full px-4 sm:px-8 py-2.5 sm:py-3.5 pointer-events-auto">
-            <div class="flex justify-between items-center">
-                <div class="flex-shrink-0 cursor-pointer interactive-el flex items-center" onclick="navigate('inicio')">
-                    <img class="h-8 sm:h-11 md:h-12 w-auto object-contain transition-transform duration-300 hover:scale-105" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="EQB STUDIO Logo">
-                </div>
+    <header class="fixed top-0 left-0 right-0 z-50 px-3 sm:px-6 lg:px-10 pt-3 sm:pt-5 pointer-events-none">
+        <nav id="navbar" aria-label="Navegación principal" class="nav-pill max-w-[1360px] mx-auto rounded-full px-3.5 sm:px-8 py-2.5 sm:py-3.5 pointer-events-auto">
+            <div class="flex justify-between items-center gap-2">
+                <a href="/" onclick="event.preventDefault(); navigate('inicio');" class="flex-shrink-0 cursor-pointer interactive-el flex items-center" aria-label="EQB STUDIO - Ir al inicio">
+                    <img class="h-8 sm:h-11 md:h-12 w-auto object-contain transition-transform duration-300 hover:scale-105" width="140" height="48" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="Logo oficial de EQB STUDIO">
+                </a>
                 
                 <div class="hidden md:flex space-x-9 items-center">
-                    <button onclick="navigate('inicio')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">Inicio</button>
-                    <button onclick="navigate('nosotros')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">Nosotros</button>
-                    <button onclick="navigate('servicios')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">Servicios</button>
-                    <button onclick="navigate('portafolio')" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accent uppercase">Portafolio</button>
+                    <a href="/" onclick="event.preventDefault(); navigate('inicio');" data-page="inicio" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accentText uppercase">Inicio</a>
+                    <a href="/nosotros" onclick="event.preventDefault(); navigate('nosotros');" data-page="nosotros" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accentText uppercase">Nosotros</a>
+                    <a href="/servicios" onclick="event.preventDefault(); navigate('servicios');" data-page="servicios" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accentText uppercase">Servicios</a>
+                    <a href="/portafolio" onclick="event.preventDefault(); navigate('portafolio');" data-page="portafolio" class="interactive-el nav-link text-[13px] font-bold tracking-wider text-brand-textDark hover:text-brand-accentText uppercase">Portafolio</a>
                 </div>
 
+                <!-- Punto 20: Acción del navbar con estilo secundario elegante para no competir con el botón principal único de cada página -->
                 <div class="flex items-center gap-2 sm:gap-3">
-                    <button onclick="navigate('contacto'); setTimeout(() => document.getElementById('nombre').focus(), 400);" class="interactive-el hidden md:inline-flex items-center gap-2 bg-brand-textDark text-white px-6 py-3 text-xs font-extrabold tracking-widest hover:bg-brand-accent transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_25px_-5px_rgba(255,106,0,0.45)] uppercase rounded-full">
+                    <button type="button" onclick="navigate('contacto'); setTimeout(() => { const el = document.getElementById('nombre'); if(el) el.focus(); }, 400);" class="interactive-el hidden md:inline-flex items-center gap-2 bg-white border border-brand-textDark/20 text-brand-textDark px-6 py-2.5 text-xs font-extrabold tracking-widest hover:border-brand-textDark hover:bg-brand-light transition-all duration-300 uppercase rounded-full">
                         <span>Cotizar Proyecto</span>
-                        <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>
+                        <span class="w-2 h-2 rounded-full bg-brand-accent" aria-hidden="true"></span>
                     </button>
-                    <button onclick="navigate('contacto')" class="md:hidden bg-brand-accent text-white px-3.5 py-2 text-[11px] font-extrabold tracking-wider uppercase rounded-full shadow-sm active:scale-95 transition-transform">
+                    <button type="button" onclick="navigate('contacto')" class="md:hidden bg-white border border-brand-textDark/20 text-brand-textDark px-3 py-2 text-[11px] font-extrabold tracking-wider uppercase rounded-full active:scale-95 transition-transform">
                         Cotizar
                     </button>
-                    <button id="mobile-menu-btn" aria-label="Menú" class="interactive-el md:hidden text-brand-textDark p-2.5 bg-brand-light hover:bg-brand-gray/60 rounded-full transition-transform active:scale-90">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+                    <button type="button" id="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false" class="interactive-el md:hidden text-brand-textDark p-2.5 bg-brand-light hover:bg-brand-gray/60 rounded-full transition-transform active:scale-90">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
                     </button>
                 </div>
             </div>
@@ -292,11 +329,11 @@
         <!-- Mobile Menu Flotante -->
         <div id="mobile-menu" class="hidden md:hidden max-w-[1360px] mx-auto mt-2.5 bg-white/95 backdrop-blur-2xl border border-brand-gray/80 shadow-[0_25px_50px_-12px_rgba(0,0,0,0.2)] rounded-[28px] transition-all duration-300 overflow-hidden pointer-events-auto">
             <div class="flex flex-col p-4 space-y-1.5 text-center">
-                <button onclick="navigate('inicio')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Inicio</button>
-                <button onclick="navigate('nosotros')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Nosotros</button>
-                <button onclick="navigate('servicios')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Servicios</button>
-                <button onclick="navigate('portafolio')" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Portafolio</button>
-                <button onclick="navigate('contacto'); setTimeout(() => document.getElementById('nombre').focus(), 400);" class="interactive-el w-full bg-brand-accent text-white py-4 text-xs uppercase tracking-widest font-extrabold rounded-2xl mt-2 shadow-lg shadow-brand-accent/25 flex justify-center items-center hover:bg-brand-accentHover active:scale-[0.98] transition-all">Cotizar Proyecto</button>
+                <a href="/" onclick="event.preventDefault(); navigate('inicio');" data-page="inicio" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Inicio</a>
+                <a href="/nosotros" onclick="event.preventDefault(); navigate('nosotros');" data-page="nosotros" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Nosotros</a>
+                <a href="/servicios" onclick="event.preventDefault(); navigate('servicios');" data-page="servicios" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Servicios</a>
+                <a href="/portafolio" onclick="event.preventDefault(); navigate('portafolio');" data-page="portafolio" class="mobile-nav-link text-brand-textDark text-xs uppercase tracking-widest font-extrabold py-4 rounded-2xl hover:bg-brand-light active:bg-brand-light transition-colors">Portafolio</a>
+                <button type="button" onclick="navigate('contacto'); setTimeout(() => { const el = document.getElementById('nombre'); if(el) el.focus(); }, 400);" class="interactive-el w-full bg-brand-accentText text-white py-4 text-xs uppercase tracking-widest font-extrabold rounded-2xl mt-2 shadow-lg shadow-brand-accent/25 flex justify-center items-center hover:bg-brand-accentBtnHover active:scale-[0.98] transition-all">Cotizar Proyecto</button>
             </div>
         </div>
     </header>
@@ -309,21 +346,21 @@
             <section class="relative lg:min-h-[calc(100vh-96px)] flex items-center bg-gradient-to-b from-white via-brand-light to-white overflow-hidden pt-8 pb-12 sm:py-16 lg:py-8">
                 
                 <!-- Esferas ambientales fluidas -->
-                <div class="absolute -top-24 -left-24 w-[280px] sm:w-[420px] h-[280px] sm:h-[420px] bg-brand-accent/10 blur-[90px] sm:blur-[110px] rounded-full animate-blob pointer-events-none"></div>
-                <div class="absolute top-1/3 right-[-10%] w-[320px] sm:w-[520px] h-[320px] sm:h-[520px] bg-orange-400/15 blur-[100px] sm:blur-[130px] rounded-full animate-blob-reverse pointer-events-none"></div>
+                <div class="absolute -top-24 -left-24 w-[280px] sm:w-[420px] h-[280px] sm:h-[420px] bg-brand-accent/10 blur-[90px] sm:blur-[110px] rounded-full animate-blob pointer-events-none" aria-hidden="true"></div>
+                <div class="absolute top-1/3 right-[-10%] w-[320px] sm:w-[520px] h-[320px] sm:h-[520px] bg-orange-400/15 blur-[100px] sm:blur-[130px] rounded-full animate-blob-reverse pointer-events-none" aria-hidden="true"></div>
 
                 <div class="max-w-[1360px] w-full mx-auto px-4 sm:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
                     
                     <!-- Columna Texto -->
                     <div class="lg:col-span-7 text-center lg:text-left reveal-left relative z-20">
                         <div class="inline-flex items-center gap-2 py-1.5 sm:py-2 px-3.5 sm:px-4 bg-white border border-brand-gray/90 rounded-full text-[10px] sm:text-[11px] font-extrabold text-brand-textDark uppercase tracking-[0.16em] sm:tracking-[0.18em] mb-5 sm:mb-7 shadow-sm">
-                            <span class="w-2 h-2 rounded-full bg-brand-accent"></span>
-                            Agencia Creativa & Digital
+                            <span class="w-2 h-2 rounded-full bg-brand-accent" aria-hidden="true"></span>
+                            Agencia Creativa &amp; Digital
                         </div>
                         
-                        <h1 class="font-display text-[2.15rem] leading-[1.08] sm:text-6xl lg:text-[4.1rem] xl:text-[4.9rem] font-black mb-5 sm:mb-6 text-brand-textDark tracking-tight">
+                        <h1 class="font-display text-[2.1rem] leading-[1.08] sm:text-6xl lg:text-[4.1rem] xl:text-[4.9rem] font-black mb-5 sm:mb-6 text-brand-textDark tracking-tight">
                             MARCAS CON <br>
-                            <span class="bg-gradient-to-r from-brand-accent via-orange-500 to-amber-500 bg-clip-text text-transparent">COHERENCIA</span> <br>
+                            <span class="bg-gradient-to-r from-brand-accentText via-brand-accent to-amber-600 bg-clip-text text-transparent">COHERENCIA</span> <br>
                             VISUAL.
                         </h1>
                         
@@ -331,12 +368,13 @@
                             Diseñamos con propósito e innovamos con pasión. Creamos ecosistemas digitales fluidos que posicionan y escalan tu negocio en el mercado actual.
                         </p>
                         
+                        <!-- Punto 20: Un solo botón principal relleno en Inicio + acción secundaria en contorno -->
                         <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4 px-2 sm:px-0">
-                            <button onclick="navigate('portafolio')" class="interactive-el w-full sm:w-auto px-7 sm:px-8 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:bg-brand-accent active:scale-[0.98] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_35px_-8px_rgba(255,106,0,0.45)] rounded-full flex items-center justify-center gap-3 group">
+                            <button type="button" onclick="navigate('portafolio')" class="interactive-el w-full sm:w-auto px-7 sm:px-8 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:bg-brand-accentText active:scale-[0.98] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_15px_35px_-8px_rgba(199,71,0,0.45)] rounded-full flex items-center justify-center gap-3 group">
                                 <span>Explorar Proyectos</span>
-                                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                                <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                             </button>
-                            <button onclick="navigate('servicios')" class="interactive-el w-full sm:w-auto px-7 sm:px-8 py-4 bg-white border border-brand-gray text-brand-textDark text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:border-brand-textDark hover:bg-brand-light active:scale-[0.98] transition-all duration-300 rounded-full flex items-center justify-center shadow-sm">
+                            <button type="button" onclick="navigate('servicios')" class="interactive-el w-full sm:w-auto px-7 sm:px-8 py-4 bg-white border border-brand-gray text-brand-textDark text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:border-brand-textDark hover:bg-brand-light active:scale-[0.98] transition-all duration-300 rounded-full flex items-center justify-center shadow-sm">
                                 Ver Servicios
                             </button>
                         </div>
@@ -344,11 +382,10 @@
 
                     <!-- Columna Visual Orgánica -->
                     <div class="lg:col-span-5 relative flex justify-center items-center reveal-right pt-2 sm:pt-4 lg:pt-0 pointer-events-none">
-                        <!-- Contenedor Orgánico Naranja Fluido -->
-                        <div class="absolute w-[240px] h-[240px] sm:w-[420px] sm:h-[420px] xl:w-[470px] xl:h-[470px] bg-gradient-to-tr from-brand-accent via-orange-500 to-amber-400 organic-hero-shape shadow-[0_24px_60px_-15px_rgba(255,106,0,0.4)] opacity-95"></div>
-                        <div class="absolute w-[260px] h-[260px] sm:w-[445px] sm:h-[445px] xl:w-[495px] xl:h-[495px] border-2 border-brand-accent/25 organic-hero-shape rotate-12"></div>
+                        <div class="absolute w-[240px] h-[240px] sm:w-[420px] sm:h-[420px] xl:w-[470px] xl:h-[470px] bg-gradient-to-tr from-brand-accent via-orange-500 to-amber-400 organic-hero-shape shadow-[0_24px_60px_-15px_rgba(255,106,0,0.4)] opacity-95" aria-hidden="true"></div>
+                        <div class="absolute w-[260px] h-[260px] sm:w-[445px] sm:h-[445px] xl:w-[495px] xl:h-[495px] border-2 border-brand-accent/25 organic-hero-shape rotate-12" aria-hidden="true"></div>
                         
-                        <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Mascota Eqbito" class="w-full max-w-[250px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_24px_40px_rgba(15,17,21,0.25)] levitate parallax-wrapper" data-speed="1.1">
+                        <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Eqbito, mascota creativa en 3D de la agencia digital EQB STUDIO" width="540" height="540" fetchpriority="high" decoding="async" class="w-full max-w-[250px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_24px_40px_rgba(15,17,21,0.25)] levitate parallax-wrapper" data-speed="1.1">
                     </div>
                 </div>
             </section>
@@ -356,19 +393,19 @@
             <!-- Stats Banner Flotante -->
             <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-20 my-4 sm:my-6">
                 <div class="bg-brand-textDark rounded-[28px] sm:rounded-[36px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.3)] relative overflow-hidden">
-                    <div class="absolute inset-0 bg-gradient-to-r from-brand-accent/15 via-transparent to-brand-accent/15 pointer-events-none"></div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-brand-accent/15 via-transparent to-brand-accent/15 pointer-events-none" aria-hidden="true"></div>
                     <div class="px-5 py-9 sm:py-12 lg:py-14 grid grid-cols-1 md:grid-cols-3 gap-7 sm:gap-8 divide-y md:divide-y-0 md:divide-x divide-white/10 text-center counter-box relative z-10">
                         <div class="reveal">
-                            <h4 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="200">0</span></h4>
-                            <p class="text-[11px] sm:text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Diseños Gráficos</p>
+                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="200">0</span></h2>
+                            <p class="text-[11px] sm:text-xs text-orange-400 font-extrabold uppercase tracking-[0.2em]">Diseños Gráficos</p>
                         </div>
                         <div class="pt-7 md:pt-0 reveal delay-100">
-                            <h4 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="50">0</span></h4>
-                            <p class="text-[11px] sm:text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Páginas Realizadas</p>
+                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="50">0</span></h2>
+                            <p class="text-[11px] sm:text-xs text-orange-400 font-extrabold uppercase tracking-[0.2em]">Páginas Realizadas</p>
                         </div>
                         <div class="pt-7 md:pt-0 reveal delay-200">
-                            <h4 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="3">0</span></h4>
-                            <p class="text-[11px] sm:text-xs text-brand-accent font-extrabold uppercase tracking-[0.2em]">Años de Experiencia</p>
+                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="3">0</span></h2>
+                            <p class="text-[11px] sm:text-xs text-orange-400 font-extrabold uppercase tracking-[0.2em]">Años de Experiencia</p>
                         </div>
                     </div>
                 </div>
@@ -378,60 +415,70 @@
             <section class="py-16 sm:py-20 lg:py-28 bg-mesh-dots relative overflow-hidden">
                 <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
                     <div class="text-center mb-12 sm:mb-16 reveal">
-                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Lo que dicen de nosotros</span>
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accentText uppercase block mb-2.5">Lo que dicen de nosotros</span>
                         <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">CLIENTES SATISFECHOS</h3>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-7">
                         <div class="glass-card p-6 sm:p-8 rounded-[28px] sm:rounded-[32px] reveal flex flex-col group interactive-el">
-                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accentText flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accentText group-hover:text-white transition-colors duration-300" aria-hidden="true">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
                             </div>
                             <p class="text-brand-textSoft font-medium mb-6 sm:mb-8 flex-grow leading-relaxed text-sm sm:text-[15px]">"EQB Studio transformó por completo nuestra presencia online. El diseño de nuestra web superó todas las expectativas y el soporte post-lanzamiento fue impecable."</p>
                             <div class="flex items-center gap-3.5 pt-4 sm:pt-5 border-t border-brand-gray/70 mt-auto">
-                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0">CM</div>
-                                <div><h5 class="font-extrabold text-brand-textDark text-sm">Carlos Mendoza</h5><p class="text-[11px] text-brand-accent font-bold uppercase tracking-wider mt-0.5">CEO, TechFlow</p></div>
+                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0" aria-hidden="true">CM</div>
+                                <div><h4 class="font-extrabold text-brand-textDark text-sm">Carlos Mendoza</h4><p class="text-[11px] text-brand-accentText font-bold uppercase tracking-wider mt-0.5">CEO, TechFlow</p></div>
                             </div>
                         </div>
                         <div class="glass-card p-6 sm:p-8 rounded-[28px] sm:rounded-[32px] reveal delay-100 flex flex-col group interactive-el">
-                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accentText flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accentText group-hover:text-white transition-colors duration-300" aria-hidden="true">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
                             </div>
                             <p class="text-brand-textSoft font-medium mb-6 sm:mb-8 flex-grow leading-relaxed text-sm sm:text-[15px]">"Buscábamos un rediseño de marca que reflejara nuestros nuevos valores corporativos. El equipo logró capturar nuestra esencia a la perfección. 100% recomendados."</p>
                             <div class="flex items-center gap-3.5 pt-4 sm:pt-5 border-t border-brand-gray/70 mt-auto">
-                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-accent rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0 shadow-md">LG</div>
-                                <div><h5 class="font-extrabold text-brand-textDark text-sm">Laura Gómez</h5><p class="text-[11px] text-brand-accent font-bold uppercase tracking-wider mt-0.5">Dir. Creativa, Lumina</p></div>
+                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-accentText rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0 shadow-md" aria-hidden="true">LG</div>
+                                <div><h4 class="font-extrabold text-brand-textDark text-sm">Laura Gómez</h4><p class="text-[11px] text-brand-accentText font-bold uppercase tracking-wider mt-0.5">Dir. Creativa, Lumina</p></div>
                             </div>
                         </div>
                         <div class="glass-card p-6 sm:p-8 rounded-[28px] sm:rounded-[32px] reveal delay-200 flex flex-col group interactive-el">
-                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accent flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accent group-hover:text-white transition-colors duration-300">
+                            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-brand-accent/10 text-brand-accentText flex items-center justify-center mb-5 sm:mb-6 group-hover:bg-brand-accentText group-hover:text-white transition-colors duration-300" aria-hidden="true">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
                             </div>
                             <p class="text-brand-textSoft font-medium mb-6 sm:mb-8 flex-grow leading-relaxed text-sm sm:text-[15px]">"La entrega fue rápida y el catálogo digital interactivo nos ha ayudado a cerrar ventas mucho más rápido a través de WhatsApp. Un excelente servicio integral."</p>
                             <div class="flex items-center gap-3.5 pt-4 sm:pt-5 border-t border-brand-gray/70 mt-auto">
-                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0">AF</div>
-                                <div><h5 class="font-extrabold text-brand-textDark text-sm">Andrés Forero</h5><p class="text-[11px] text-brand-accent font-bold uppercase tracking-wider mt-0.5">Fundador, EcoStore</p></div>
+                                <div class="w-10 h-10 sm:w-11 sm:h-11 bg-brand-textDark rounded-full flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0" aria-hidden="true">AF</div>
+                                <div><h4 class="font-extrabold text-brand-textDark text-sm">Andrés Forero</h4><p class="text-[11px] text-brand-accentText font-bold uppercase tracking-wider mt-0.5">Fundador, EcoStore</p></div>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- Instagram Feed -->
+            <!-- Instagram Feed (respetando consentimiento de cookies de terceros) -->
             <section class="py-16 sm:py-20 lg:py-24 bg-white relative overflow-hidden border-t border-brand-gray/60">
                 <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
                     <div class="text-center mb-10 sm:mb-12 reveal">
-                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Últimos Proyectos</span>
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accentText uppercase block mb-2.5">Últimos Proyectos</span>
                         <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">SÍGUENOS EN INSTAGRAM</h3>
                     </div>
                     
-                    <div class="reveal delay-100 w-full rounded-[26px] sm:rounded-[32px] overflow-hidden shadow-[0_20px_50px_-15px_rgba(15,17,21,0.08)] border border-brand-gray/80 bg-brand-light p-2.5 sm:p-5">
-                        <script src="https://elfsightcdn.com/platform.js" async></script>
-                        <div class="elfsight-app-bc6f760e-4796-43eb-a7d6-22536e6cfcff" data-elfsight-app-lazy></div>
+                    <div id="instagram-feed-wrapper" class="reveal delay-100 w-full rounded-[26px] sm:rounded-[32px] overflow-hidden shadow-[0_20px_50px_-15px_rgba(15,17,21,0.08)] border border-brand-gray/80 bg-brand-light p-4 sm:p-6">
+                        <!-- Aviso mientras el usuario no ha aceptado cookies de terceros -->
+                        <div id="instagram-consent-placeholder" class="text-center py-8 px-4">
+                            <p class="text-brand-textDark font-bold text-sm sm:text-base mb-2">Contenido externo de Instagram protegido por privacidad</p>
+                            <p class="text-brand-textSoft text-xs sm:text-sm max-w-md mx-auto mb-5">Para visualizar nuestro feed integrado aquí, acepta las cookies de terceros y analítica, o visita nuestro perfil directamente.</p>
+                            <button type="button" onclick="acceptCookies()" class="interactive-el inline-flex items-center justify-center px-6 py-3 bg-white border border-brand-textDark/25 text-brand-textDark text-xs font-extrabold tracking-widest uppercase hover:border-brand-textDark hover:bg-white rounded-full transition-all">
+                                Aceptar cookies y cargar feed
+                            </button>
+                        </div>
+                        <div id="instagram-widget-slot" class="hidden">
+                            <div class="elfsight-app-bc6f760e-4796-43eb-a7d6-22536e6cfcff" data-elfsight-app-lazy></div>
+                        </div>
                     </div>
                     
+                    <!-- Punto 20: Estilo secundario en contorno para mantener un único botón principal en Inicio -->
                     <div class="mt-10 sm:mt-12 text-center reveal delay-200">
-                        <a href="https://www.instagram.com/eqbstudio/" target="_blank" class="interactive-el inline-flex items-center justify-center px-8 sm:px-9 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-[0.18em] uppercase hover:bg-brand-accent active:scale-[0.98] transition-all duration-300 rounded-full shadow-lg hover:shadow-[0_14px_30px_-6px_rgba(255,106,0,0.45)] hover:-translate-y-1 gap-3">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        <a href="https://www.instagram.com/eqbstudio/" target="_blank" rel="noopener noreferrer" class="interactive-el inline-flex items-center justify-center px-8 sm:px-9 py-4 bg-white border-2 border-brand-textDark text-brand-textDark text-xs sm:text-sm font-extrabold tracking-[0.18em] uppercase hover:bg-brand-textDark hover:text-white active:scale-[0.98] transition-all duration-300 rounded-full gap-3">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                             @eqbstudio
                         </a>
                     </div>
@@ -444,8 +491,8 @@
             <section class="py-12 sm:py-16 lg:py-24 bg-white relative overflow-hidden">
                 <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
                     <div class="max-w-4xl mb-12 sm:mb-16 reveal">
-                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Nuestra Esencia</span>
-                        <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-black text-brand-textDark tracking-tight mb-5 sm:mb-6">ECOSISTEMAS DIGITALES CON PROPÓSITO</h2>
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accentText uppercase block mb-2.5">Nuestra Esencia</span>
+                        <h1 class="font-display text-2xl sm:text-4xl lg:text-5xl font-black text-brand-textDark tracking-tight mb-5 sm:mb-6">ECOSISTEMAS DIGITALES CON PROPÓSITO</h1>
                         <p class="text-brand-textSoft font-medium text-base sm:text-xl leading-relaxed border-l-4 border-brand-accent pl-4 sm:pl-6">
                             No creamos elementos aislados; desarrollamos ecosistemas visuales y digitales listos para operar y generar valor real a su empresa.
                         </p>
@@ -454,37 +501,43 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
                         <div class="lg:col-span-7 flex flex-col gap-4 sm:gap-5">
                             <div class="glass-card p-6 sm:p-9 rounded-[26px] sm:rounded-[30px] reveal flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 group interactive-el">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accentText group-hover:bg-brand-accentText group-hover:text-white group-hover:scale-105 transition-all duration-300" aria-hidden="true">
                                     <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
                                 </div>
                                 <div>
-                                    <h4 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Atención Cercana</h4>
+                                    <h2 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Atención Cercana</h2>
                                     <p class="text-brand-textSoft text-sm sm:text-base font-medium leading-relaxed">Atención personalizada y dedicada para cada cliente durante todo el proceso creativo.</p>
                                 </div>
                             </div>
                             <div class="glass-card p-6 sm:p-9 rounded-[26px] sm:rounded-[30px] reveal delay-100 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 group interactive-el">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accentText group-hover:bg-brand-accentText group-hover:text-white group-hover:scale-105 transition-all duration-300" aria-hidden="true">
                                     <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
                                 </div>
                                 <div>
-                                    <h4 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Diseños Modernos</h4>
+                                    <h2 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Diseños Modernos</h2>
                                     <p class="text-brand-textSoft text-sm sm:text-base font-medium leading-relaxed">Creaciones funcionales y estéticamente atractivas, adaptadas a las tendencias actuales.</p>
                                 </div>
                             </div>
                             <div class="glass-card p-6 sm:p-9 rounded-[26px] sm:rounded-[30px] reveal delay-200 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 group interactive-el">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accent group-hover:bg-brand-accent group-hover:text-white group-hover:scale-105 transition-all duration-300">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-brand-accent/10 rounded-2xl flex items-center justify-center shrink-0 text-brand-accentText group-hover:bg-brand-accentText group-hover:text-white group-hover:scale-105 transition-all duration-300" aria-hidden="true">
                                     <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
                                 </div>
                                 <div>
-                                    <h4 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Entrega Profesional</h4>
+                                    <h2 class="font-display text-lg sm:text-2xl font-extrabold text-brand-textDark mb-1">Entrega Profesional</h2>
                                     <p class="text-brand-textSoft text-sm sm:text-base font-medium leading-relaxed">Cumplimos rigurosamente con los plazos y los altos estándares de calidad establecidos.</p>
                                 </div>
+                            </div>
+                            <!-- Punto 20: Un único botón principal en Nosotros -->
+                            <div class="pt-3 reveal delay-200">
+                                <button type="button" onclick="navigate('contacto')" class="interactive-el w-full sm:w-auto px-8 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold tracking-widest uppercase hover:bg-brand-accentText active:scale-[0.98] transition-all duration-300 rounded-full shadow-lg">
+                                    Hablemos de tu proyecto
+                                </button>
                             </div>
                         </div>
                         
                         <div class="lg:col-span-5 relative flex justify-center reveal-right pt-4 lg:pt-0 pointer-events-none">
-                            <div class="absolute w-[260px] sm:w-[340px] h-[260px] sm:h-[340px] bg-brand-accent/15 blur-[80px] sm:blur-[90px] rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-blob"></div>
-                            <img src="https://www.image2url.com/r2/default/images/1782663913038-eaa39201-f81e-43d7-aed0-ef120710283c.png" alt="Nosotros EQB" class="w-full max-w-[280px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.2">
+                            <div class="absolute w-[260px] sm:w-[340px] h-[260px] sm:h-[340px] bg-brand-accent/15 blur-[80px] sm:blur-[90px] rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-blob" aria-hidden="true"></div>
+                            <img src="https://www.image2url.com/r2/default/images/1782663913038-eaa39201-f81e-43d7-aed0-ef120710283c.png" alt="Ilustración 3D del equipo creativo y proceso digital de EQB STUDIO" width="560" height="560" loading="lazy" decoding="async" class="w-full max-w-[280px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.2">
                         </div>
                     </div>
                 </div>
@@ -492,37 +545,37 @@
 
             <!-- Metodología -->
             <section class="py-16 sm:py-20 lg:py-28 bg-brand-textDark relative overflow-hidden">
-                <div class="absolute -top-40 right-0 w-1/2 h-full bg-brand-accent/15 blur-[150px] pointer-events-none"></div>
-                <div class="absolute -bottom-40 left-0 w-1/2 h-full bg-brand-accent/10 blur-[150px] pointer-events-none"></div>
+                <div class="absolute -top-40 right-0 w-1/2 h-full bg-brand-accent/15 blur-[150px] pointer-events-none" aria-hidden="true"></div>
+                <div class="absolute -bottom-40 left-0 w-1/2 h-full bg-brand-accent/10 blur-[150px] pointer-events-none" aria-hidden="true"></div>
                 
                 <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
                     <div class="text-center mb-14 sm:mb-20 reveal">
-                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Metodología Comprobada</span>
-                        <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white uppercase tracking-tight">NUESTRO PROCESO</h3>
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-orange-400 uppercase block mb-2.5">Metodología Comprobada</span>
+                        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white uppercase tracking-tight">NUESTRO PROCESO</h2>
                     </div>
                     
                     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 sm:gap-8 md:gap-6 relative">
-                        <div class="hidden md:block absolute top-11 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-accent via-white/15 to-white/10 rounded-full z-0"></div>
+                        <div class="hidden md:block absolute top-11 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-accent via-white/15 to-white/10 rounded-full z-0" aria-hidden="true"></div>
                         
                         <div class="relative z-10 text-center reveal group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-brand-textDark border-2 border-brand-accent text-brand-accent rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">1</div>
-                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Descubrimiento</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Analizamos tu marca, objetivos y competencia para trazar una ruta clara.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-brand-textDark border-2 border-brand-accent text-orange-400 rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">1</div>
+                            <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Descubrimiento</h3>
+                            <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Analizamos tu marca, objetivos y competencia para trazar una ruta clara.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-100 group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">2</div>
-                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Estrategia</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Presentamos conceptos visuales y arquitectura funcional del proyecto.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">2</div>
+                            <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Estrategia</h3>
+                            <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Presentamos conceptos visuales y arquitectura funcional del proyecto.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-200 group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">3</div>
-                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Desarrollo</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Damos vida al proyecto con diseño moderno, iteraciones y optimización.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">3</div>
+                            <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Desarrollo</h3>
+                            <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Damos vida al proyecto con diseño moderno, iteraciones y optimización.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-300 group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-brand-accent group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">4</div>
-                            <h4 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Lanzamiento</h4>
-                            <p class="text-brand-gray/75 text-sm font-medium leading-relaxed px-2 sm:px-3">Realizamos pruebas finales y entregamos tu proyecto listo para impactar.</p>
+                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">4</div>
+                            <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Lanzamiento</h3>
+                            <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Realizamos pruebas finales y entregamos tu proyecto listo para impactar.</p>
                         </div>
                     </div>
                 </div>
@@ -532,43 +585,44 @@
         <!-- ================= PÁGINA: SERVICIOS ================= -->
         <div id="page-servicios" class="page-view">
             <section class="py-12 sm:py-16 lg:py-24 bg-mesh-dots relative border-b border-brand-gray/60">
-                <div class="absolute right-[0%] top-[8%] opacity-35 pointer-events-none parallax-wrapper hidden md:block" data-speed="1.1">
-                    <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/v1782664134/no_bg_image_3_fozthi.png" alt="Decoración 3D" class="w-[200px] md:w-[580px] levitate-slow">
+                <!-- Imagen decorativa convertida a WebP automático en Cloudinary y con alt vacío accesible -->
+                <div class="absolute right-[0%] top-[8%] opacity-35 pointer-events-none parallax-wrapper hidden md:block" data-speed="1.1" aria-hidden="true">
+                    <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/f_webp,q_auto/v1782664134/no_bg_image_3_fozthi.png" alt="" width="580" height="580" loading="lazy" decoding="async" class="w-[200px] md:w-[580px] levitate-slow">
                 </div>
                 <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
                     <div class="text-center md:text-left mb-10 sm:mb-14 reveal">
-                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Catálogo de Soluciones</span>
-                        <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">¿QUÉ NECESITAS HOY?</h3>
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accentText uppercase block mb-2.5">Catálogo de Soluciones</span>
+                        <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">¿QUÉ NECESITAS HOY?</h1>
                     </div>
 
                     <div class="flex flex-col lg:flex-row gap-6 sm:gap-8 lg:gap-10">
-                        <div class="w-full lg:w-1/4 grid grid-cols-2 sm:flex sm:flex-row lg:flex-col gap-2.5 sm:gap-3 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0 reveal no-scrollbar shrink-0">
-                            <button onclick="renderService('web')" id="btn-web" class="interactive-el tab-btn active flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
-                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></span>
+                        <div class="w-full lg:w-1/4 grid grid-cols-2 sm:flex sm:flex-row lg:flex-col gap-2.5 sm:gap-3 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0 reveal no-scrollbar shrink-0" role="tablist" aria-label="Categorías de servicios">
+                            <button type="button" role="tab" onclick="renderService('web')" id="btn-web" class="interactive-el tab-btn active flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accentText shrink-0" aria-hidden="true"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg></span>
                                 <span class="leading-tight">Páginas Web</span>
                             </button>
-                            <button onclick="renderService('marca')" id="btn-marca" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
-                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2-1 4-2 7-2 2.5 0 4.5 1 6.5 2a1 1 0 0 1 1 1z"></path></svg></span>
+                            <button type="button" role="tab" onclick="renderService('marca')" id="btn-marca" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accentText shrink-0" aria-hidden="true"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2-1 4-2 7-2 2.5 0 4.5 1 6.5 2a1 1 0 0 1 1 1z"></path></svg></span>
                                 <span class="leading-tight">Creación de Marca</span>
                             </button>
-                            <button onclick="renderService('catalogos')" id="btn-catalogos" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
-                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span>
+                            <button type="button" role="tab" onclick="renderService('catalogos')" id="btn-catalogos" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accentText shrink-0" aria-hidden="true"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span>
                                 <span class="leading-tight">Catálogos Digitales</span>
                             </button>
-                            <button onclick="renderService('vcard')" id="btn-vcard" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
-                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span>
+                            <button type="button" role="tab" onclick="renderService('vcard')" id="btn-vcard" class="interactive-el tab-btn flex items-center gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accentText shrink-0" aria-hidden="true"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg></span>
                                 <span class="leading-tight">vCard Digitales</span>
                             </button>
-                            <button onclick="renderService('nfc')" id="btn-nfc" class="interactive-el tab-btn col-span-2 sm:col-span-1 flex items-center justify-center sm:justify-start gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
-                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent shrink-0"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M6 10a6 6 0 0 1 12 0"></path><path d="M12 14v4"></path></svg></span>
+                            <button type="button" role="tab" onclick="renderService('nfc')" id="btn-nfc" class="interactive-el tab-btn col-span-2 sm:col-span-1 flex items-center justify-center sm:justify-start gap-2.5 sm:gap-3.5 w-full text-left px-3.5 sm:px-5 py-3.5 sm:py-4 rounded-2xl text-xs sm:text-sm font-bold text-brand-textSoft bg-white/80 hover:bg-white border border-brand-gray/70">
+                                <span class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accentText shrink-0" aria-hidden="true"><svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M6 10a6 6 0 0 1 12 0"></path><path d="M12 14v4"></path></svg></span>
                                 <span class="leading-tight">Tarjetas NFC</span>
                             </button>
                         </div>
 
                         <div class="w-full lg:w-3/4 min-h-[420px]">
                             <div id="service-header" class="mb-6 sm:mb-8 reveal delay-100 glass-card p-6 sm:p-9 rounded-[28px] sm:rounded-[32px] relative overflow-hidden">
-                                <div class="absolute right-0 top-0 w-40 h-40 bg-brand-accent/10 rounded-full blur-[50px] pointer-events-none"></div>
-                                <h3 id="service-title" class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-brand-textDark mb-2.5 sm:mb-3 uppercase tracking-tight">Cargando...</h3>
+                                <div class="absolute right-0 top-0 w-40 h-40 bg-brand-accent/10 rounded-full blur-[50px] pointer-events-none" aria-hidden="true"></div>
+                                <h2 id="service-title" class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-brand-textDark mb-2.5 sm:mb-3 uppercase tracking-tight">Cargando...</h2>
                                 <p id="service-desc" class="text-brand-textSoft max-w-3xl text-sm sm:text-lg font-medium leading-relaxed">Por favor espere.</p>
                             </div>
                             <div id="service-plans" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
@@ -583,14 +637,14 @@
             <section class="py-16 sm:py-20 lg:py-28 bg-white relative">
                 <div class="max-w-[820px] mx-auto px-4 sm:px-8 relative z-10">
                     <div class="text-center mb-12 sm:mb-14 reveal">
-                        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">Preguntas <span class="text-brand-accent">Frecuentes</span></h2>
+                        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-brand-textDark uppercase tracking-tight">Preguntas <span class="text-brand-accentText">Frecuentes</span></h2>
                         <p class="mt-3 text-brand-textSoft font-medium text-sm sm:text-lg">Resolvemos tus dudas antes de iniciar tu proyecto.</p>
                     </div>
                     <div class="space-y-3.5 sm:space-y-4 reveal delay-100">
                         <div class="faq-item border border-brand-gray rounded-2xl overflow-hidden bg-brand-light/70 transition-all hover:border-brand-accent/40 interactive-el">
-                            <button class="faq-btn w-full px-5 sm:px-6 py-4.5 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                            <button type="button" class="faq-btn w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
                                 <span class="font-extrabold text-brand-textDark text-sm sm:text-base pr-2">¿Cuánto tiempo toma diseñar una página web?</span>
-                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+                                <svg class="w-5 h-5 text-brand-accentText transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg>
                             </button>
                             <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
                                 <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
@@ -599,9 +653,9 @@
                             </div>
                         </div>
                         <div class="faq-item border border-brand-gray rounded-2xl overflow-hidden bg-brand-light/70 transition-all hover:border-brand-accent/40 interactive-el">
-                            <button class="faq-btn w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                            <button type="button" class="faq-btn w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
                                 <span class="font-extrabold text-brand-textDark text-sm sm:text-base pr-2">¿Cuáles son los métodos de pago?</span>
-                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+                                <svg class="w-5 h-5 text-brand-accentText transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg>
                             </button>
                             <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
                                 <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
@@ -610,9 +664,9 @@
                             </div>
                         </div>
                         <div class="faq-item border border-brand-gray rounded-2xl overflow-hidden bg-brand-light/70 transition-all hover:border-brand-accent/40 interactive-el">
-                            <button class="faq-btn w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                            <button type="button" class="faq-btn w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
                                 <span class="font-extrabold text-brand-textDark text-sm sm:text-base pr-2">¿Incluyen el dominio y hosting?</span>
-                                <svg class="w-5 h-5 text-brand-accent transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+                                <svg class="w-5 h-5 text-brand-accentText transform transition-transform duration-300 shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9l-7 7-7-7"></path></svg>
                             </button>
                             <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
                                 <div class="px-5 sm:px-6 pb-5 sm:pb-6 text-brand-textSoft text-sm font-medium leading-relaxed">
@@ -630,94 +684,94 @@
             <section class="py-12 sm:py-16 lg:py-28 bg-mesh-dots relative overflow-hidden border-b border-brand-gray/60">
                 <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
                     <div class="text-center mb-12 sm:mb-20 reveal relative">
-                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accent uppercase block mb-2.5">Casos de Éxito</span>
-                        <h3 class="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-brand-textDark uppercase tracking-tight relative z-10">NUESTRO PORTAFOLIO</h3>
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.25em] text-brand-accentText uppercase block mb-2.5">Casos de Éxito</span>
+                        <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-brand-textDark uppercase tracking-tight relative z-10">NUESTRO PORTAFOLIO</h1>
                         <p class="mt-4 sm:mt-5 text-brand-textSoft font-medium text-sm sm:text-lg max-w-2xl mx-auto">Explora una selección de marcas que hemos impulsado a través de diseño estratégico y desarrollo web de alto nivel.</p>
                     </div>
 
-                    <!-- Galería de Proyectos (Grid) -->
+                    <!-- Galería de Proyectos (Imágenes WebP ligeras + alt descriptivo + lazy loading) -->
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
                         
                         <!-- Proyecto 1 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Proyecto Web" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=75&w=700&fm=webp&fit=crop" alt="Diseño y desarrollo de sitio web corporativo Plataforma TechFlow" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Desarrollo Web</span>
-                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Plataforma TechFlow</h4>
-                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Rediseño completo de experiencia de usuario y desarrollo de sitio corporativo.</p>
-                                <button onclick="selectPlan('Páginas Web', 'Cotizar proyecto similar a TechFlow')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
-                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                                <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Desarrollo Web</span>
+                                <h2 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Plataforma TechFlow</h2>
+                                <p class="text-gray-200 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Rediseño completo de experiencia de usuario y desarrollo de sitio corporativo.</p>
+                                <button type="button" onclick="selectPlan('Páginas Web', 'Cotizar proyecto similar a TechFlow')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-orange-400 md:text-white md:hover:text-orange-400 py-1">
+                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 2 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop" alt="Proyecto Marca" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=75&w=700&fm=webp&fit=crop" alt="Identidad visual, paleta cromática y manual de marca para Lumina Studio" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Identidad de Marca</span>
-                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Lumina Studio</h4>
-                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Creación de identidad visual, paleta de colores y manual de marca corporativo.</p>
-                                <button onclick="selectPlan('Identidad de Marca', 'Cotizar proyecto similar a Lumina')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
-                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                                <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Identidad de Marca</span>
+                                <h2 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Lumina Studio</h2>
+                                <p class="text-gray-200 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Creación de identidad visual, paleta de colores y manual de marca corporativo.</p>
+                                <button type="button" onclick="selectPlan('Identidad de Marca', 'Cotizar proyecto similar a Lumina')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-orange-400 md:text-white md:hover:text-orange-400 py-1">
+                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 3 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=80&w=800&auto=format&fit=crop" alt="Catálogo Digital" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=75&w=700&fm=webp&fit=crop" alt="Catálogo digital interactivo de productos para Colección EcoWear" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Catálogo Digital</span>
-                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Colección EcoWear</h4>
-                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Diagramación y diseño interactivo de catálogo de ventas optimizado para WhatsApp.</p>
-                                <button onclick="selectPlan('Catálogos Digitales', 'Cotizar catálogo similar a EcoWear')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
-                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                                <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Catálogo Digital</span>
+                                <h2 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Colección EcoWear</h2>
+                                <p class="text-gray-200 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Diagramación y diseño interactivo de catálogo de ventas optimizado para WhatsApp.</p>
+                                <button type="button" onclick="selectPlan('Catálogos Digitales', 'Cotizar catálogo similar a EcoWear')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-orange-400 md:text-white md:hover:text-orange-400 py-1">
+                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 4 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop" alt="vCard Digital" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=75&w=700&fm=webp&fit=crop" alt="Tarjetas digitales vCard con tecnología NFC Smart para ejecutivos" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">vCard & NFC</span>
-                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Tarjetas Smart</h4>
-                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Implementación de tarjetas de presentación digitales con tecnología NFC para ejecutivos.</p>
-                                <button onclick="selectPlan('vCard Digitales', 'Cotizar vCard similar a Smart')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
-                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                                <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">vCard &amp; NFC</span>
+                                <h2 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Tarjetas Smart</h2>
+                                <p class="text-gray-200 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Implementación de tarjetas de presentación digitales con tecnología NFC para ejecutivos.</p>
+                                <button type="button" onclick="selectPlan('vCard Digitales', 'Cotizar vCard similar a Smart')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-orange-400 md:text-white md:hover:text-orange-400 py-1">
+                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Proyecto 5 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Desarrollo a Medida" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
-                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/55 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=75&w=700&fm=webp&fit=crop" alt="Desarrollo web empresarial a medida para Grupo Inmobiliario" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
-                                <span class="text-brand-accent text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Web Empresarial</span>
-                                <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Grupo Inmobiliario</h4>
-                                <p class="text-white/85 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Página web corporativa con buscador avanzado y optimización SEO local.</p>
-                                <button onclick="selectPlan('Páginas Web', 'Cotizar web similar a Inmobiliaria')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-brand-accent md:text-white md:hover:text-brand-accent py-1">
-                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                                <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Web Empresarial</span>
+                                <h2 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Grupo Inmobiliario</h2>
+                                <p class="text-gray-200 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Página web corporativa con buscador avanzado y optimización SEO local.</p>
+                                <button type="button" onclick="selectPlan('Páginas Web', 'Cotizar web similar a Inmobiliaria')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-orange-400 md:text-white md:hover:text-orange-400 py-1">
+                                    Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
                         </div>
 
-                        <!-- Panel Call to Action -->
-                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[300px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 bg-brand-textDark shadow-[0_15px_35px_-10px_rgba(15,17,21,0.2)] flex flex-col items-center justify-center text-center p-7 sm:p-8 border-2 border-brand-textDark hover:border-brand-accent active:scale-[0.98] transition-all duration-400" onclick="navigate('contacto')">
-                            <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-brand-accent/15 flex items-center justify-center text-brand-accent mb-5 sm:mb-6 group-hover:scale-110 group-hover:bg-brand-accent group-hover:text-white transition-all duration-400">
+                        <!-- Punto 20: Único botón principal destacado de la página Portafolio -->
+                        <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[300px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 bg-brand-textDark shadow-[0_15px_35px_-10px_rgba(15,17,21,0.2)] flex flex-col items-center justify-center text-center p-7 sm:p-8 border-2 border-brand-textDark hover:border-brand-accent transition-all duration-400">
+                            <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-brand-accent/15 flex items-center justify-center text-orange-400 mb-5 sm:mb-6 group-hover:scale-110 group-hover:bg-brand-accentText group-hover:text-white transition-all duration-400" aria-hidden="true">
                                 <svg class="w-7 h-7 sm:w-8 sm:h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg>
                             </div>
-                            <h4 class="font-display text-white text-xl sm:text-2xl font-black mb-2.5 tracking-tight">Tu Marca Aquí</h4>
-                            <p class="text-white/65 text-xs sm:text-sm font-medium mb-5 sm:mb-6 max-w-xs">Estamos listos para convertir tu idea en nuestro próximo gran caso de éxito.</p>
-                            <span class="inline-flex items-center text-xs font-extrabold uppercase tracking-[0.2em] text-brand-accent">
-                                Iniciar Proyecto <svg class="w-4 h-4 ml-2 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
-                            </span>
+                            <h2 class="font-display text-white text-xl sm:text-2xl font-black mb-2.5 tracking-tight">Tu Marca Aquí</h2>
+                            <p class="text-gray-300 text-xs sm:text-sm font-medium mb-6 max-w-xs">Estamos listos para convertir tu idea en nuestro próximo gran caso de éxito.</p>
+                            <button type="button" onclick="navigate('contacto')" class="inline-flex items-center px-6 py-3 bg-brand-accentText hover:bg-brand-accentBtnHover text-white rounded-full text-xs font-extrabold uppercase tracking-[0.18em] transition-all">
+                                Iniciar Proyecto <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                            </button>
                         </div>
 
                     </div>
@@ -729,98 +783,99 @@
         <div id="page-qr" class="page-view">
             <section class="pt-8 pb-16 lg:pt-20 lg:pb-28 bg-[radial-gradient(circle_at_top_right,#FFFFFF_0%,#EAECEF_100%)] relative overflow-hidden border-b border-brand-gray/60 min-h-[calc(100vh-80px)] flex items-center">
                 
-                <div class="absolute -left-40 top-20 w-[320px] sm:w-[500px] h-[320px] sm:h-[500px] bg-brand-accent/10 blur-[120px] rounded-full pointer-events-none z-0 animate-blob"></div>
-                <div class="absolute right-0 bottom-0 w-1/3 h-1/3 bg-brand-accent/10 blur-[100px] rounded-tl-full pointer-events-none z-0"></div>
+                <div class="absolute -left-40 top-20 w-[320px] sm:w-[500px] h-[320px] sm:h-[500px] bg-brand-accent/10 blur-[120px] rounded-full pointer-events-none z-0 animate-blob" aria-hidden="true"></div>
+                <div class="absolute right-0 bottom-0 w-1/3 h-1/3 bg-brand-accent/10 blur-[100px] rounded-tl-full pointer-events-none z-0" aria-hidden="true"></div>
 
                 <div class="max-w-[1360px] w-full mx-auto px-4 sm:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start lg:items-center">
                     
                     <div class="hidden lg:flex flex-col justify-center text-left reveal-left pl-4 xl:pl-12">
-                        <span class="inline-block py-2 px-5 bg-white border border-brand-gray/90 rounded-full text-[10px] font-extrabold text-brand-accent uppercase tracking-[0.2em] mb-6 shadow-sm w-max">
+                        <span class="inline-block py-2 px-5 bg-white border border-brand-gray/90 rounded-full text-[10px] font-extrabold text-brand-accentText uppercase tracking-[0.2em] mb-6 shadow-sm w-max">
                             Conexión Inteligente
                         </span>
                         <h2 class="font-display text-5xl xl:text-[4rem] font-black text-brand-textDark mb-6 tracking-tight leading-[1.05]">
-                            NUESTRA <br><span class="text-brand-accent">TARJETA</span> <br>DIGITAL.
+                            NUESTRA <br><span class="text-brand-accentText">TARJETA</span> <br>DIGITAL.
                         </h2>
                         <p class="text-brand-textSoft font-medium text-lg max-w-md mb-10 leading-relaxed">
                             Experimenta cómo funciona nuestro sistema de tarjetas digitales (vCard). Toda la información de contacto, redes sociales y sitio web a un solo clic de distancia.
                         </p>
                         <div class="flex items-center gap-4">
-                            <button onclick="selectPlan('vCard Digitales', 'Cotizar vCard Pro')" class="interactive-el px-8 py-4 bg-brand-textDark text-white text-xs font-extrabold tracking-widest uppercase hover:bg-brand-accent transition-all duration-300 hover:-translate-y-1 rounded-full shadow-lg hover:shadow-[0_14px_30px_-6px_rgba(255,106,0,0.45)]">
+                            <button type="button" onclick="selectPlan('vCard Digitales', 'Cotizar vCard Pro')" class="interactive-el px-8 py-4 bg-white border-2 border-brand-textDark text-brand-textDark text-xs font-extrabold tracking-widest uppercase hover:bg-brand-textDark hover:text-white transition-all duration-300 rounded-full">
                                 Quiero una así
                             </button>
                         </div>
                     </div>
 
                     <div class="flex justify-center items-center relative reveal-right w-full">
-                        <div class="absolute w-[80%] h-[80%] bg-white/60 rounded-full blur-[70px] pointer-events-none z-0"></div>
+                        <div class="absolute w-[80%] h-[80%] bg-white/60 rounded-full blur-[70px] pointer-events-none z-0" aria-hidden="true"></div>
 
                         <div class="w-full max-w-[400px] bg-white rounded-[30px] sm:rounded-[34px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.14)] border border-white relative overflow-hidden flex flex-col z-10">
-                            <div class="absolute inset-x-0 bottom-28 flex justify-center pointer-events-none opacity-[0.06] z-0">
-                                <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Eqbito Marca de Agua" class="w-[260px] sm:w-[280px] h-auto object-contain">
+                            <div class="absolute inset-x-0 bottom-28 flex justify-center pointer-events-none opacity-[0.06] z-0" aria-hidden="true">
+                                <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="" width="280" height="280" loading="lazy" decoding="async" class="w-[260px] sm:w-[280px] h-auto object-contain">
                             </div>
 
                             <div class="relative h-52 sm:h-56 bg-brand-textDark clip-header flex justify-center items-start overflow-hidden">
-                                <div class="absolute w-[220px] h-[220px] bg-brand-accent/35 blur-[50px] rounded-full -top-10 left-1/2 transform -translate-x-1/2 pointer-events-none z-0"></div>
+                                <div class="absolute w-[220px] h-[220px] bg-brand-accent/35 blur-[50px] rounded-full -top-10 left-1/2 transform -translate-x-1/2 pointer-events-none z-0" aria-hidden="true"></div>
                                 
                                 <div class="absolute inset-x-0 bottom-3 flex justify-center items-end z-10 h-full max-h-[85%] select-none">
-                                    <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Eqbito Portada" class="w-auto h-full object-contain levitate drop-shadow-[0_10px_20px_rgba(255,106,0,0.2)]">
+                                    <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Mascota Eqbito en la portada de la tarjeta digital de EQB STUDIO" width="220" height="220" loading="lazy" decoding="async" class="w-auto h-full object-contain levitate drop-shadow-[0_10px_20px_rgba(255,106,0,0.2)]">
                                 </div>
 
                                 <div class="relative z-20 text-center pt-5 sm:pt-6">
-                                    <span class="text-[9px] text-brand-accent font-extrabold uppercase tracking-[0.25em] bg-brand-textDark/85 py-1.5 px-3.5 rounded-full border border-white/10 backdrop-blur-sm">Tarjeta de Contacto</span>
+                                    <span class="text-[9px] text-orange-400 font-extrabold uppercase tracking-[0.25em] bg-brand-textDark/85 py-1.5 px-3.5 rounded-full border border-white/10 backdrop-blur-sm">Tarjeta de Contacto</span>
                                 </div>
                             </div>
 
                             <div class="flex justify-center -mt-14 sm:-mt-16 relative z-30">
                                 <div class="w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full border-[5px] border-white shadow-[0_12px_28px_rgba(15,17,21,0.16)] overflow-hidden flex items-center justify-center p-3.5 sm:p-4 relative transition-transform hover:scale-105 duration-300">
-                                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-light to-white"></div>
-                                    <img src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="EQB Logo" class="w-full h-full object-contain relative z-10">
+                                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-light to-white" aria-hidden="true"></div>
+                                    <img src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="Logotipo de EQB STUDIO" width="96" height="96" loading="lazy" decoding="async" class="w-full h-full object-contain relative z-10">
                                 </div>
                             </div>
 
                             <div class="text-center px-5 sm:px-6 mt-3.5 sm:mt-4 relative z-10">
                                 <h1 class="font-display text-2xl sm:text-3xl font-black uppercase tracking-tight text-brand-textDark">EQB STUDIO</h1>
-                                <p class="text-[10px] sm:text-[11px] text-brand-accent font-extrabold uppercase tracking-[0.2em] mt-1">Desarrollo Digital & Creativo</p>
+                                <p class="text-[10px] sm:text-[11px] text-brand-accentText font-extrabold uppercase tracking-[0.2em] mt-1">Desarrollo Digital &amp; Creativo</p>
                                 <p class="text-xs sm:text-sm font-medium text-brand-textSoft mt-3.5 sm:mt-4 leading-relaxed max-w-[320px] mx-auto">
                                     Diseñamos con propósito e innovamos con pasión. Impulsamos tu negocio con ecosistemas digitales de alto impacto.
                                 </p>
                             </div>
 
+                            <!-- Punto 20: Un único botón principal relleno en la vCard (Chatear en WhatsApp); Guardar Contacto en contorno -->
                             <div class="px-5 sm:px-6 mt-6 sm:mt-8 space-y-3 sm:space-y-3.5 flex-grow pb-24 sm:pb-28 relative z-10">
-                                <a href="https://wa.me/573021192800" target="_blank" class="interactive-el w-full bg-brand-accent text-white border border-brand-accent hover:bg-brand-accentHover active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between shadow-lg shadow-brand-accent/30 group">
+                                <a href="https://wa.me/573021192800" target="_blank" rel="noopener noreferrer" class="interactive-el w-full bg-brand-accentText text-white border border-brand-accentText hover:bg-brand-accentBtnHover active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between shadow-lg shadow-brand-accent/30 group">
                                     <div class="flex items-center gap-3.5 sm:gap-4">
-                                        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center shrink-0">
+                                        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center shrink-0" aria-hidden="true">
                                             <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                                         </div>
                                         <span class="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-left leading-tight">Chatear en<br>WhatsApp</span>
                                     </div>
-                                    <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                                    <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </a>
 
-                                <button onclick="navigate('inicio')" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between group">
+                                <button type="button" onclick="navigate('inicio')" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between group">
                                     <div class="flex items-center gap-3.5 sm:gap-4">
-                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm shrink-0">
+                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm shrink-0" aria-hidden="true">
                                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
                                         </div>
                                         <span class="text-xs sm:text-sm font-extrabold uppercase tracking-widest">Sitio Web</span>
                                     </div>
-                                    <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1 opacity-50 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg>
+                                    <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1 opacity-50 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg>
                                 </button>
 
-                                <a href="https://www.instagram.com/eqbstudio/" target="_blank" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between group">
+                                <a href="https://www.instagram.com/eqbstudio/" target="_blank" rel="noopener noreferrer" class="interactive-el w-full bg-brand-light/60 border border-brand-gray text-brand-textDark hover:bg-brand-textDark hover:border-brand-textDark hover:text-white active:scale-[0.98] transition-all transform hover:-translate-y-1 rounded-2xl p-3.5 sm:p-4 flex items-center justify-between group">
                                     <div class="flex items-center gap-3.5 sm:gap-4">
-                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm shrink-0">
+                                        <div class="w-10 h-10 bg-white group-hover:bg-white/10 rounded-full flex items-center justify-center transition-colors shadow-sm shrink-0" aria-hidden="true">
                                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                                         </div>
                                         <span class="text-xs sm:text-sm font-extrabold uppercase tracking-widest">Instagram</span>
                                     </div>
-                                    <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1 opacity-50 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg>
+                                    <svg class="w-5 h-5 transform transition-transform group-hover:translate-x-1 opacity-50 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg>
                                 </a>
                             </div>
 
                             <div class="absolute bottom-0 left-0 w-full bg-white/95 backdrop-blur-md border-t border-brand-gray p-3.5 sm:p-4 z-20">
-                                <button onclick="downloadVCard()" class="interactive-el w-full bg-brand-textDark text-white py-3.5 font-extrabold tracking-widest uppercase text-xs hover:bg-brand-accent hover:scale-[1.01] active:scale-[0.98] transition-all rounded-xl flex items-center justify-center gap-2 shadow-lg">
-                                    <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+                                <button type="button" onclick="downloadVCard()" class="interactive-el w-full bg-white border-2 border-brand-textDark text-brand-textDark py-3 font-extrabold tracking-widest uppercase text-xs hover:bg-brand-textDark hover:text-white active:scale-[0.98] transition-all rounded-xl flex items-center justify-center gap-2">
+                                    <svg class="w-5 h-5 text-brand-accentText" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
                                     Guardar Contacto
                                 </button>
                             </div>
@@ -833,43 +888,58 @@
         <!-- ================= PÁGINA: CONTACTO ================= -->
         <div id="page-contacto" class="page-view">
             <section class="relative py-14 sm:py-24 lg:py-36 bg-brand-textDark overflow-hidden">
-                <div class="absolute right-0 top-0 w-2/3 h-full bg-brand-accent/20 blur-[150px] pointer-events-none animate-blob"></div>
-                <div class="absolute left-0 bottom-0 w-1/3 h-1/2 bg-brand-accent/15 blur-[150px] pointer-events-none"></div>
+                <div class="absolute right-0 top-0 w-2/3 h-full bg-brand-accent/20 blur-[150px] pointer-events-none animate-blob" aria-hidden="true"></div>
+                <div class="absolute left-0 bottom-0 w-1/3 h-1/2 bg-brand-accent/15 blur-[150px] pointer-events-none" aria-hidden="true"></div>
 
                 <div class="max-w-[1240px] mx-auto px-4 sm:px-8 relative z-10">
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
                         <div class="text-center lg:text-left reveal-left relative">
-                            <span class="inline-block py-1.5 px-4 bg-white/10 text-brand-accent rounded-full text-[10px] sm:text-[11px] font-extrabold uppercase tracking-[0.2em] mb-5 sm:mb-6">Contacto Directo</span>
-                            <h2 class="font-display text-3xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-black text-white uppercase tracking-tight mb-5 sm:mb-6 leading-[1.08] relative z-10">
-                                ES HORA <br><span class="text-brand-accent">DE ESCALAR</span> <br>TU MARCA.
-                            </h2>
-                            <p class="text-brand-gray/85 text-sm sm:text-base lg:text-lg font-medium max-w-md mx-auto lg:mx-0 mb-8 sm:mb-10 relative z-10 leading-relaxed">
+                            <span class="inline-block py-1.5 px-4 bg-white/10 text-orange-400 rounded-full text-[10px] sm:text-[11px] font-extrabold uppercase tracking-[0.2em] mb-5 sm:mb-6">Contacto Directo</span>
+                            <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-black text-white uppercase tracking-tight mb-5 sm:mb-6 leading-[1.08] relative z-10">
+                                ES HORA <br><span class="text-orange-400">DE ESCALAR</span> <br>TU MARCA.
+                            </h1>
+                            <p class="text-gray-300 text-sm sm:text-base lg:text-lg font-medium max-w-md mx-auto lg:mx-0 mb-8 relative z-10 leading-relaxed">
                                 Seleccione el servicio, escriba sus detalles y envíenos la solicitud directamente a nuestro WhatsApp oficial para atención inmediata.
                             </p>
-                            <a href="tel:+573021192800" class="inline-flex items-center gap-3 sm:gap-4 bg-white/5 border border-white/10 px-5 sm:px-6 py-3.5 sm:py-4 rounded-2xl text-white font-bold text-base sm:text-lg relative z-10 interactive-el hover:border-brand-accent/50 transition-colors">
-                                <svg class="w-6 h-6 sm:w-7 sm:h-7 text-brand-accent" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                                +57 302 119 2800
-                            </a>
-                            <div class="absolute right-[5%] bottom-[-10%] opacity-35 pointer-events-none parallax-wrapper hidden md:block z-0" data-speed="1.3">
-                                <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/v1782664272/no_bg_image_4_zjuest.png" alt="Decoración 3D" class="w-[150px] md:w-[320px] levitate-slow">
+
+                            <!-- Punto 8: Bloque NAP alineado con Ficha de Google (completar dirección y horario reales) -->
+                            <div class="space-y-3 text-left max-w-md mx-auto lg:mx-0 relative z-10">
+                                <a href="tel:+573021192800" class="flex items-center gap-3.5 bg-white/5 border border-white/10 px-5 py-3.5 rounded-2xl text-white font-bold text-sm sm:text-base interactive-el hover:border-brand-accent/50 transition-colors">
+                                    <svg class="w-5 h-5 text-orange-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                    <span>EQB STUDIO · +57 302 119 2800</span>
+                                </a>
+                                <div class="bg-white/5 border border-white/10 px-5 py-3.5 rounded-2xl text-gray-300 text-xs sm:text-sm space-y-1">
+                                    <p><strong class="text-white">Dirección:</strong> [COMPLETAR: Dirección exacta según ficha de Google]</p>
+                                    <p><strong class="text-white">Horario:</strong> [COMPLETAR: Horario exacto según ficha de Google]</p>
+                                </div>
+                            </div>
+
+                            <div class="absolute right-[5%] bottom-[-10%] opacity-35 pointer-events-none parallax-wrapper hidden md:block z-0" data-speed="1.3" aria-hidden="true">
+                                <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/f_webp,q_auto/v1782664272/no_bg_image_4_zjuest.png" alt="" width="320" height="320" loading="lazy" decoding="async" class="w-[150px] md:w-[320px] levitate-slow">
                             </div>
                         </div>
 
                         <div class="bg-white/95 backdrop-blur-2xl p-6 sm:p-10 rounded-[28px] sm:rounded-[36px] shadow-[0_25px_65px_rgba(0,0,0,0.45)] reveal-right border border-white/30 relative z-20 w-full">
-                            <form id="contact-form" class="space-y-4 sm:space-y-5" onsubmit="handleFormSubmit(event)">
+                            <form id="contact-form" class="space-y-4 sm:space-y-5" onsubmit="handleFormSubmit(event)" novalidate>
+                                <!-- Punto 17: Campo Honeypot anti-spam sin CAPTCHA (oculto para humanos) -->
+                                <div class="hp-field" aria-hidden="true">
+                                    <label for="website_url">Sitio web (dejar en blanco)</label>
+                                    <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off" value="">
+                                </div>
+
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                                     <div>
-                                        <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Nombre</label>
-                                        <input type="text" id="nombre" required placeholder="Tu nombre" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
+                                        <label for="nombre" class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Nombre</label>
+                                        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" autocomplete="name" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accentText focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
                                     </div>
                                     <div>
-                                        <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Correo</label>
-                                        <input type="email" id="email" required placeholder="correo@empresa.com" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
+                                        <label for="email" class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Correo</label>
+                                        <input type="email" id="email" name="email" required placeholder="correo@empresa.com" autocomplete="email" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accentText focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all font-semibold">
                                     </div>
                                 </div>
                                 <div>
-                                    <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Servicio</label>
-                                    <select id="servicio-select" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all custom-select font-bold">
+                                    <label for="servicio-select" class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Servicio</label>
+                                    <select id="servicio-select" name="servicio" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accentText focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all custom-select font-bold">
                                         <option value="Páginas Web">Páginas Web</option>
                                         <option value="Identidad de Marca">Identidad de Marca</option>
                                         <option value="Catálogos Digitales">Catálogos Digitales</option>
@@ -879,11 +949,23 @@
                                     </select>
                                 </div>
                                 <div>
-                                    <label class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Detalles del proyecto</label>
-                                    <textarea id="mensaje" rows="4" required class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accent focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all resize-none font-medium" placeholder="Cuéntanos más sobre lo que necesitas..."></textarea>
+                                    <label for="mensaje" class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Detalles del proyecto</label>
+                                    <textarea id="mensaje" name="mensaje" rows="4" required class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accentText focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all resize-none font-medium" placeholder="Cuéntanos más sobre lo que necesitas..."></textarea>
                                 </div>
-                                <button type="submit" class="interactive-el w-full bg-brand-accent text-white py-4 font-extrabold tracking-[0.18em] uppercase text-xs sm:text-sm hover:bg-brand-accentHover active:scale-[0.98] transition-all duration-300 hover:-translate-y-1 rounded-2xl shadow-[0_14px_30px_-6px_rgba(255,106,0,0.45)] flex justify-center items-center gap-3">
-                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+
+                                <!-- Punto 2: Consentimiento explícito de Política de Privacidad -->
+                                <div class="flex items-start gap-3 pt-1">
+                                    <input type="checkbox" id="privacy-accept" required class="mt-1 w-4 h-4 accent-[#C74700] rounded cursor-pointer shrink-0">
+                                    <label for="privacy-accept" class="text-xs text-brand-textSoft leading-relaxed">
+                                        He leído y acepto la <button type="button" onclick="navigate('privacidad')" class="text-brand-accentText font-bold underline hover:text-brand-accentBtnHover">Política de Privacidad</button> para enviar mi solicitud directamente por WhatsApp.
+                                    </label>
+                                </div>
+
+                                <!-- Mensaje de estado accesible (sin alert()) -->
+                                <div id="form-feedback" role="status" aria-live="polite" class="hidden text-xs font-bold px-4 py-3 rounded-xl"></div>
+
+                                <button type="submit" class="interactive-el w-full bg-brand-accentText text-white py-4 font-extrabold tracking-[0.18em] uppercase text-xs sm:text-sm hover:bg-brand-accentBtnHover active:scale-[0.98] transition-all duration-300 hover:-translate-y-1 rounded-2xl shadow-[0_14px_30px_-6px_rgba(199,71,0,0.45)] flex justify-center items-center gap-3">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                                     Enviar a WhatsApp
                                 </button>
                             </form>
@@ -893,52 +975,369 @@
             </section>
         </div>
 
+        <!-- ================= PUNTO 1: PÁGINA AVISO LEGAL ================= -->
+        <div id="page-aviso-legal" class="page-view">
+            <section class="py-12 sm:py-20 bg-mesh-dots">
+                <div class="max-w-[920px] mx-auto px-4 sm:px-8">
+                    <div class="glass-card p-6 sm:p-10 rounded-[28px] sm:rounded-[34px] space-y-6">
+                        <div>
+                            <span class="text-[11px] font-extrabold tracking-[0.22em] text-brand-accentText uppercase block mb-2">Información Legal</span>
+                            <h1 class="font-display text-2xl sm:text-4xl font-black text-brand-textDark tracking-tight">AVISO LEGAL</h1>
+                        </div>
+                        <div class="text-sm sm:text-[15px] text-brand-textSoft space-y-4 leading-relaxed">
+                            <p>En cumplimiento de la normativa aplicable de servicios de la sociedad de la información y comercio electrónico, se facilitan los datos identificativos del titular del sitio web <strong>https://eqbstudio.com.co/</strong>:</p>
+                            <ul class="list-disc pl-5 space-y-2">
+                                <li><strong>Nombre comercial:</strong> EQB STUDIO</li>
+                                <li><strong>Titular / Razón social:</strong> [COMPLETAR: Nombre completo o Razón Social legal]</li>
+                                <li><strong>Documento de identidad / NIT / NIF:</strong> [COMPLETAR: Número de identificación fiscal]</li>
+                                <li><strong>Domicilio fiscal:</strong> [COMPLETAR: Dirección física completa, ciudad y país]</li>
+                                <li><strong>Teléfono de contacto:</strong> +57 302 119 2800</li>
+                                <li><strong>Correo electrónico oficial:</strong> [COMPLETAR: Correo electrónico legal]</li>
+                                <li><strong>Registro mercantil (si aplica):</strong> [COMPLETAR: Datos de Cámara de Comercio / Registro Mercantil o eliminar si no aplica]</li>
+                            </ul>
+                            <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">Objeto y Propiedad Intelectual</h2>
+                            <p>Este sitio web tiene carácter informativo y comercial sobre los servicios digitales ofrecidos por EQB STUDIO (diseño de páginas web, creación de marca, catálogos digitales, vCard y tarjetas NFC). Todos los textos, diseños, logotipos, ilustraciones y código fuente son propiedad del titular o cuentan con licencia de uso, quedando prohibida su reproducción no autorizada.</p>
+                            <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">Responsabilidad y Enlaces Externos</h2>
+                            <p>El titular no se responsabiliza del mal uso de los contenidos ni de los contenidos de sitios web de terceros enlazados (como Instagram o WhatsApp), los cuales se rigen por sus propias condiciones legales.</p>
+                            <p class="text-xs bg-brand-light border border-brand-gray rounded-xl p-4 text-brand-textSoft">
+                                <strong>Nota previa a publicación:</strong> Este borrador debe completarse con tus datos legales reales y revisarse con tu abogado o gestoría antes de publicar.
+                            </p>
+                        </div>
+                        <div class="pt-2">
+                            <button type="button" onclick="navigate('inicio')" class="interactive-el px-7 py-3.5 bg-brand-textDark text-white text-xs font-extrabold uppercase tracking-widest rounded-full hover:bg-brand-accentText transition-all">
+                                Volver al inicio
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PUNTO 2: PÁGINA POLÍTICA DE PRIVACIDAD ================= -->
+        <div id="page-privacidad" class="page-view">
+            <section class="py-12 sm:py-20 bg-mesh-dots">
+                <div class="max-w-[920px] mx-auto px-4 sm:px-8">
+                    <div class="glass-card p-6 sm:p-10 rounded-[28px] sm:rounded-[34px] space-y-6">
+                        <div>
+                            <span class="text-[11px] font-extrabold tracking-[0.22em] text-brand-accentText uppercase block mb-2">Protección de Datos</span>
+                            <h1 class="font-display text-2xl sm:text-4xl font-black text-brand-textDark tracking-tight">POLÍTICA DE PRIVACIDAD</h1>
+                        </div>
+                        <div class="text-sm sm:text-[15px] text-brand-textSoft space-y-4 leading-relaxed">
+                            <h2 class="font-display text-lg font-extrabold text-brand-textDark">1. Responsable del tratamiento</h2>
+                            <p><strong>Titular:</strong> [COMPLETAR: Nombre completo o Razón Social legal] (EQB STUDIO) · <strong>ID Fiscal:</strong> [COMPLETAR: NIT / Documento] · <strong>Dirección:</strong> [COMPLETAR: Dirección fiscal] · <strong>Correo de derechos:</strong> [COMPLETAR: Correo electrónico para consultas de privacidad] · <strong>Teléfono:</strong> +57 302 119 2800.</p>
+
+                            <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">2. Qué datos recoge realmente esta web</h2>
+                            <ul class="list-disc pl-5 space-y-2">
+                                <li><strong>Formulario de cotización:</strong> Recoge únicamente tu <em>nombre</em>, <em>correo electrónico</em>, <em>servicio de interés</em> y <em>detalles del proyecto</em>. Al pulsar "Enviar a WhatsApp", esta web <strong>no guarda esos datos en una base de datos propia</strong>; genera un mensaje directo hacia la aplicación de WhatsApp (+57 302 119 2800) para atender tu solicitud.</li>
+                                <li><strong>Analítica web (solo si aceptas cookies):</strong> Si otorgas tu consentimiento expreso en el aviso de cookies, se activa Google Analytics 4 (ID: G-NL2LB3J5EL) para obtener métricas agregadas de navegación.</li>
+                                <li><strong>Feed de Instagram (solo si aceptas cookies):</strong> Si aceptas cookies de terceros, se carga el widget externo de Elfsight para mostrar publicaciones de @eqbstudio.</li>
+                                <li><strong>Preferencia de cookies:</strong> Guardamos únicamente tu elección ("aceptadas" o "rechazadas") en el almacenamiento local de tu navegador (`localStorage`).</li>
+                            </ul>
+
+                            <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">3. Finalidad, legitimación y conservación</h2>
+                            <p>Los datos enviados mediante WhatsApp se utilizan exclusivamente para responder consultas y elaborar cotizaciones solicitadas por ti (base legal: tu consentimiento expreso y medidas precontractuales). Se conservarán únicamente durante el tiempo necesario para gestionar tu solicitud o relación comercial, y durante los plazos legalmente exigibles.</p>
+
+                            <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">4. Derechos del titular de los datos</h2>
+                            <p>Puedes conocer, actualizar, rectificar, suprimir tus datos o revocar tu consentimiento en cualquier momento escribiendo a <strong>[COMPLETAR: Correo electrónico de privacidad]</strong> o al WhatsApp <strong>+57 302 119 2800</strong>.</p>
+                            <p class="text-xs bg-brand-light border border-brand-gray rounded-xl p-4 text-brand-textSoft">
+                                <strong>Nota previa a publicación:</strong> Verifica y valida este texto conforme a la normativa de protección de datos de tu país (ej. Ley 1581 de 2012 en Colombia / RGPD en la UE) con tu abogado o gestoría.
+                            </p>
+                        </div>
+                        <div class="pt-2">
+                            <button type="button" onclick="navigate('inicio')" class="interactive-el px-7 py-3.5 bg-brand-textDark text-white text-xs font-extrabold uppercase tracking-widest rounded-full hover:bg-brand-accentText transition-all">
+                                Volver al inicio
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PUNTO 4: PÁGINA POLÍTICA DE COOKIES ================= -->
+        <div id="page-cookies" class="page-view">
+            <section class="py-12 sm:py-20 bg-mesh-dots">
+                <div class="max-w-[920px] mx-auto px-4 sm:px-8">
+                    <div class="glass-card p-6 sm:p-10 rounded-[28px] sm:rounded-[34px] space-y-6">
+                        <div>
+                            <span class="text-[11px] font-extrabold tracking-[0.22em] text-brand-accentText uppercase block mb-2">Privacidad y Consentimiento</span>
+                            <h1 class="font-display text-2xl sm:text-4xl font-black text-brand-textDark tracking-tight">POLÍTICA DE COOKIES</h1>
+                        </div>
+                        <div class="text-sm sm:text-[15px] text-brand-textSoft space-y-4 leading-relaxed">
+                            <p>En <strong>EQB STUDIO</strong> respetamos tu privacidad: <strong>no cargamos analítica ni scripts de terceros hasta que pulses "Aceptar"</strong> en nuestro aviso de cookies.</p>
+                            <ul class="list-disc pl-5 space-y-2">
+                                <li><strong>Almacenamiento técnico necesario:</strong> Guarda tu elección sobre cookies (`eqb_cookie_consent`) en tu navegador para no volver a mostrarte el aviso en cada visita.</li>
+                                <li><strong>Cookies analíticas (opcionales):</strong> Google Analytics 4 (`G-NL2LB3J5EL`), solo se activan si aceptas expresamente.</li>
+                                <li><strong>Servicios de terceros (opcionales):</strong> Widget de Instagram vía Elfsight, solo se carga si aceptas expresamente.</li>
+                            </ul>
+                            <p>Estado actual de tu consentimiento: <strong id="cookie-status-label" class="text-brand-textDark">Sin decidir</strong>.</p>
+                            <div class="flex flex-wrap gap-3 pt-2">
+                                <button type="button" onclick="acceptCookies()" class="interactive-el px-6 py-3 bg-brand-textDark text-white text-xs font-extrabold uppercase tracking-widest rounded-full hover:bg-brand-accentText transition-all">
+                                    Aceptar cookies
+                                </button>
+                                <button type="button" onclick="rejectCookies()" class="interactive-el px-6 py-3 bg-white border border-brand-textDark/25 text-brand-textDark text-xs font-extrabold uppercase tracking-widest rounded-full hover:border-brand-textDark transition-all">
+                                    Rechazar / Revocar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PUNTO 15: PÁGINA 404 PROPIA ================= -->
+        <div id="page-404" class="page-view">
+            <section class="py-20 sm:py-28 bg-mesh-dots min-h-[65vh] flex items-center">
+                <div class="max-w-[720px] mx-auto px-4 sm:px-8 text-center">
+                    <div class="glass-card p-8 sm:p-14 rounded-[32px]">
+                        <span class="inline-block py-1.5 px-4 bg-brand-accent/10 text-brand-accentText rounded-full text-xs font-extrabold uppercase tracking-[0.2em] mb-4">Error 404</span>
+                        <h1 class="font-display text-5xl sm:text-7xl font-black text-brand-textDark tracking-tight mb-4">404</h1>
+                        <h2 class="font-display text-xl sm:text-2xl font-extrabold text-brand-textDark mb-3">Página no encontrada</h2>
+                        <p class="text-brand-textSoft text-sm sm:text-base font-medium mb-8 max-w-md mx-auto">
+                            La dirección que buscas no existe o fue movida. Puedes volver a nuestra página principal para explorar nuestros servicios.
+                        </p>
+                        <button type="button" onclick="navigate('inicio')" class="interactive-el px-8 py-4 bg-brand-textDark text-white text-xs sm:text-sm font-extrabold uppercase tracking-widest rounded-full hover:bg-brand-accentText transition-all">
+                            Volver al Inicio
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
     </main>
 
     <!-- Footer y Marquesina -->
-    <footer class="bg-brand-textDark pt-12 sm:pt-16 pb-24 md:pb-8 border-t border-white/5 relative z-20 mt-auto overflow-hidden">
+    <footer class="bg-brand-textDark pt-12 sm:pt-16 pb-24 md:pb-10 border-t border-white/5 relative z-20 mt-auto overflow-hidden">
         <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12">
             <div class="flex flex-col md:flex-row justify-between items-center gap-6 sm:gap-8 md:gap-10 mb-10 sm:mb-12 w-full">
                 
                 <div class="interactive-el text-center md:text-left shrink-0 z-10 bg-white p-3.5 sm:p-5 rounded-[20px] sm:rounded-[24px] shadow-lg transition-transform duration-400 hover:-translate-y-1.5">
-                    <img class="h-11 sm:h-16 w-auto mx-auto md:mx-0 object-contain" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="EQB STUDIO Logo">
+                    <img class="h-11 sm:h-16 w-auto mx-auto md:mx-0 object-contain" width="140" height="64" loading="lazy" decoding="async" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="Logo de EQB STUDIO">
                 </div>
                 
-                <div class="flex-grow w-full relative marquee-wrapper py-3 sm:py-4 flex cursor-default">
+                <div class="flex-grow w-full relative marquee-wrapper py-3 sm:py-4 flex cursor-default" aria-hidden="true">
                     <div class="marquee-track items-center font-display text-white/20 font-black uppercase tracking-[0.18em] sm:tracking-[0.28em] text-base sm:text-2xl lg:text-3xl">
-                        <span class="mx-5 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
                         
-                        <span class="mx-5 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
-                        <span class="mx-5 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-brand-accent opacity-70 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Páginas Web</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Creación de Marca</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Catálogos Digitales</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">vCard Digitales</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
+                        <span class="mx-5 sm:mx-10 text-white/90">Tarjetas NFC</span> <span class="text-orange-400 opacity-80 text-lg sm:text-xl">✦</span>
                     </div>
                 </div>
 
                 <div class="flex items-center gap-4 shrink-0 z-10">
-                    <a href="https://www.instagram.com/eqbstudio/" target="_blank" aria-label="Instagram" class="interactive-el w-12 h-12 rounded-2xl border border-white/15 bg-white/5 backdrop-blur-sm flex items-center justify-center text-white hover:bg-brand-accent hover:border-brand-accent active:scale-95 transition-all duration-300 shadow-lg hover:-translate-y-1">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    <a href="https://www.instagram.com/eqbstudio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram oficial de EQB STUDIO" class="interactive-el w-12 h-12 rounded-2xl border border-white/20 bg-white/5 backdrop-blur-sm flex items-center justify-center text-white hover:bg-brand-accentText hover:border-brand-accentText active:scale-95 transition-all duration-300 shadow-lg hover:-translate-y-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                     </a>
                 </div>
             </div>
-            <div class="border-t border-white/10 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-brand-textSoft font-medium text-center sm:text-left gap-3 sm:gap-0">
+
+            <!-- Punto 8: Datos NAP consistentes con Ficha de Google (contraste WCAG AA) -->
+            <div class="border-t border-white/10 py-5 flex flex-col md:flex-row justify-between items-center text-xs text-gray-300 gap-3 text-center md:text-left">
+                <p><strong>EQB STUDIO</strong> · Tel: <a href="tel:+573021192800" class="hover:text-orange-400 underline">+57 302 119 2800</a> · [COMPLETAR: Dirección ficha de Google] · [COMPLETAR: Horario ficha de Google]</p>
+                <!-- Puntos 1, 2 y 4: Enlaces legales accesibles -->
+                <div class="flex flex-wrap justify-center gap-x-5 gap-y-2 font-semibold">
+                    <a href="/aviso-legal" onclick="event.preventDefault(); navigate('aviso-legal');" class="text-gray-300 hover:text-orange-400 transition-colors">Aviso Legal</a>
+                    <a href="/privacidad" onclick="event.preventDefault(); navigate('privacidad');" class="text-gray-300 hover:text-orange-400 transition-colors">Política de Privacidad</a>
+                    <a href="/cookies" onclick="event.preventDefault(); navigate('cookies');" class="text-gray-300 hover:text-orange-400 transition-colors">Cookies</a>
+                </div>
+            </div>
+
+            <!-- Punto 13: Contraste corregido en el footer oscuro -->
+            <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-400 font-medium text-center sm:text-left gap-3 sm:gap-0">
                 <p>&copy; 2026 EQB STUDIO. Todos los derechos reservados.</p>
-                <p class="font-extrabold uppercase tracking-[0.2em] text-brand-gray/50">Orden • Estrategia • Diseño</p>
+                <p class="font-extrabold uppercase tracking-[0.2em] text-gray-300">Orden • Estrategia • Diseño</p>
             </div>
         </div>
     </footer>
 
-    <!-- Botón Flotante WhatsApp -->
-    <a href="https://wa.me/573021192800?text=Hola%20EQB%20STUDIO" target="_blank" aria-label="WhatsApp" class="interactive-el md:hidden fixed bottom-5 right-5 z-50 flex items-center justify-center w-[56px] h-[56px] bg-brand-accent text-white rounded-full shadow-[0_12px_30px_rgba(255,106,0,0.45)] active:scale-90 transition-all duration-300">
-        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <!-- Punto 18: Botón Flotante WhatsApp visible tanto en móvil como en escritorio -->
+    <a href="https://wa.me/573021192800?text=Hola%20EQB%20STUDIO" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp con EQB STUDIO" class="interactive-el fixed bottom-5 right-5 z-40 flex items-center justify-center w-[56px] h-[56px] bg-brand-accentText hover:bg-brand-accentBtnHover text-white rounded-full shadow-[0_12px_30px_rgba(199,71,0,0.45)] active:scale-90 hover:scale-105 transition-all duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
 
+    <!-- Punto 4 y 19: Banner de Cookies (bloquea analítica y terceros hasta aceptar) -->
+    <div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies" class="hidden fixed bottom-4 left-3 right-3 sm:left-6 sm:right-auto sm:max-w-md z-50 bg-white/95 backdrop-blur-xl border border-brand-gray shadow-[0_20px_50px_-10px_rgba(15,17,21,0.22)] rounded-[24px] p-5">
+        <p class="font-display font-extrabold text-sm text-brand-textDark mb-1.5">Tu privacidad importa</p>
+        <p class="text-xs text-brand-textSoft leading-relaxed mb-4">
+            Usamos cookies analíticas (Google Analytics) y contenido de terceros (Instagram) solo si aceptas. Sin tu permiso, no se activa ningún rastreador. 
+            <button type="button" onclick="navigate('cookies')" class="text-brand-accentText font-bold underline">Más información</button>.
+        </p>
+        <div class="flex flex-wrap gap-2.5">
+            <button type="button" onclick="acceptCookies()" class="interactive-el flex-1 bg-brand-textDark hover:bg-brand-accentText text-white text-xs font-extrabold uppercase tracking-wider py-2.5 px-4 rounded-full transition-colors">
+                Aceptar
+            </button>
+            <button type="button" onclick="rejectCookies()" class="interactive-el flex-1 bg-brand-light border border-brand-gray hover:border-brand-textDark text-brand-textDark text-xs font-extrabold uppercase tracking-wider py-2.5 px-4 rounded-full transition-colors">
+                Rechazar
+            </button>
+        </div>
+    </div>
+
     <script>
+        // --- Punto 4 y 19: Gestión de Cookies y Carga Condicional de Analítica + Elfsight ---
+        const COOKIE_STORAGE_KEY = 'eqb_cookie_consent';
+        let analyticsLoaded = false;
+        let elfsightLoaded = false;
+
+        function loadAnalytics() {
+            if (analyticsLoaded) return;
+            analyticsLoaded = true;
+            try {
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){ window.dataLayer.push(arguments); }
+                window.gtag = gtag;
+
+                gtag('consent', 'default', {
+                    'ad_storage': 'denied',
+                    'ad_user_data': 'denied',
+                    'ad_personalization': 'denied',
+                    'analytics_storage': 'granted'
+                });
+                gtag('js', new Date());
+                gtag('config', 'G-NL2LB3J5EL', { 'anonymize_ip': true });
+
+                const gaScript = document.createElement('script');
+                gaScript.async = true;
+                gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-NL2LB3J5EL';
+                document.head.appendChild(gaScript);
+            } catch (e) {}
+        }
+
+        function loadElfsightWidget() {
+            const placeholder = document.getElementById('instagram-consent-placeholder');
+            const slot = document.getElementById('instagram-widget-slot');
+            if (placeholder) placeholder.classList.add('hidden');
+            if (slot) slot.classList.remove('hidden');
+
+            if (elfsightLoaded) return;
+            elfsightLoaded = true;
+            try {
+                const script = document.createElement('script');
+                script.src = 'https://elfsightcdn.com/platform.js';
+                script.async = true;
+                document.body.appendChild(script);
+            } catch (e) {}
+        }
+
+        function updateCookieStatusUI(status) {
+            const label = document.getElementById('cookie-status-label');
+            if (!label) return;
+            if (status === 'accepted') label.textContent = 'Aceptadas (Analítica y feed activos)';
+            else if (status === 'rejected') label.textContent = 'Rechazadas (Sin rastreadores activos)';
+            else label.textContent = 'Sin decidir';
+        }
+
+        function acceptCookies() {
+            try { localStorage.setItem(COOKIE_STORAGE_KEY, 'accepted'); } catch (e) {}
+            const banner = document.getElementById('cookie-banner');
+            if (banner) banner.classList.add('hidden');
+            updateCookieStatusUI('accepted');
+            loadAnalytics();
+            loadElfsightWidget();
+        }
+
+        function rejectCookies() {
+            try { localStorage.setItem(COOKIE_STORAGE_KEY, 'rejected'); } catch (e) {}
+            const banner = document.getElementById('cookie-banner');
+            if (banner) banner.classList.add('hidden');
+            updateCookieStatusUI('rejected');
+            if (typeof window.gtag === 'function') {
+                window.gtag('consent', 'update', { 'analytics_storage': 'denied' });
+            }
+            const placeholder = document.getElementById('instagram-consent-placeholder');
+            const slot = document.getElementById('instagram-widget-slot');
+            if (placeholder) placeholder.classList.remove('hidden');
+            if (slot) slot.classList.add('hidden');
+        }
+
+        function initCookieConsent() {
+            let saved = null;
+            try { saved = localStorage.getItem(COOKIE_STORAGE_KEY); } catch (e) {}
+            updateCookieStatusUI(saved);
+            if (saved === 'accepted') {
+                loadAnalytics();
+                loadElfsightWidget();
+            } else if (!saved) {
+                const banner = document.getElementById('cookie-banner');
+                if (banner) banner.classList.remove('hidden');
+            }
+        }
+
+        // --- Punto 5: Title, Meta Description y Canonical únicos por cada página ---
+        const pageMeta = {
+            inicio: {
+                title: 'EQB STUDIO | Soluciones Digitales, Diseño Web y Marca',
+                description: 'Agencia creativa y de desarrollo digital. Creamos páginas web, identidades de marca, catálogos digitales, vCard y tarjetas NFC.',
+                path: '/'
+            },
+            nosotros: {
+                title: 'Nosotros | EQB STUDIO - Metodología y Equipo Digital',
+                description: 'Conoce nuestra esencia, atención cercana y metodología probada en 4 pasos para desarrollar ecosistemas digitales a medida.',
+                path: '/nosotros'
+            },
+            servicios: {
+                title: 'Servicios y Planes | EQB STUDIO - Web, Marca, Catálogos y NFC',
+                description: 'Descubre nuestros planes de páginas web, creación de marca, catálogos digitales interactivos, vCard y tarjetas NFC.',
+                path: '/servicios'
+            },
+            portafolio: {
+                title: 'Portafolio de Proyectos | EQB STUDIO - Casos de Éxito',
+                description: 'Explora casos reales de desarrollo web, identidad corporativa, catálogos digitales y tarjetas inteligentes realizados por EQB STUDIO.',
+                path: '/portafolio'
+            },
+            qr: {
+                title: 'Tarjeta Digital vCard | EQB STUDIO',
+                description: 'Accede al contacto directo, sitio web, redes sociales y descarga de vCard oficial de EQB STUDIO.',
+                path: '/qr'
+            },
+            contacto: {
+                title: 'Contacto y Cotización | EQB STUDIO',
+                description: 'Solicita la cotización de tu página web, marca, catálogo digital o tarjeta NFC directamente por WhatsApp.',
+                path: '/contacto'
+            },
+            'aviso-legal': {
+                title: 'Aviso Legal | EQB STUDIO',
+                description: 'Datos identificativos del titular y condiciones legales de uso del sitio web de EQB STUDIO.',
+                path: '/aviso-legal'
+            },
+            privacidad: {
+                title: 'Política de Privacidad | EQB STUDIO',
+                description: 'Información transparente sobre el tratamiento de datos personales y uso del formulario de contacto de EQB STUDIO.',
+                path: '/privacidad'
+            },
+            cookies: {
+                title: 'Política de Cookies | EQB STUDIO',
+                description: 'Gestiona tus preferencias de cookies analíticas y de terceros en el sitio web de EQB STUDIO.',
+                path: '/cookies'
+            },
+            '404': {
+                title: 'Página no encontrada (404) | EQB STUDIO',
+                description: 'La página solicitada no existe en EQB STUDIO. Regresa al inicio para explorar nuestros servicios digitales.',
+                path: '/404'
+            }
+        };
+
+        function updateHeadMeta(pageId) {
+            const meta = pageMeta[pageId] || pageMeta.inicio;
+            document.title = meta.title;
+            const descTag = document.querySelector('meta[name="description"]');
+            if (descTag) descTag.setAttribute('content', meta.description);
+            const ogTitle = document.querySelector('meta[property="og:title"]');
+            if (ogTitle) ogTitle.setAttribute('content', meta.title);
+            const ogDesc = document.querySelector('meta[property="og:description"]');
+            if (ogDesc) ogDesc.setAttribute('content', meta.description);
+            const fullUrl = `https://eqbstudio.com.co${meta.path}`;
+            const ogUrl = document.querySelector('meta[property="og:url"]');
+            if (ogUrl) ogUrl.setAttribute('content', fullUrl);
+            const canonical = document.getElementById('canonical-link');
+            if (canonical) canonical.setAttribute('href', fullUrl);
+        }
+
         // --- Efecto Scroll en Navbar Flotante ---
         const navbarPill = document.getElementById('navbar');
         window.addEventListener('scroll', () => {
@@ -952,7 +1351,6 @@
 
         // --- Custom Cursor Fluido y Ligero ---
         const cursorRing = document.getElementById('cursor-ring');
-        
         if (window.matchMedia("(pointer: fine)").matches && cursorRing) {
             let mouseX = -100, mouseY = -100, ringX = -100, ringY = -100;
             document.addEventListener('mousemove', (e) => {
@@ -986,40 +1384,50 @@
             });
         }, { rootMargin: "0px 0px -30px 0px", threshold: 0.06 });
 
-        function navigate(pageId) {
+        let formLoadedTimestamp = Date.now();
+
+        function navigate(pageId, skipHistory = false) {
+            const validId = pageMeta[pageId] ? pageId : '404';
             document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active-page'));
-            const targetPage = document.getElementById(`page-${pageId}`);
+            const targetPage = document.getElementById(`page-${validId}`);
             if (targetPage) {
                 targetPage.classList.add('active-page');
-                window.scrollTo({ top: 0, behavior: 'smooth' }); 
+                window.scrollTo({ top: 0, behavior: 'smooth' });
                 
                 targetPage.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
                     el.classList.remove('active');
                     revealObserver.observe(el);
                 });
 
-                if (pageId === 'inicio') {
+                if (validId === 'inicio') {
                     setTimeout(triggerCounters, 150);
                 }
+                if (validId === 'contacto') {
+                    formLoadedTimestamp = Date.now();
+                }
             }
+
+            updateHeadMeta(validId);
+
             document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(link => {
-                link.classList.remove('active', 'text-brand-accent', 'bg-brand-light');
-                if (link.textContent.trim().toLowerCase() === pageId.toLowerCase()) {
-                    link.classList.add('active', 'text-brand-accent');
-                    if(link.classList.contains('mobile-nav-link')) link.classList.add('bg-brand-light');
+                link.classList.remove('active', 'text-brand-accentText', 'bg-brand-light');
+                if ((link.getAttribute('data-page') || '').toLowerCase() === validId.toLowerCase()) {
+                    link.classList.add('active', 'text-brand-accentText');
+                    if (link.classList.contains('mobile-nav-link')) link.classList.add('bg-brand-light');
                 }
             });
             
             const mobileMenu = document.getElementById('mobile-menu');
+            const mobileBtn = document.getElementById('mobile-menu-btn');
             if (mobileMenu) { mobileMenu.classList.add('hidden'); }
+            if (mobileBtn) { mobileBtn.setAttribute('aria-expanded', 'false'); }
             
-            try {
-                if(pageId !== 'inicio') {
-                    window.history.pushState({}, '', `/${pageId}`);
-                } else {
-                    window.history.pushState({}, '', '/');
-                }
-            } catch (error) {}
+            if (!skipHistory) {
+                try {
+                    const targetPath = pageMeta[validId].path;
+                    window.history.pushState({ pageId: validId }, '', targetPath);
+                } catch (error) {}
+            }
         }
 
         // --- Redirección Inteligente ---
@@ -1027,8 +1435,8 @@
             navigate('contacto');
             const select = document.getElementById('servicio-select');
             if (select) {
-                for(let i = 0; i < select.options.length; i++) {
-                    if(select.options[i].value === serviceName || select.options[i].text === serviceName) {
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value === serviceName || select.options[i].text === serviceName) {
                         select.selectedIndex = i; break;
                     }
                 }
@@ -1037,7 +1445,8 @@
             if (textarea) {
                 textarea.value = `Hola, estoy interesado en el servicio de ${serviceName}, específicamente me gustaría cotizar el "${planName}". Por favor envíenme más información.`;
                 setTimeout(() => {
-                    document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    const formEl = document.getElementById('contact-form');
+                    if (formEl) formEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
                     textarea.focus();
                 }, 350);
             }
@@ -1088,9 +1497,15 @@
         };
 
         function renderService(key) {
-            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => {
+                b.classList.remove('active');
+                b.setAttribute('aria-selected', 'false');
+            });
             const btn = document.getElementById(`btn-${key}`);
-            if (btn) btn.classList.add('active');
+            if (btn) {
+                btn.classList.add('active');
+                btn.setAttribute('aria-selected', 'true');
+            }
             
             const data = servicesData[key];
             if (!data) return;
@@ -1105,18 +1520,23 @@
             if (plansContainer) {
                 plansContainer.innerHTML = ''; 
                 data.plans.forEach((plan, index) => {
-                    const popularBadge = plan.isPopular ? `<span class="absolute -top-3.5 right-5 sm:right-6 bg-brand-accent text-white text-[10px] font-extrabold uppercase tracking-[0.2em] py-1.5 px-4 rounded-full shadow-md z-10">Recomendado</span>` : '';
-                    const borderClass = plan.isPopular ? 'border-brand-accent shadow-[0_22px_45px_-12px_rgba(255,106,0,0.2)] border-2 bg-white' : 'border-brand-gray/80 shadow-[0_12px_30px_-10px_rgba(15,17,21,0.06)] border bg-white/90 backdrop-blur-md';
+                    const popularBadge = plan.isPopular ? `<span class="absolute -top-3.5 right-5 sm:right-6 bg-brand-accentText text-white text-[10px] font-extrabold uppercase tracking-[0.2em] py-1.5 px-4 rounded-full shadow-md z-10">Recomendado</span>` : '';
+                    const borderClass = plan.isPopular ? 'border-brand-accentText shadow-[0_22px_45px_-12px_rgba(199,71,0,0.2)] border-2 bg-white' : 'border-brand-gray/80 shadow-[0_12px_30px_-10px_rgba(15,17,21,0.06)] border bg-white/90 backdrop-blur-md';
                     
-                    const featuresHtml = plan.features.map(f => `<li class="flex items-start text-sm text-brand-textSoft font-medium mb-2.5 sm:mb-3"><svg class="w-4 h-4 text-brand-accent mr-3 mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg>${f}</li>`).join('');
+                    /* Punto 20: Solo el plan recomendado lleva el botón principal relleno; los otros dos son secundarios */
+                    const buttonClass = plan.isPopular
+                        ? 'bg-brand-accentText border border-brand-accentText hover:bg-brand-accentBtnHover text-white shadow-[0_10px_24px_-6px_rgba(199,71,0,0.35)]'
+                        : 'bg-brand-light border border-brand-gray hover:border-brand-textDark hover:bg-white text-brand-textDark';
+
+                    const featuresHtml = plan.features.map(f => `<li class="flex items-start text-sm text-brand-textSoft font-medium mb-2.5 sm:mb-3"><svg class="w-4 h-4 text-brand-accentText mr-3 mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>${f}</li>`).join('');
                     
                     const cardHtml = `
                     <div class="plan-card p-6 sm:p-8 rounded-[26px] sm:rounded-[30px] ${borderClass} relative hover:-translate-y-1.5 transition-all duration-400 flex flex-col group" style="animation-delay: ${index * 0.08}s">
                         ${popularBadge}
-                        <h4 class="font-display text-xl sm:text-2xl font-black text-brand-textDark mb-1 tracking-tight">${plan.name}</h4>
-                        <p class="text-[11px] text-brand-accent font-extrabold uppercase tracking-[0.18em] mb-5 sm:mb-6">${plan.target}</p>
+                        <h3 class="font-display text-xl sm:text-2xl font-black text-brand-textDark mb-1 tracking-tight">${plan.name}</h3>
+                        <p class="text-[11px] text-brand-accentText font-extrabold uppercase tracking-[0.18em] mb-5 sm:mb-6">${plan.target}</p>
                         <ul class="mb-7 sm:mb-8 flex-grow">${featuresHtml}</ul>
-                        <button onclick="selectPlan('${data.title}', '${plan.name}')" class="interactive-el mt-auto flex justify-center w-full py-3.5 bg-brand-light border border-brand-gray hover:border-brand-accent hover:bg-brand-accent hover:text-white active:scale-[0.98] text-xs font-extrabold uppercase tracking-[0.18em] text-brand-textDark transition-all duration-300 rounded-2xl group-hover:shadow-[0_10px_24px_-6px_rgba(255,106,0,0.35)]">
+                        <button type="button" onclick="selectPlan('${data.title}', '${plan.name}')" class="interactive-el mt-auto flex justify-center w-full py-3.5 ${buttonClass} active:scale-[0.98] text-xs font-extrabold uppercase tracking-[0.18em] transition-all duration-300 rounded-2xl">
                             Elegir Plan
                         </button>
                     </div>`;
@@ -1132,7 +1552,7 @@
                 let count = 0; const inc = target / 40; 
                 const updateCount = () => {
                     count += inc;
-                    if(count < target) { counter.innerText = Math.ceil(count); setTimeout(updateCount, 40); } 
+                    if (count < target) { counter.innerText = Math.ceil(count); setTimeout(updateCount, 40); } 
                     else { counter.innerText = target; }
                 };
                 updateCount();
@@ -1184,44 +1604,41 @@
             }, { passive: true });
         }
 
-        // --- Inicialización y Router Inteligente ---
-        window.addEventListener('load', () => {
-            renderService('web');
-            
-            const path = window.location.pathname.replace('/', '').toLowerCase();
-            const validPages = ['inicio', 'nosotros', 'servicios', 'portafolio', 'qr', 'contacto'];
-            
-            if (validPages.includes(path)) {
-                navigate(path);
-            } else {
-                navigate('inicio');
+        // --- Resolución de ruta inicial con soporte de 404 propio ---
+        function resolveRouteFromLocation() {
+            const hashPage = window.location.hash.replace('#', '').toLowerCase();
+            if (hashPage && pageMeta[hashPage]) return hashPage;
+
+            const isLiveDomain = window.location.hostname === 'eqbstudio.com.co' || window.location.hostname === 'www.eqbstudio.com.co';
+            const rawPath = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+
+            if (!rawPath || rawPath === 'index.html' || rawPath === 'srcdoc') {
+                return 'inicio';
             }
+            if (pageMeta[rawPath]) {
+                return rawPath;
+            }
+            // En producción muestra la página 404 propia; en entornos de vista previa locales cae a inicio salvo que se visite #404
+            return isLiveDomain ? '404' : 'inicio';
+        }
+
+        window.addEventListener('load', () => {
+            initCookieConsent();
+            renderService('web');
+            navigate(resolveRouteFromLocation(), true);
         });
 
         window.addEventListener('popstate', () => {
-            const path = window.location.pathname.replace('/', '').toLowerCase() || 'inicio';
-            const targetPage = document.getElementById(`page-${path}`);
-            
-            if (targetPage) {
-                document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active-page'));
-                targetPage.classList.add('active-page');
-                window.scrollTo(0, 0);
-                
-                document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(link => {
-                    link.classList.remove('active', 'text-brand-accent', 'bg-brand-light');
-                    if (link.textContent.trim().toLowerCase() === path) {
-                        link.classList.add('active', 'text-brand-accent');
-                        if(link.classList.contains('mobile-nav-link')) link.classList.add('bg-brand-light');
-                    }
-                });
-            }
+            navigate(resolveRouteFromLocation(), true);
         });
 
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         if (mobileMenuBtn) {
             mobileMenuBtn.addEventListener('click', (e) => {
                 e.stopPropagation();
-                document.getElementById('mobile-menu').classList.toggle('hidden');
+                const menu = document.getElementById('mobile-menu');
+                const isHidden = menu.classList.toggle('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
             });
         }
 
@@ -1230,24 +1647,68 @@
             const btn = document.getElementById('mobile-menu-btn');
             if (mobileMenu && !mobileMenu.classList.contains('hidden') && !mobileMenu.contains(e.target) && !btn.contains(e.target)) {
                 mobileMenu.classList.add('hidden');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
             }
         });
 
-        // --- WhatsApp Form ---
+        // --- Punto 17: Protección anti-spam sin CAPTCHA (honeypot + tiempo mínimo + límite de envíos) ---
+        let lastSubmitTime = 0;
+
+        function showFormFeedback(message, isError) {
+            const box = document.getElementById('form-feedback');
+            if (!box) return;
+            box.textContent = message;
+            box.className = isError
+                ? 'block text-xs font-bold px-4 py-3 rounded-xl bg-red-50 text-red-800 border border-red-200'
+                : 'block text-xs font-bold px-4 py-3 rounded-xl bg-green-50 text-green-800 border border-green-200';
+        }
+
         function handleFormSubmit(event) {
             event.preventDefault();
-            const nombre = document.getElementById('nombre').value;
-            const email = document.getElementById('email').value;
+            const honeypot = document.getElementById('website_url');
+            if (honeypot && honeypot.value.trim() !== '') {
+                // Bot detectado: se bloquea silenciosamente
+                return;
+            }
+
+            const now = Date.now();
+            if (now - formLoadedTimestamp < 2500) {
+                showFormFeedback('Por favor tómate un segundo para revisar tus datos antes de enviar.', true);
+                return;
+            }
+            if (now - lastSubmitTime < 15000) {
+                showFormFeedback('Espera unos segundos antes de enviar otra solicitud.', true);
+                return;
+            }
+
+            const nombre = document.getElementById('nombre').value.trim();
+            const email = document.getElementById('email').value.trim();
             const select = document.getElementById('servicio-select');
             const servicioTexto = select.options[select.selectedIndex].text;
-            const mensaje = document.getElementById('mensaje').value;
+            const mensaje = document.getElementById('mensaje').value.trim();
+            const privacyCheck = document.getElementById('privacy-accept');
 
+            if (!nombre || !email || !mensaje) {
+                showFormFeedback('Por favor completa tu nombre, correo y los detalles de tu proyecto.', true);
+                return;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                showFormFeedback('Por favor escribe un correo electrónico válido.', true);
+                return;
+            }
+            if (!privacyCheck || !privacyCheck.checked) {
+                showFormFeedback('Debes aceptar la Política de Privacidad antes de enviar tu solicitud.', true);
+                return;
+            }
+
+            lastSubmitTime = now;
             const txt = `Hola EQB STUDIO, solicito información.\n\n*Mis Datos:*\n- Nombre: ${nombre}\n- Correo: ${email}\n- Interés: ${servicioTexto}\n\n*Proyecto:*\n${mensaje}`;
-            window.open(`https://wa.me/573021192800?text=${encodeURIComponent(txt)}`, '_blank');
+            showFormFeedback('Abriendo WhatsApp con tu solicitud...', false);
+            window.open(`https://wa.me/573021192800?text=${encodeURIComponent(txt)}`, '_blank', 'noopener,noreferrer');
             event.target.reset();
         }
 
-        // --- Descargar vCard ---
+        // --- Descargar vCard (solo con enlaces verificados) ---
         function downloadVCard() {
             const vcardData = [
                 'BEGIN:VCARD',
@@ -1257,9 +1718,8 @@
                 'ORG:EQB STUDIO',
                 'TITLE:Desarrollo Digital & Creativo',
                 'TEL;TYPE=CELL,VOICE;waid=573021192800:+57 302 119 2800',
-                'URL;TYPE=WORK:https://eqbstudio.com.co',
-                'X-SOCIALPROFILE;type=instagram:https://instagram.com/eqbstudio',
-                'X-SOCIALPROFILE;type=facebook:https://facebook.com/eqbstudio',
+                'URL;TYPE=WORK:https://eqbstudio.com.co/',
+                'X-SOCIALPROFILE;type=instagram:https://www.instagram.com/eqbstudio/',
                 'NOTE:Diseñamos con propósito e innovamos con pasión. Impulsamos tu negocio en el entorno digital.',
                 'END:VCARD'
             ].join('\n');
