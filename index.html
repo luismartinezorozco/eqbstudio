@@ -172,16 +172,16 @@
 
         /* Sistema de Revelación Fluida */
         .reveal, .reveal-left, .reveal-right { will-change: transform, opacity; }
-        .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
-        .reveal-left { opacity: 0; transform: translateX(-24px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
-        .reveal-right { opacity: 0; transform: translateX(24px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
+        .reveal { opacity: 0; transform: translateY(56px) scale(0.96); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
+        .reveal-left { opacity: 0; transform: translateX(-64px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
+        .reveal-right { opacity: 0; transform: translateX(64px); transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid); }
         .reveal.active, .reveal-left.active, .reveal-right.active { opacity: 1; transform: translate(0, 0); }
         .delay-100 { transition-delay: 0.1s; } 
         .delay-200 { transition-delay: 0.2s; }
         .delay-300 { transition-delay: 0.3s; }
 
         @media (max-width: 767px) {
-            .reveal-left, .reveal-right { transform: translateY(20px); }
+            .reveal-left, .reveal-right { transform: translateY(40px); }
             .animate-blob, .animate-blob-reverse { animation: none !important; opacity: 0.55; }
             .parallax-wrapper { transform: none !important; }
         }
@@ -209,7 +209,7 @@
 
         /* Marquesina infinita */
         .marquee-wrapper { display: flex; overflow: hidden; width: 100%; mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); }
-        .marquee-track { display: flex; flex-shrink: 0; min-width: 100%; animation: scrollMarquee 32s linear infinite; }
+        .marquee-track { display: flex; flex-shrink: 0; min-width: 100%; max-width: none; white-space: nowrap; animation: scrollMarquee 32s linear infinite; }
         .marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
         @keyframes scrollMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
@@ -251,12 +251,59 @@
             opacity: 0 !important;
             pointer-events: none !important;
         }
+        /* ===== Movimiento ligado al scroll y entre secciones ===== */
+        .glass-card.reveal { transition: opacity 0.8s var(--ease-fluid), transform 0.8s var(--ease-fluid), box-shadow 0.5s var(--ease-fluid), border-color 0.4s ease; }
+
+        #scroll-progress {
+            position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 60; pointer-events: none;
+            background: linear-gradient(90deg, #C74700, #FF6A00, #FBBF24);
+            transform: scaleX(0); transform-origin: left;
+        }
+
+        /* Titulares que entran palabra por palabra */
+        .word { display: inline-block; opacity: 0; transform: translateY(0.7em) rotate(5deg); transform-origin: left bottom; transition: opacity 0.6s var(--ease-fluid), transform 0.8s var(--ease-fluid); transition-delay: calc(0.1s + var(--i) * 0.07s); }
+        .active .word { opacity: 1; transform: none; }
+
+        /* Proyectos: la imagen se desplaza dentro de su marco */
+        [data-frame] { scale: 1.18; }
+
+        /* Franja en movimiento */
+        .motion-band { overflow: hidden; padding: 30px 0; }
+        .motion-band-inner { display: flex; width: 104%; max-width: none; margin-left: -2%; padding: 14px 0; background: #C74700; color: #FFFFFF; transform: rotate(-1.5deg); }
+
+        /* Proceso: los pasos se encienden al avanzar */
+        [data-draw] { transform-origin: left; }
+        .motion .step-num { background-color: #17130F; transition: border-color 0.5s ease, color 0.5s ease, box-shadow 0.5s ease, transform 0.5s var(--ease-spring); }
+        .motion .step-num.lit { border-color: #FF6A00; color: #FB923C; box-shadow: 0 0 30px rgba(255, 106, 0, 0.35); }
+        .motion .step-num:not(.lit) { border-color: rgba(255, 255, 255, 0.15); color: #FFFFFF; box-shadow: none; transform: scale(0.88); }
+
+        /* Cambio de sección: la nueva página barre a la anterior según la dirección */
+        header { view-transition-name: barra; }
+        #whatsapp-float { view-transition-name: whatsapp; }
+        ::view-transition-group(barra), ::view-transition-group(whatsapp) { z-index: 10; }
+        ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.65s; animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); animation-fill-mode: both; mix-blend-mode: normal; }
+        ::view-transition-old(root) { animation-name: pageOut; }
+        ::view-transition-new(root) { animation-name: pageIn; }
+        @keyframes pageOut { to { transform: translateX(calc(var(--dir, 1) * -18%)); filter: brightness(0.45); } }
+        @keyframes pageIn { from { transform: translateX(calc(var(--dir, 1) * 100%)); } }
+
+        /* Quien pide menos movimiento en su dispositivo ve la página quieta */
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; }
+            .reveal, .reveal-left, .reveal-right { opacity: 1; transform: none; }
+            #scroll-progress, #cursor-ring { display: none !important; }
+        }
     </style>
+    <noscript><style>.reveal, .reveal-left, .reveal-right { opacity: 1; transform: none; }</style></noscript>
 
     <!-- Tailwind compilado por scripts/build.js (debe ir después del <style> anterior) -->
     <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="bg-brand-light selection:bg-brand-accentText selection:text-white">
+
+    <!-- Progreso de lectura -->
+    <div id="scroll-progress" aria-hidden="true"></div>
 
     <!-- Cursor Personalizado -->
     <div class="custom-cursor hidden lg:block" id="cursor-ring" aria-hidden="true"></div>
@@ -312,7 +359,7 @@
             <section class="relative lg:min-h-[calc(100vh-96px)] flex items-center bg-gradient-to-b from-white via-brand-light to-white overflow-hidden pt-8 pb-12 sm:py-16 lg:py-8">
                 
                 <!-- Esferas ambientales fluidas -->
-                <div class="absolute -top-24 -left-24 w-[280px] sm:w-[420px] h-[280px] sm:h-[420px] bg-brand-accent/10 blur-[90px] sm:blur-[110px] rounded-full animate-blob pointer-events-none" aria-hidden="true"></div>
+                <div class="absolute -top-24 -left-24 w-[280px] sm:w-[420px] h-[280px] sm:h-[420px] bg-brand-accent/10 blur-[90px] sm:blur-[110px] rounded-full animate-blob pointer-events-none" data-lift="0.3" aria-hidden="true"></div>
                 <div class="absolute top-1/3 right-[-10%] w-[320px] sm:w-[520px] h-[320px] sm:h-[520px] bg-orange-400/15 blur-[100px] sm:blur-[130px] rounded-full animate-blob-reverse pointer-events-none" aria-hidden="true"></div>
 
                 <div class="max-w-[1360px] w-full mx-auto px-4 sm:px-8 lg:px-12 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
@@ -348,31 +395,43 @@
 
                     <!-- Columna Visual Orgánica -->
                     <div class="lg:col-span-5 relative flex justify-center items-center reveal-right pt-2 sm:pt-4 lg:pt-0 pointer-events-none">
-                        <div class="absolute w-[240px] h-[240px] sm:w-[420px] sm:h-[420px] xl:w-[470px] xl:h-[470px] bg-gradient-to-tr from-brand-accent via-orange-500 to-amber-400 organic-hero-shape shadow-[0_24px_60px_-15px_rgba(255,106,0,0.4)] opacity-95" aria-hidden="true"></div>
-                        <div class="absolute w-[260px] h-[260px] sm:w-[445px] sm:h-[445px] xl:w-[495px] xl:h-[495px] border-2 border-brand-accent/25 organic-hero-shape rotate-12" aria-hidden="true"></div>
+                        <div class="absolute w-[240px] h-[240px] sm:w-[420px] sm:h-[420px] xl:w-[470px] xl:h-[470px] bg-gradient-to-tr from-brand-accent via-orange-500 to-amber-400 organic-hero-shape shadow-[0_24px_60px_-15px_rgba(255,106,0,0.4)] opacity-95" data-lift="-0.08" data-spin="0.12" aria-hidden="true"></div>
+                        <div class="absolute w-[260px] h-[260px] sm:w-[445px] sm:h-[445px] xl:w-[495px] xl:h-[495px] border-2 border-brand-accent/25 organic-hero-shape rotate-12" data-lift="-0.14" data-spin="-0.2" aria-hidden="true"></div>
                         
-                        <img src="/assets/eqbito.webp" alt="Eqbito, mascota creativa en 3D de la agencia digital EQB STUDIO" width="540" height="540" fetchpriority="high" decoding="async" class="w-full max-w-[250px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_24px_40px_rgba(15,17,21,0.25)] levitate parallax-wrapper" data-speed="1.1">
+                        <img data-lift="0.16" src="/assets/eqbito.webp" alt="Eqbito, mascota creativa en 3D de la agencia digital EQB STUDIO" width="540" height="540" fetchpriority="high" decoding="async" class="w-full max-w-[250px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_24px_40px_rgba(15,17,21,0.25)] levitate parallax-wrapper" data-speed="1.1">
                     </div>
                 </div>
             </section>
 
             <!-- Stats Banner Flotante -->
             <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-20 my-4 sm:my-6">
-                <div class="bg-brand-textDark rounded-[28px] sm:rounded-[36px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.3)] relative overflow-hidden">
+                <div data-grow class="bg-brand-textDark rounded-[28px] sm:rounded-[36px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.3)] relative overflow-hidden">
                     <div class="absolute inset-0 bg-gradient-to-r from-brand-accent/15 via-transparent to-brand-accent/15 pointer-events-none" aria-hidden="true"></div>
                     <div class="px-5 py-9 sm:py-12 lg:py-14 grid grid-cols-1 md:grid-cols-3 gap-7 sm:gap-8 divide-y md:divide-y-0 md:divide-x divide-white/10 text-center counter-box relative z-10">
                         <div class="reveal">
-                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="200">0</span></h2>
+                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="200">200</span></h2>
                             <p class="text-[11px] sm:text-xs text-orange-400 font-extrabold uppercase tracking-[0.2em]">Diseños Gráficos</p>
                         </div>
                         <div class="pt-7 md:pt-0 reveal delay-100">
-                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="50">0</span></h2>
+                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="50">50</span></h2>
                             <p class="text-[11px] sm:text-xs text-orange-400 font-extrabold uppercase tracking-[0.2em]">Páginas Realizadas</p>
                         </div>
                         <div class="pt-7 md:pt-0 reveal delay-200">
-                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="3">0</span></h2>
+                            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-1.5">+<span class="counter" data-target="3">3</span></h2>
                             <p class="text-[11px] sm:text-xs text-orange-400 font-extrabold uppercase tracking-[0.2em]">Años de Experiencia</p>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Franja en movimiento (acelera con el scroll) -->
+            <div class="motion-band" aria-hidden="true">
+                <div class="motion-band-inner">
+                    <div class="marquee-track items-center font-display font-black uppercase tracking-[0.12em] text-lg sm:text-2xl">
+                        <span class="mx-5 sm:mx-8">Páginas Web</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Creación de Marca</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Catálogos Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">vCard Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Tarjetas NFC</span><span class="text-amber-300">✦</span>
+                        <span class="mx-5 sm:mx-8">Páginas Web</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Creación de Marca</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Catálogos Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">vCard Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Tarjetas NFC</span><span class="text-amber-300">✦</span>
+                        <span class="mx-5 sm:mx-8">Páginas Web</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Creación de Marca</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Catálogos Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">vCard Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Tarjetas NFC</span><span class="text-amber-300">✦</span>
+                        <span class="mx-5 sm:mx-8">Páginas Web</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Creación de Marca</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Catálogos Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">vCard Digitales</span><span class="text-amber-300">✦</span><span class="mx-5 sm:mx-8">Tarjetas NFC</span><span class="text-amber-300">✦</span>
                     </div>
                 </div>
             </div>
@@ -503,7 +562,7 @@
                         
                         <div class="lg:col-span-5 relative flex justify-center reveal-right pt-4 lg:pt-0 pointer-events-none">
                             <div class="absolute w-[260px] sm:w-[340px] h-[260px] sm:h-[340px] bg-brand-accent/15 blur-[80px] sm:blur-[90px] rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-blob" aria-hidden="true"></div>
-                            <img src="/assets/equipo.webp" alt="Ilustración 3D del equipo creativo y proceso digital de EQB STUDIO" width="560" height="560" loading="lazy" decoding="async" class="w-full max-w-[280px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.2">
+                            <img data-depth="0.12" src="/assets/equipo.webp" alt="Ilustración 3D del equipo creativo y proceso digital de EQB STUDIO" width="560" height="560" loading="lazy" decoding="async" class="w-full max-w-[280px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.2">
                         </div>
                     </div>
                 </div>
@@ -521,25 +580,25 @@
                     </div>
                     
                     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 sm:gap-8 md:gap-6 relative">
-                        <div class="hidden md:block absolute top-11 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-accent via-white/15 to-white/10 rounded-full z-0" aria-hidden="true"></div>
+                        <div class="hidden md:block absolute top-11 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-accent to-orange-400 rounded-full z-0" data-draw aria-hidden="true"></div>
                         
                         <div class="relative z-10 text-center reveal group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-brand-textDark border-2 border-brand-accent text-orange-400 rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">1</div>
+                            <div class="step-num w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-brand-textDark border-2 border-brand-accent text-orange-400 rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">1</div>
                             <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Descubrimiento</h3>
                             <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Analizamos tu marca, objetivos y competencia para trazar una ruta clara.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-100 group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">2</div>
+                            <div class="step-num w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">2</div>
                             <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Estrategia</h3>
                             <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Presentamos conceptos visuales y arquitectura funcional del proyecto.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-200 group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">3</div>
+                            <div class="step-num w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">3</div>
                             <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Desarrollo</h3>
                             <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Damos vida al proyecto con diseño moderno, iteraciones y optimización.</p>
                         </div>
                         <div class="relative z-10 text-center reveal delay-300 group interactive-el">
-                            <div class="w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">4</div>
+                            <div class="step-num w-20 h-20 sm:w-[88px] sm:h-[88px] mx-auto bg-white/5 backdrop-blur-md border-2 border-white/15 text-white rounded-3xl flex items-center justify-center font-display text-2xl sm:text-3xl font-black mb-5 sm:mb-7 group-hover:border-brand-accent group-hover:text-orange-400 group-hover:shadow-[0_0_30px_rgba(255,106,0,0.35)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">4</div>
                             <h3 class="font-display text-lg sm:text-xl font-extrabold text-white mb-2.5">Lanzamiento</h3>
                             <p class="text-gray-300 text-sm font-medium leading-relaxed px-2 sm:px-3">Realizamos pruebas finales y entregamos tu proyecto listo para impactar.</p>
                         </div>
@@ -552,7 +611,7 @@
         <div id="page-servicios" class="page-view">
             <section class="py-12 sm:py-16 lg:py-24 bg-mesh-dots relative border-b border-brand-gray/60">
                 <!-- Imagen decorativa convertida a WebP automático en Cloudinary y con alt vacío accesible -->
-                <div class="absolute right-[0%] top-[8%] opacity-35 pointer-events-none parallax-wrapper hidden md:block" data-speed="1.1" aria-hidden="true">
+                <div class="absolute right-[0%] top-[8%] opacity-35 pointer-events-none parallax-wrapper hidden md:block" data-speed="1.1" data-depth="0.25" aria-hidden="true">
                     <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/f_webp,q_auto/v1782664134/no_bg_image_3_fozthi.png" alt="" width="580" height="580" loading="lazy" decoding="async" class="w-[200px] md:w-[580px] levitate-slow">
                 </div>
                 <div class="max-w-[1360px] mx-auto px-4 sm:px-8 lg:px-12 relative z-10">
@@ -660,7 +719,7 @@
                         
                         <!-- Proyecto 1 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=75&w=700&fm=webp&fit=crop" alt="Diseño y desarrollo de sitio web corporativo Plataforma TechFlow" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <img data-frame src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=75&w=700&fm=webp&fit=crop" alt="Diseño y desarrollo de sitio web corporativo Plataforma TechFlow" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
                                 <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Desarrollo Web</span>
@@ -674,7 +733,7 @@
 
                         <!-- Proyecto 2 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=75&w=700&fm=webp&fit=crop" alt="Identidad visual, paleta cromática y manual de marca para Lumina Studio" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <img data-frame src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=75&w=700&fm=webp&fit=crop" alt="Identidad visual, paleta cromática y manual de marca para Lumina Studio" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
                                 <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Identidad de Marca</span>
@@ -688,7 +747,7 @@
 
                         <!-- Proyecto 3 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-200 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=75&w=700&fm=webp&fit=crop" alt="Catálogo digital interactivo de productos para Colección EcoWear" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <img data-frame src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=75&w=700&fm=webp&fit=crop" alt="Catálogo digital interactivo de productos para Colección EcoWear" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
                                 <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Catálogo Digital</span>
@@ -702,7 +761,7 @@
 
                         <!-- Proyecto 4 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=75&w=700&fm=webp&fit=crop" alt="Tarjetas digitales vCard con tecnología NFC Smart para ejecutivos" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <img data-frame src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=75&w=700&fm=webp&fit=crop" alt="Tarjetas digitales vCard con tecnología NFC Smart para ejecutivos" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
                                 <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">vCard &amp; NFC</span>
@@ -716,7 +775,7 @@
 
                         <!-- Proyecto 5 -->
                         <div class="group relative overflow-hidden rounded-[28px] sm:rounded-[32px] h-[340px] sm:h-[400px] cursor-pointer interactive-el reveal delay-100 shadow-[0_15px_35px_-10px_rgba(15,17,21,0.15)]">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=75&w=700&fm=webp&fit=crop" alt="Desarrollo web empresarial a medida para Grupo Inmobiliario" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
+                            <img data-frame src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=75&w=700&fm=webp&fit=crop" alt="Desarrollo web empresarial a medida para Grupo Inmobiliario" width="700" height="467" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105">
                             <div class="absolute inset-0 bg-gradient-to-t from-brand-textDark via-brand-textDark/60 to-transparent opacity-90 group-hover:opacity-95 transition-opacity duration-400"></div>
                             <div class="absolute bottom-0 left-0 w-full p-6 sm:p-8 transform translate-y-0 md:translate-y-6 md:group-hover:translate-y-0 transition-transform duration-500 ease-out flex flex-col justify-end h-full">
                                 <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Web Empresarial</span>
@@ -877,7 +936,7 @@
                                 <!-- Pendiente: dirección y horario de la ficha de Google -->
                             </div>
 
-                            <div class="absolute right-[5%] bottom-[-10%] opacity-35 pointer-events-none parallax-wrapper hidden md:block z-0" data-speed="1.3" aria-hidden="true">
+                            <div class="absolute right-[5%] bottom-[-10%] opacity-35 pointer-events-none parallax-wrapper hidden md:block z-0" data-speed="1.3" data-depth="0.25" aria-hidden="true">
                                 <img src="https://res.cloudinary.com/dkufuo5wc/image/upload/f_webp,q_auto/v1782664272/no_bg_image_4_zjuest.png" alt="" width="320" height="320" loading="lazy" decoding="async" class="w-[150px] md:w-[320px] levitate-slow">
                             </div>
                         </div>
@@ -1110,7 +1169,7 @@
     </footer>
 
     <!-- Punto 18: Botón Flotante WhatsApp visible tanto en móvil como en escritorio -->
-    <a href="https://wa.me/573021192800?text=Hola%20EQB%20STUDIO" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp con EQB STUDIO" class="interactive-el fixed bottom-5 right-5 z-40 flex items-center justify-center w-[56px] h-[56px] bg-brand-accentText hover:bg-brand-accentBtnHover text-white rounded-full shadow-[0_12px_30px_rgba(199,71,0,0.45)] active:scale-90 hover:scale-105 transition-all duration-300">
+    <a id="whatsapp-float" href="https://wa.me/573021192800?text=Hola%20EQB%20STUDIO" target="_blank" rel="noopener noreferrer" aria-label="Chatear por WhatsApp con EQB STUDIO" class="interactive-el fixed bottom-5 right-5 z-40 flex items-center justify-center w-[56px] h-[56px] bg-brand-accentText hover:bg-brand-accentBtnHover text-white rounded-full shadow-[0_12px_30px_rgba(199,71,0,0.45)] active:scale-90 hover:scale-105 transition-all duration-300">
         <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
 
@@ -1328,6 +1387,134 @@
             }, { passive: true });
         }
 
+        // --- Movimiento ligado al scroll ---
+        // Usa translate/rotate/scale (no transform) para sumarse a las animaciones y hovers existentes.
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const progressBar = document.getElementById('scroll-progress');
+        let motionItems = [];
+        let motionPage = null;
+        let motionQueued = false;
+        let lastScrollY = 0;
+        let marqueeBoost = 0;
+        if (!reduceMotion) document.documentElement.classList.add('motion');
+
+        const clamp01 = (n) => Math.min(1, Math.max(0, n));
+
+        function collectMotion(page) {
+            if (reduceMotion) return;
+            motionPage = page;
+            motionItems = [...page.querySelectorAll('[data-lift], [data-depth], [data-frame], [data-grow], [data-draw]')];
+            lastScrollY = window.scrollY;
+            updateMotion();
+        }
+
+        function queueMotion() {
+            if (motionQueued || reduceMotion) return;
+            motionQueued = true;
+            requestAnimationFrame(() => { motionQueued = false; updateMotion(); });
+        }
+
+        function updateMotion() {
+            const y = window.scrollY;
+            const vh = window.innerHeight;
+            const strength = window.innerWidth < 768 ? 0.5 : 1;
+            const scrollable = document.documentElement.scrollHeight - vh;
+
+            // Primero se mide todo y luego se escribe, para no forzar recálculos.
+            // Se mide el contenedor porque el propio elemento es el que se mueve.
+            const boxes = motionItems.map(el => el.parentElement.getBoundingClientRect());
+            const steps = motionPage ? [...motionPage.querySelectorAll('.step-num')] : [];
+            const stepTops = steps.map(el => el.parentElement.getBoundingClientRect().top);
+
+            if (progressBar) progressBar.style.transform = `scaleX(${scrollable > 0 ? clamp01(y / scrollable) : 0})`;
+
+            let drawn = null;
+            motionItems.forEach((el, i) => {
+                const box = boxes[i];
+                const d = el.dataset;
+                if (d.lift) {
+                    if (y > vh * 1.5) return;
+                    el.style.translate = `0 ${(y * d.lift * strength).toFixed(1)}px`;
+                    if (d.spin) el.style.rotate = `${(y * d.spin * strength).toFixed(1)}deg`;
+                    return;
+                }
+                if ('draw' in d) {
+                    const p = clamp01((vh * 0.85 - box.top) / (vh * 0.35));
+                    el.style.scale = `${p.toFixed(3)} 1`;
+                    if (el.offsetParent) drawn = p;
+                    return;
+                }
+                if (box.bottom < -200 || box.top > vh + 200) return;
+                const offset = (box.top + box.height / 2 - vh / 2) / vh; // 0 = centro de la pantalla
+                if (d.depth) {
+                    el.style.translate = `0 ${(offset * vh * d.depth * strength).toFixed(1)}px`;
+                } else if ('frame' in d) {
+                    el.style.translate = `0 ${(Math.max(-1, Math.min(1, offset)) * -8).toFixed(2)}%`;
+                } else if ('grow' in d) {
+                    el.style.scale = (0.88 + 0.12 * clamp01((vh - box.top) / (vh * 0.45))).toFixed(3);
+                }
+            });
+
+            steps.forEach((el, i) => {
+                const lit = drawn === null ? stepTops[i] < vh * 0.72 : drawn >= i / (steps.length - 1) * 0.98 && drawn > 0;
+                el.classList.toggle('lit', lit);
+            });
+
+            // Las marquesinas aceleran con la velocidad del scroll
+            marqueeBoost = Math.min(6, Math.max(marqueeBoost, Math.abs(y - lastScrollY) / 12));
+            lastScrollY = y;
+            if (marqueeBoost > 0.05) settleMarquees();
+        }
+
+        let marqueeRunning = false;
+        function settleMarquees() {
+            if (marqueeRunning) return;
+            marqueeRunning = true;
+            const tick = () => {
+                marqueeBoost *= 0.94;
+                if (marqueeBoost < 0.05) { marqueeBoost = 0; marqueeRunning = false; }
+                document.querySelectorAll('.marquee-track').forEach(track => {
+                    track.getAnimations().forEach(a => { a.playbackRate = 1 + marqueeBoost; });
+                });
+                if (marqueeRunning) requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+        }
+
+        window.addEventListener('scroll', queueMotion, { passive: true });
+        window.addEventListener('resize', queueMotion, { passive: true });
+
+        // Separa los titulares en palabras para animarlas una tras otra
+        function splitHeadings() {
+            if (reduceMotion) return;
+            document.querySelectorAll(':is(.reveal, .reveal-left, .reveal-right) > :is(h1, h2, h3)').forEach(heading => {
+                if (heading.querySelector('.counter')) return;
+                let index = 0;
+                const wrap = (node) => {
+                    [...node.childNodes].forEach(child => {
+                        if (child.nodeType === Node.TEXT_NODE) {
+                            const parts = child.textContent.split(/(\s+)/).filter(Boolean).map(part => {
+                                if (!part.trim()) return document.createTextNode(' ');
+                                const word = document.createElement('span');
+                                word.className = 'word';
+                                word.style.setProperty('--i', index++);
+                                word.textContent = part;
+                                return word;
+                            });
+                            child.replaceWith(...parts);
+                        } else if (child.classList && child.classList.contains('bg-clip-text')) {
+                            // El degradado se recorta sobre el texto: se anima la pieza completa
+                            child.classList.add('word');
+                            child.style.setProperty('--i', index++);
+                        } else if (child.nodeType === Node.ELEMENT_NODE) {
+                            wrap(child);
+                        }
+                    });
+                };
+                wrap(heading);
+            });
+        }
+
         // --- Router SPA Fluido ---
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -1339,25 +1526,43 @@
 
         let formLoadedTimestamp = Date.now();
 
+        const pageOrder = ['inicio', 'nosotros', 'servicios', 'portafolio', 'contacto'];
+        let currentPage = null;
+
+        // Cambia de sección con una transición lateral cuando el navegador la soporta
         function navigate(pageId, skipHistory = false) {
             const validId = pageMeta[pageId] ? pageId : '404';
+            const show = () => showPage(validId, skipHistory);
+            const animate = currentPage && currentPage !== validId && !reduceMotion && document.startViewTransition;
+            if (!animate) { show(); return; }
+
+            const goingBack = pageOrder.includes(validId) && pageOrder.indexOf(validId) < pageOrder.indexOf(currentPage);
+            document.documentElement.style.setProperty('--dir', goingBack ? '-1' : '1');
+            const transition = document.startViewTransition(show);
+            // Un clic rápido puede interrumpir la transición: no es un error
+            transition.ready.catch(() => {});
+            transition.finished.catch(() => {});
+        }
+
+        function showPage(validId, skipHistory) {
+            currentPage = validId;
             document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active-page'));
             const targetPage = document.getElementById(`page-${validId}`);
             if (targetPage) {
                 targetPage.classList.add('active-page');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-                
+                window.scrollTo({ top: 0, behavior: 'instant' });
+
                 targetPage.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
                     el.classList.remove('active');
+                    revealObserver.unobserve(el);
                     revealObserver.observe(el);
                 });
 
-                if (validId === 'inicio') {
-                    setTimeout(triggerCounters, 150);
-                }
+                if (validId === 'inicio') watchCounters();
                 if (validId === 'contacto') {
                     formLoadedTimestamp = Date.now();
                 }
+                collectMotion(targetPage);
             }
 
             updateHeadMeta(validId);
@@ -1499,16 +1704,32 @@
         }
 
         // --- Core Functions ---
-        function triggerCounters() {
+        // Los números cuentan cuando el bloque entra en pantalla
+        function runCounter(counter) {
+            const target = +counter.dataset.target;
+            if (reduceMotion) { counter.textContent = target; return; }
+            const start = performance.now();
+            const step = (now) => {
+                const t = clamp01((now - start) / 1600);
+                counter.textContent = Math.round(target * (1 - Math.pow(1 - t, 3)));
+                if (t < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+        }
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                counterObserver.unobserve(entry.target);
+                runCounter(entry.target);
+            });
+        }, { threshold: 0.5 });
+
+        function watchCounters() {
             document.querySelectorAll('.counter').forEach(counter => {
-                const target = +counter.getAttribute('data-target');
-                let count = 0; const inc = target / 40; 
-                const updateCount = () => {
-                    count += inc;
-                    if (count < target) { counter.innerText = Math.ceil(count); setTimeout(updateCount, 40); } 
-                    else { counter.innerText = target; }
-                };
-                updateCount();
+                if (!reduceMotion) counter.textContent = '0';
+                counterObserver.unobserve(counter);
+                counterObserver.observe(counter);
             });
         }
 
@@ -1573,7 +1794,9 @@
             return '404';
         }
 
-        window.addEventListener('load', () => {
+        // No espera a las imágenes: el contenido aparece en cuanto el HTML está listo
+        document.addEventListener('DOMContentLoaded', () => {
+            splitHeadings();
             initCookieConsent();
             renderService('web');
             navigate(resolveRouteFromLocation(), true);
