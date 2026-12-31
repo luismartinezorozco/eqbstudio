@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/carvajalweld",
+      "destination": "/carvajalweld/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

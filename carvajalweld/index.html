@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARVAJAL WELD</title>
+    <meta name="description" content="Carvajal Weld - Soldadura profesional. Contacto directo por teléfono, WhatsApp, Instagram y Facebook.">
+    <link rel="canonical" href="https://eqbstudio.com.co/carvajalweld">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CARVAJAL WELD | Soldadura Profesional">
+    <meta property="og:description" content="Contacto directo por teléfono, WhatsApp, Instagram y Facebook.">
+    <meta property="og:image" content="https://www.image2url.com/r2/default/images/1780155726755-8f7b3ff7-9746-4061-974f-5587278e19ee.png">
+    <meta property="og:url" content="https://eqbstudio.com.co/carvajalweld">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://www.image2url.com/r2/default/images/1780155726755-8f7b3ff7-9746-4061-974f-5587278e19ee.png">
+    
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para Íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS para Estilos Responsivos y Rápidos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        welder: {
+                            dark: '#111827',
+                            card: '#1F2937',
+                            border: '#374151',
+                            accent: '#F97316', // Naranja chispa
+                            hover: '#EA580C'
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out',
+                        'slide-up': 'slideUp 0.6s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos adicionales personalizados */
+        body {
+            background-image: radial-gradient(circle at top right, #1f2937 0%, #030712 100%);
+        }
+        
+        .glass-effect {
+            background: rgba(31, 41, 55, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        .social-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .social-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-between text-white font-sans overflow-x-hidden">
+
+    <!-- Espaciador superior -->
+    <div class="w-full flex-grow flex items-center justify-center p-4 sm:p-6 my-auto">
+        
+        <!-- Contenedor Principal de la Tarjeta (vCard) -->
+        <main class="w-full max-w-sm glass-effect border border-welder-border rounded-3xl shadow-2xl relative overflow-hidden animate-fade-in">
+            
+            <!-- Barra superior decorativa (Simula calor/metal incandescente) -->
+            <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600"></div>
+
+            <div class="p-8 flex flex-col items-center">
+                
+                <!-- Logo -->
+                <div class="relative mb-5 animate-[slideUp_0.6s_ease-out_0.1s_forwards] opacity-0">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full blur opacity-30"></div>
+                    <img src="https://www.image2url.com/r2/default/images/1780155726755-8f7b3ff7-9746-4061-974f-5587278e19ee.png" 
+                         alt="Logo Carvajal Weld" 
+                         class="relative w-32 h-32 object-cover rounded-full border-4 border-welder-card shadow-xl bg-white p-1">
+                </div>
+
+                <!-- Título y Subtítulo -->
+                <div class="text-center mb-8 animate-[slideUp_0.6s_ease-out_0.2s_forwards] opacity-0">
+                    <h1 class="text-2xl font-extrabold tracking-widest text-white mb-1">CARVAJAL WELD</h1>
+                    <div class="flex items-center justify-center gap-2">
+                        <span class="w-8 h-[1px] bg-welder-accent"></span>
+                        <p class="text-xs uppercase tracking-[0.2em] text-gray-400">Soldadura Profesional</p>
+                        <span class="w-8 h-[1px] bg-welder-accent"></span>
+                    </div>
+                </div>
+
+                <!-- Enlaces de Contacto -->
+                <div class="w-full space-y-4 animate-[slideUp_0.6s_ease-out_0.3s_forwards] opacity-0">
+                    
+                    <!-- 1. Teléfono -->
+                    <a href="tel:+573007716424" class="social-btn flex items-center p-4 w-full bg-gray-800 border border-gray-700 rounded-xl hover:bg-welder-hover hover:border-welder-accent group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-700 group-hover:bg-white/20 transition-colors">
+                            <i class="fas fa-phone-alt text-xl text-welder-accent group-hover:text-white transition-colors"></i>
+                        </div>
+                        <div class="ml-4 flex-grow text-left">
+                            <p class="text-sm font-semibold text-white">Llamar</p>
+                            <p class="text-xs text-gray-400 group-hover:text-gray-100 transition-colors">300 7716424</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-600 group-hover:text-white text-sm"></i>
+                    </a>
+
+                    <!-- 2. WhatsApp -->
+                    <!-- Nota: Se asume el código de país +57 (Colombia) basándome en el formato del número -->
+                    <a href="https://wa.me/573007716424" target="_blank" rel="noopener noreferrer" class="social-btn flex items-center p-4 w-full bg-gray-800 border border-gray-700 rounded-xl hover:bg-[#25D366] hover:border-[#25D366] group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-700 group-hover:bg-white/20 transition-colors">
+                            <i class="fab fa-whatsapp text-2xl text-[#25D366] group-hover:text-white transition-colors"></i>
+                        </div>
+                        <div class="ml-4 flex-grow text-left">
+                            <p class="text-sm font-semibold text-white">WhatsApp</p>
+                            <p class="text-xs text-gray-400 group-hover:text-gray-100 transition-colors">Envíanos un mensaje</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-600 group-hover:text-white text-sm"></i>
+                    </a>
+
+                    <!-- 3. Instagram -->
+                    <a href="https://www.instagram.com/carvajalweld?igsh=ZGZ6ZDRhbzB1Zmsw" target="_blank" rel="noopener noreferrer" class="social-btn flex items-center p-4 w-full bg-gray-800 border border-gray-700 rounded-xl hover:bg-gradient-to-r hover:from-[#833AB4] hover:via-[#FD1D1D] hover:to-[#F56040] group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-700 group-hover:bg-white/20 transition-colors">
+                            <i class="fab fa-instagram text-2xl text-[#E1306C] group-hover:text-white transition-colors"></i>
+                        </div>
+                        <div class="ml-4 flex-grow text-left">
+                            <p class="text-sm font-semibold text-white">Instagram</p>
+                            <p class="text-xs text-gray-400 group-hover:text-gray-100 transition-colors">@carvajalweld</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-600 group-hover:text-white text-sm"></i>
+                    </a>
+
+                    <!-- 4. Facebook -->
+                    <a href="https://www.facebook.com/profile.php?id=61590502080112" target="_blank" rel="noopener noreferrer" class="social-btn flex items-center p-4 w-full bg-gray-800 border border-gray-700 rounded-xl hover:bg-[#1877F2] hover:border-[#1877F2] group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-700 group-hover:bg-white/20 transition-colors">
+                            <i class="fab fa-facebook-f text-xl text-[#1877F2] group-hover:text-white transition-colors"></i>
+                        </div>
+                        <div class="ml-4 flex-grow text-left">
+                            <p class="text-sm font-semibold text-white">Facebook</p>
+                            <p class="text-xs text-gray-400 group-hover:text-gray-100 transition-colors">Visita nuestro perfil</p>
+                        </div>
+                        <i class="fas fa-chevron-right text-gray-600 group-hover:text-white text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer / Marca de Agua -->
+    <footer class="w-full py-6 mt-auto flex justify-center items-center opacity-0 animate-[fadeIn_1s_ease-out_0.8s_forwards]">
+        <a href="https://www.instagram.com/eqbstudio" target="_blank" rel="noopener noreferrer" 
+           class="group flex items-center gap-2 text-xs text-gray-500 hover:text-white transition-colors duration-300">
+            <span>Una creación especial de</span>
+            <span class="font-bold tracking-wider text-gray-400 group-hover:text-welder-accent transition-colors">EQB Studio.</span>
+        </a>
+    </footer>
+
+</body>
+</html>
