@@ -1,0 +1,10 @@
+{
+  "name": "eqbstudio",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

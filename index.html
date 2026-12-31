@@ -9,10 +9,13 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="EQB STUDIO | Soluciones Digitales y Desarrollo">
     <meta property="og:description" content="Impulsamos tu negocio con estrategias digitales de alto impacto.">
-    <meta property="og:image" content="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
-    <meta property="og:url" content="https://eqbstudio.com.co/">
+    <meta property="og:image" content="https://www.eqbstudio.com.co/assets/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:url" content="https://www.eqbstudio.com.co/">
     <!-- Punto 3: Dirección canónica única en HTTPS sin www -->
-    <link rel="canonical" id="canonical-link" href="https://eqbstudio.com.co/">
+    <link rel="canonical" id="canonical-link" href="https://www.eqbstudio.com.co/">
     
     <title>EQB STUDIO | Soluciones Digitales y Desarrollo</title>
 
@@ -20,25 +23,25 @@
     <!-- No se carga gtag.js ni Elfsight hasta que el usuario pulse "Aceptar" en el banner de cookies -->
 
     <!-- Punto 9: Favicon a partir del logo oficial -->
-    <link rel="icon" type="image/png" sizes="32x32" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
-    <link rel="apple-touch-icon" href="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
-    <meta name="msapplication-TileImage" content="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <meta name="msapplication-TileImage" content="/assets/icon-192.png">
 
     <!-- Punto 12: Fuentes optimizadas (solo pesos utilizados para mayor velocidad en móvil) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
 
-    <!-- Punto 6: Datos estructurados Schema.org (sin datos inventados; completar los campos entre corchetes con tu ficha de Google) -->
+    <!-- Punto 6: Datos estructurados Schema.org (pendiente agregar: dirección, ciudad y horario de la ficha de Google) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "name": "EQB STUDIO",
-      "url": "https://eqbstudio.com.co/",
-      "logo": "https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png",
-      "image": "https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png",
+      "url": "https://www.eqbstudio.com.co/",
+      "logo": "https://www.eqbstudio.com.co/assets/icon-512.png",
+      "image": "https://www.eqbstudio.com.co/assets/og.png",
       "description": "Agencia creativa y de desarrollo digital especializada en diseño de marcas, páginas web, catálogos digitales, vCard y soluciones NFC.",
       "telephone": "+57 302 119 2800",
       "sameAs": [
@@ -46,59 +49,9 @@
       ],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "[COMPLETAR: Dirección exacta de tu ficha de Google]",
-        "addressLocality": "[COMPLETAR: Ciudad]",
-        "addressRegion": "[COMPLETAR: Departamento / Región]",
         "addressCountry": "CO"
-      },
-      "openingHours": "[COMPLETAR: Horario exacto de tu ficha de Google, ej. Mo-Fr 08:00-18:00]"
+      }
     }
-    </script>
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { 
-                        sans: ['Plus Jakarta Sans', 'Poppins', 'sans-serif'],
-                        display: ['Poppins', 'sans-serif']
-                    },
-                    colors: {
-                        brand: {
-                            white: '#FFFFFF',
-                            light: '#FAFAFB',
-                            gray: '#EAECEF',
-                            textDark: '#0F1115',
-                            textSoft: '#4A505C',
-                            /* Punto 13: Naranja vibrante para acentos/oscuro y tono accesible (>=4.5:1) para texto pequeño y botones con texto blanco */
-                            accent: '#FF6A00',
-                            accentHover: '#E55A00',
-                            accentText: '#C74700',
-                            accentBtnHover: '#A83B00'
-                        }
-                    },
-                    animation: {
-                        'blob': 'blob 10s infinite alternate cubic-bezier(0.4, 0, 0.2, 1)',
-                        'blob-reverse': 'blob 12s infinite alternate-reverse cubic-bezier(0.4, 0, 0.2, 1)',
-                        'float-smooth': 'floatSmooth 6s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        blob: {
-                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
-                            '33%': { transform: 'translate(30px, -40px) scale(1.08)' },
-                            '66%': { transform: 'translate(-20px, 20px) scale(0.95)' },
-                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
-                        },
-                        floatSmooth: {
-                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
-                            '50%': { transform: 'translateY(-14px) rotate(1.2deg)' },
-                        }
-                    }
-                }
-            }
-        }
     </script>
 
     <style>
@@ -289,6 +242,9 @@
             pointer-events: none !important;
         }
     </style>
+
+    <!-- Tailwind compilado por scripts/build.js (debe ir después del <style> anterior) -->
+    <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="bg-brand-light selection:bg-brand-accentText selection:text-white">
 
@@ -300,7 +256,7 @@
         <nav id="navbar" aria-label="Navegación principal" class="nav-pill max-w-[1360px] mx-auto rounded-full px-3.5 sm:px-8 py-2.5 sm:py-3.5 pointer-events-auto">
             <div class="flex justify-between items-center gap-2">
                 <a href="/" onclick="event.preventDefault(); navigate('inicio');" class="flex-shrink-0 cursor-pointer interactive-el flex items-center" aria-label="EQB STUDIO - Ir al inicio">
-                    <img class="h-8 sm:h-11 md:h-12 w-auto object-contain transition-transform duration-300 hover:scale-105" width="140" height="48" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="Logo oficial de EQB STUDIO">
+                    <img class="h-8 sm:h-11 md:h-12 w-auto object-contain transition-transform duration-300 hover:scale-105" width="140" height="48" src="/assets/logo.webp" alt="Logo oficial de EQB STUDIO">
                 </a>
                 
                 <div class="hidden md:flex space-x-9 items-center">
@@ -385,7 +341,7 @@
                         <div class="absolute w-[240px] h-[240px] sm:w-[420px] sm:h-[420px] xl:w-[470px] xl:h-[470px] bg-gradient-to-tr from-brand-accent via-orange-500 to-amber-400 organic-hero-shape shadow-[0_24px_60px_-15px_rgba(255,106,0,0.4)] opacity-95" aria-hidden="true"></div>
                         <div class="absolute w-[260px] h-[260px] sm:w-[445px] sm:h-[445px] xl:w-[495px] xl:h-[495px] border-2 border-brand-accent/25 organic-hero-shape rotate-12" aria-hidden="true"></div>
                         
-                        <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Eqbito, mascota creativa en 3D de la agencia digital EQB STUDIO" width="540" height="540" fetchpriority="high" decoding="async" class="w-full max-w-[250px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_24px_40px_rgba(15,17,21,0.25)] levitate parallax-wrapper" data-speed="1.1">
+                        <img src="/assets/eqbito.webp" alt="Eqbito, mascota creativa en 3D de la agencia digital EQB STUDIO" width="540" height="540" fetchpriority="high" decoding="async" class="w-full max-w-[250px] sm:max-w-[430px] lg:max-w-[540px] h-auto object-contain relative z-20 drop-shadow-[0_24px_40px_rgba(15,17,21,0.25)] levitate parallax-wrapper" data-speed="1.1">
                     </div>
                 </div>
             </section>
@@ -537,7 +493,7 @@
                         
                         <div class="lg:col-span-5 relative flex justify-center reveal-right pt-4 lg:pt-0 pointer-events-none">
                             <div class="absolute w-[260px] sm:w-[340px] h-[260px] sm:h-[340px] bg-brand-accent/15 blur-[80px] sm:blur-[90px] rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-blob" aria-hidden="true"></div>
-                            <img src="https://www.image2url.com/r2/default/images/1782663913038-eaa39201-f81e-43d7-aed0-ef120710283c.png" alt="Ilustración 3D del equipo creativo y proceso digital de EQB STUDIO" width="560" height="560" loading="lazy" decoding="async" class="w-full max-w-[280px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.2">
+                            <img src="/assets/equipo.webp" alt="Ilustración 3D del equipo creativo y proceso digital de EQB STUDIO" width="560" height="560" loading="lazy" decoding="async" class="w-full max-w-[280px] sm:max-w-[450px] lg:max-w-[560px] object-contain relative z-10 parallax-wrapper levitate drop-shadow-[0_24px_45px_rgba(15,17,21,0.18)]" data-speed="1.2">
                         </div>
                     </div>
                 </div>
@@ -714,7 +670,7 @@
                                 <span class="text-orange-400 text-[10px] font-extrabold uppercase tracking-[0.2em] mb-1.5">Identidad de Marca</span>
                                 <h2 class="font-display text-white text-xl sm:text-2xl font-black mb-2 tracking-tight">Lumina Studio</h2>
                                 <p class="text-gray-200 text-xs sm:text-sm font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-400 delay-75 mb-4 sm:mb-5 line-clamp-2">Creación de identidad visual, paleta de colores y manual de marca corporativo.</p>
-                                <button type="button" onclick="selectPlan('Identidad de Marca', 'Cotizar proyecto similar a Lumina')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-orange-400 md:text-white md:hover:text-orange-400 py-1">
+                                <button type="button" onclick="selectPlan('Creación de Marca', 'Cotizar proyecto similar a Lumina')" class="opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-400 delay-150 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-orange-400 md:text-white md:hover:text-orange-400 py-1">
                                     Cotizar Similar <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
                                 </button>
                             </div>
@@ -810,14 +766,14 @@
 
                         <div class="w-full max-w-[400px] bg-white rounded-[30px] sm:rounded-[34px] shadow-[0_25px_60px_-15px_rgba(15,17,21,0.14)] border border-white relative overflow-hidden flex flex-col z-10">
                             <div class="absolute inset-x-0 bottom-28 flex justify-center pointer-events-none opacity-[0.06] z-0" aria-hidden="true">
-                                <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="" width="280" height="280" loading="lazy" decoding="async" class="w-[260px] sm:w-[280px] h-auto object-contain">
+                                <img src="/assets/eqbito.webp" alt="" width="280" height="280" loading="lazy" decoding="async" class="w-[260px] sm:w-[280px] h-auto object-contain">
                             </div>
 
                             <div class="relative h-52 sm:h-56 bg-brand-textDark clip-header flex justify-center items-start overflow-hidden">
                                 <div class="absolute w-[220px] h-[220px] bg-brand-accent/35 blur-[50px] rounded-full -top-10 left-1/2 transform -translate-x-1/2 pointer-events-none z-0" aria-hidden="true"></div>
                                 
                                 <div class="absolute inset-x-0 bottom-3 flex justify-center items-end z-10 h-full max-h-[85%] select-none">
-                                    <img src="https://www.image2url.com/r2/default/images/1782571037969-5dcdb824-91fd-43d8-b539-cfe0894386ca.png" alt="Mascota Eqbito en la portada de la tarjeta digital de EQB STUDIO" width="220" height="220" loading="lazy" decoding="async" class="w-auto h-full object-contain levitate drop-shadow-[0_10px_20px_rgba(255,106,0,0.2)]">
+                                    <img src="/assets/eqbito.webp" alt="Mascota Eqbito en la portada de la tarjeta digital de EQB STUDIO" width="220" height="220" loading="lazy" decoding="async" class="w-auto h-full object-contain levitate drop-shadow-[0_10px_20px_rgba(255,106,0,0.2)]">
                                 </div>
 
                                 <div class="relative z-20 text-center pt-5 sm:pt-6">
@@ -828,7 +784,7 @@
                             <div class="flex justify-center -mt-14 sm:-mt-16 relative z-30">
                                 <div class="w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full border-[5px] border-white shadow-[0_12px_28px_rgba(15,17,21,0.16)] overflow-hidden flex items-center justify-center p-3.5 sm:p-4 relative transition-transform hover:scale-105 duration-300">
                                     <div class="absolute inset-0 bg-gradient-to-tr from-brand-light to-white" aria-hidden="true"></div>
-                                    <img src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="Logotipo de EQB STUDIO" width="96" height="96" loading="lazy" decoding="async" class="w-full h-full object-contain relative z-10">
+                                    <img src="/assets/logo.webp" alt="Logotipo de EQB STUDIO" width="96" height="96" loading="lazy" decoding="async" class="w-full h-full object-contain relative z-10">
                                 </div>
                             </div>
 
@@ -908,10 +864,7 @@
                                     <svg class="w-5 h-5 text-orange-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                                     <span>EQB STUDIO · +57 302 119 2800</span>
                                 </a>
-                                <div class="bg-white/5 border border-white/10 px-5 py-3.5 rounded-2xl text-gray-300 text-xs sm:text-sm space-y-1">
-                                    <p><strong class="text-white">Dirección:</strong> [COMPLETAR: Dirección exacta según ficha de Google]</p>
-                                    <p><strong class="text-white">Horario:</strong> [COMPLETAR: Horario exacto según ficha de Google]</p>
-                                </div>
+                                <!-- Pendiente: dirección y horario de la ficha de Google -->
                             </div>
 
                             <div class="absolute right-[5%] bottom-[-10%] opacity-35 pointer-events-none parallax-wrapper hidden md:block z-0" data-speed="1.3" aria-hidden="true">
@@ -941,7 +894,7 @@
                                     <label for="servicio-select" class="block text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-textSoft mb-1.5 sm:mb-2">Servicio</label>
                                     <select id="servicio-select" name="servicio" class="interactive-el w-full bg-brand-light border border-brand-gray rounded-2xl px-4 sm:px-5 py-3.5 text-brand-textDark text-base sm:text-sm focus:border-brand-accentText focus:bg-white focus:ring-4 focus:ring-brand-accent/15 focus:outline-none transition-all custom-select font-bold">
                                         <option value="Páginas Web">Páginas Web</option>
-                                        <option value="Identidad de Marca">Identidad de Marca</option>
+                                        <option value="Creación de Marca">Creación de Marca</option>
                                         <option value="Catálogos Digitales">Catálogos Digitales</option>
                                         <option value="vCard Digitales">vCard Digitales</option>
                                         <option value="Tarjetas NFC">Tarjetas NFC</option>
@@ -985,23 +938,16 @@
                             <h1 class="font-display text-2xl sm:text-4xl font-black text-brand-textDark tracking-tight">AVISO LEGAL</h1>
                         </div>
                         <div class="text-sm sm:text-[15px] text-brand-textSoft space-y-4 leading-relaxed">
-                            <p>En cumplimiento de la normativa aplicable de servicios de la sociedad de la información y comercio electrónico, se facilitan los datos identificativos del titular del sitio web <strong>https://eqbstudio.com.co/</strong>:</p>
+                            <p>En cumplimiento de la normativa aplicable de servicios de la sociedad de la información y comercio electrónico, se facilitan los datos identificativos del titular del sitio web <strong>https://www.eqbstudio.com.co/</strong>:</p>
                             <ul class="list-disc pl-5 space-y-2">
                                 <li><strong>Nombre comercial:</strong> EQB STUDIO</li>
-                                <li><strong>Titular / Razón social:</strong> [COMPLETAR: Nombre completo o Razón Social legal]</li>
-                                <li><strong>Documento de identidad / NIT / NIF:</strong> [COMPLETAR: Número de identificación fiscal]</li>
-                                <li><strong>Domicilio fiscal:</strong> [COMPLETAR: Dirección física completa, ciudad y país]</li>
+                                <!-- Pendiente: titular, NIT, domicilio, correo y registro mercantil -->
                                 <li><strong>Teléfono de contacto:</strong> +57 302 119 2800</li>
-                                <li><strong>Correo electrónico oficial:</strong> [COMPLETAR: Correo electrónico legal]</li>
-                                <li><strong>Registro mercantil (si aplica):</strong> [COMPLETAR: Datos de Cámara de Comercio / Registro Mercantil o eliminar si no aplica]</li>
                             </ul>
                             <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">Objeto y Propiedad Intelectual</h2>
                             <p>Este sitio web tiene carácter informativo y comercial sobre los servicios digitales ofrecidos por EQB STUDIO (diseño de páginas web, creación de marca, catálogos digitales, vCard y tarjetas NFC). Todos los textos, diseños, logotipos, ilustraciones y código fuente son propiedad del titular o cuentan con licencia de uso, quedando prohibida su reproducción no autorizada.</p>
                             <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">Responsabilidad y Enlaces Externos</h2>
                             <p>El titular no se responsabiliza del mal uso de los contenidos ni de los contenidos de sitios web de terceros enlazados (como Instagram o WhatsApp), los cuales se rigen por sus propias condiciones legales.</p>
-                            <p class="text-xs bg-brand-light border border-brand-gray rounded-xl p-4 text-brand-textSoft">
-                                <strong>Nota previa a publicación:</strong> Este borrador debe completarse con tus datos legales reales y revisarse con tu abogado o gestoría antes de publicar.
-                            </p>
                         </div>
                         <div class="pt-2">
                             <button type="button" onclick="navigate('inicio')" class="interactive-el px-7 py-3.5 bg-brand-textDark text-white text-xs font-extrabold uppercase tracking-widest rounded-full hover:bg-brand-accentText transition-all">
@@ -1024,7 +970,7 @@
                         </div>
                         <div class="text-sm sm:text-[15px] text-brand-textSoft space-y-4 leading-relaxed">
                             <h2 class="font-display text-lg font-extrabold text-brand-textDark">1. Responsable del tratamiento</h2>
-                            <p><strong>Titular:</strong> [COMPLETAR: Nombre completo o Razón Social legal] (EQB STUDIO) · <strong>ID Fiscal:</strong> [COMPLETAR: NIT / Documento] · <strong>Dirección:</strong> [COMPLETAR: Dirección fiscal] · <strong>Correo de derechos:</strong> [COMPLETAR: Correo electrónico para consultas de privacidad] · <strong>Teléfono:</strong> +57 302 119 2800.</p>
+                            <p><!-- Pendiente: titular, NIT, dirección y correo --><strong>Responsable:</strong> EQB STUDIO · <strong>Teléfono:</strong> +57 302 119 2800.</p>
 
                             <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">2. Qué datos recoge realmente esta web</h2>
                             <ul class="list-disc pl-5 space-y-2">
@@ -1038,10 +984,7 @@
                             <p>Los datos enviados mediante WhatsApp se utilizan exclusivamente para responder consultas y elaborar cotizaciones solicitadas por ti (base legal: tu consentimiento expreso y medidas precontractuales). Se conservarán únicamente durante el tiempo necesario para gestionar tu solicitud o relación comercial, y durante los plazos legalmente exigibles.</p>
 
                             <h2 class="font-display text-lg font-extrabold text-brand-textDark pt-2">4. Derechos del titular de los datos</h2>
-                            <p>Puedes conocer, actualizar, rectificar, suprimir tus datos o revocar tu consentimiento en cualquier momento escribiendo a <strong>[COMPLETAR: Correo electrónico de privacidad]</strong> o al WhatsApp <strong>+57 302 119 2800</strong>.</p>
-                            <p class="text-xs bg-brand-light border border-brand-gray rounded-xl p-4 text-brand-textSoft">
-                                <strong>Nota previa a publicación:</strong> Verifica y valida este texto conforme a la normativa de protección de datos de tu país (ej. Ley 1581 de 2012 en Colombia / RGPD en la UE) con tu abogado o gestoría.
-                            </p>
+                            <p>Puedes conocer, actualizar, rectificar, suprimir tus datos o revocar tu consentimiento en cualquier momento escribiendo al WhatsApp <strong>+57 302 119 2800</strong>.</p>
                         </div>
                         <div class="pt-2">
                             <button type="button" onclick="navigate('inicio')" class="interactive-el px-7 py-3.5 bg-brand-textDark text-white text-xs font-extrabold uppercase tracking-widest rounded-full hover:bg-brand-accentText transition-all">
@@ -1111,7 +1054,7 @@
             <div class="flex flex-col md:flex-row justify-between items-center gap-6 sm:gap-8 md:gap-10 mb-10 sm:mb-12 w-full">
                 
                 <div class="interactive-el text-center md:text-left shrink-0 z-10 bg-white p-3.5 sm:p-5 rounded-[20px] sm:rounded-[24px] shadow-lg transition-transform duration-400 hover:-translate-y-1.5">
-                    <img class="h-11 sm:h-16 w-auto mx-auto md:mx-0 object-contain" width="140" height="64" loading="lazy" decoding="async" src="https://www.image2url.com/r2/default/images/1783443251633-c2d56297-30d4-4ac8-8d74-7e9f2b2d6681.png" alt="Logo de EQB STUDIO">
+                    <img class="h-11 sm:h-16 w-auto mx-auto md:mx-0 object-contain" width="140" height="64" loading="lazy" decoding="async" src="/assets/logo.webp" alt="Logo de EQB STUDIO">
                 </div>
                 
                 <div class="flex-grow w-full relative marquee-wrapper py-3 sm:py-4 flex cursor-default" aria-hidden="true">
@@ -1139,7 +1082,7 @@
 
             <!-- Punto 8: Datos NAP consistentes con Ficha de Google (contraste WCAG AA) -->
             <div class="border-t border-white/10 py-5 flex flex-col md:flex-row justify-between items-center text-xs text-gray-300 gap-3 text-center md:text-left">
-                <p><strong>EQB STUDIO</strong> · Tel: <a href="tel:+573021192800" class="hover:text-orange-400 underline">+57 302 119 2800</a> · [COMPLETAR: Dirección ficha de Google] · [COMPLETAR: Horario ficha de Google]</p>
+                <p><strong>EQB STUDIO</strong> · Tel: <a href="tel:+573021192800" class="hover:text-orange-400 underline">+57 302 119 2800</a></p>
                 <!-- Puntos 1, 2 y 4: Enlaces legales accesibles -->
                 <div class="flex flex-wrap justify-center gap-x-5 gap-y-2 font-semibold">
                     <a href="/aviso-legal" onclick="event.preventDefault(); navigate('aviso-legal');" class="text-gray-300 hover:text-orange-400 transition-colors">Aviso Legal</a>
@@ -1331,7 +1274,7 @@
             if (ogTitle) ogTitle.setAttribute('content', meta.title);
             const ogDesc = document.querySelector('meta[property="og:description"]');
             if (ogDesc) ogDesc.setAttribute('content', meta.description);
-            const fullUrl = `https://eqbstudio.com.co${meta.path}`;
+            const fullUrl = `https://www.eqbstudio.com.co${meta.path}`;
             const ogUrl = document.querySelector('meta[property="og:url"]');
             if (ogUrl) ogUrl.setAttribute('content', fullUrl);
             const canonical = document.getElementById('canonical-link');
@@ -1609,7 +1552,6 @@
             const hashPage = window.location.hash.replace('#', '').toLowerCase();
             if (hashPage && pageMeta[hashPage]) return hashPage;
 
-            const isLiveDomain = window.location.hostname === 'eqbstudio.com.co' || window.location.hostname === 'www.eqbstudio.com.co';
             const rawPath = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
 
             if (!rawPath || rawPath === 'index.html' || rawPath === 'srcdoc') {
@@ -1618,8 +1560,7 @@
             if (pageMeta[rawPath]) {
                 return rawPath;
             }
-            // En producción muestra la página 404 propia; en entornos de vista previa locales cae a inicio salvo que se visite #404
-            return isLiveDomain ? '404' : 'inicio';
+            return '404';
         }
 
         window.addEventListener('load', () => {
@@ -1718,7 +1659,7 @@
                 'ORG:EQB STUDIO',
                 'TITLE:Desarrollo Digital & Creativo',
                 'TEL;TYPE=CELL,VOICE;waid=573021192800:+57 302 119 2800',
-                'URL;TYPE=WORK:https://eqbstudio.com.co/',
+                'URL;TYPE=WORK:https://www.eqbstudio.com.co/',
                 'X-SOCIALPROFILE;type=instagram:https://www.instagram.com/eqbstudio/',
                 'NOTE:Diseñamos con propósito e innovamos con pasión. Impulsamos tu negocio en el entorno digital.',
                 'END:VCARD'
@@ -1734,4 +1675,4 @@
         }
     </script>
 </body>
-</html>
+</html>

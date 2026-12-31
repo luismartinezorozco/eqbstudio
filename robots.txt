@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /qr
 
-Sitemap: https://eqbstudio.com.co/sitemap.xml
+Sitemap: https://www.eqbstudio.com.co/sitemap.xml
